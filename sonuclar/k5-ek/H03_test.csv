@@ -1,0 +1,17 @@
+n,cift,d_ort,wilcoxon_p,GA95_lo,GA95_hi,GA90_lo,GA90_hi,etiket,house_d,val_d_ort (aynı çiftler),set
+50,20,0.002331,0.5136,-0.002107,0.007597,-0.00147,0.006673,BELİRSİZ,0.000102,-0.006336,
+10,,-0.00036,,,,,,,,,bank-marketing
+10,,0.005753,,,,,,,,,compas-two-years
+10,,0.001751,,,,,,,,,eye_movements
+10,,0.003252,,,,,,,,,cpu_act
+10,,0.0,,,,,,,,,house_sales
+20,,0.00234,,,,,,,,,bank-marketing
+20,,0.003835,,,,,,,,,compas-two-years
+20,,-0.001876,,,,,,,,,eye_movements
+20,,0.003235,,,,,,,,,cpu_act
+20,,4.7e-05,,,,,,,,,house_sales
+50,,0.00189,,,,,,,,,bank-marketing
+50,,0.00767,,,,,,,,,compas-two-years
+50,,-0.002126,,,,,,,,,eye_movements
+50,,0.001892,,,,,,,,,cpu_act
+50,,0.000102,,,,,,,,,house_sales

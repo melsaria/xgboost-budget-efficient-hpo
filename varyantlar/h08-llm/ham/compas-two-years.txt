@@ -1,0 +1,7 @@
+[
+{"max_depth": 4, "learning_rate": 0.01, "min_child_weight": 3, "subsample": 0.8, "colsample_bytree": 0.8, "colsample_bylevel": 0.9, "gamma": 0.1, "reg_alpha": 0.01, "reg_lambda": 2.0, "transformed_target": false},
+{"max_depth": 3, "learning_rate": 0.02, "min_child_weight": 5, "subsample": 0.75, "colsample_bytree": 0.9, "colsample_bylevel": 0.8, "gamma": 0.5, "reg_alpha": 0.1, "reg_lambda": 3.0, "transformed_target": false},
+{"max_depth": 6, "learning_rate": 0.005, "min_child_weight": 2, "subsample": 0.85, "colsample_bytree": 0.7, "colsample_bylevel": 1.0, "gamma": 0.01, "reg_alpha": 0.001, "reg_lambda": 1.5, "transformed_target": false},
+{"max_depth": 2, "learning_rate": 0.05, "min_child_weight": 10, "subsample": 0.7, "colsample_bytree": 1.0, "colsample_bylevel": 1.0, "gamma": 1.0, "reg_alpha": 1.0, "reg_lambda": 2.5, "transformed_target": false},
+{"max_depth": 8, "learning_rate": 0.002, "min_child_weight": 8, "subsample": 0.6, "colsample_bytree": 0.6, "colsample_bylevel": 0.7, "gamma": 2.0, "reg_alpha": 0.5, "reg_lambda": 4.0, "transformed_target": false}
+]

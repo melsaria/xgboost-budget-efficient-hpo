@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 128" width="880" height="128" role="img" aria-label="Four headline numbers: G_test 1.183; +0.449 over F2; +0.251 from the blind LLM warm start; 26% of the classification validation gain lost on test." font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif">
+<title>Four headline numbers: G_test 1.183; +0.449 over F2; +0.251 from the blind LLM warm start; 26% of the classification validation gain lost on test.</title>
+<rect width="880" height="128" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="208.5" height="127" rx="10" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<path d="M0.5,10.5 Q0.5,0.5 10.5,0.5 H14 V127.5 H10.5 Q0.5,127.5 0.5,117.5 Z" fill="#257de0"/>
+<rect x="4.5" y="0.5" width="10" height="127" rx="0" fill="#ffffff"/>
+<text x="24" y="42" font-size="32" fill="#191919" text-anchor="start" font-weight="650" dominant-baseline="middle">1.183</text>
+<text x="24" y="80" font-size="13" fill="#191919" text-anchor="start" font-weight="400" dominant-baseline="middle">F1 on test at 100 trials</text>
+<text x="24" y="102" font-size="12" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="middle">95% CI [1.033, 1.328]</text>
+<rect x="224" y="0.5" width="208.5" height="127" rx="10" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<path d="M224,10.5 Q224,0.5 234,0.5 H237.5 V127.5 H234 Q224,127.5 224,117.5 Z" fill="#257de0"/>
+<rect x="228" y="0.5" width="10" height="127" rx="0" fill="#ffffff"/>
+<text x="247.5" y="42" font-size="32" fill="#191919" text-anchor="start" font-weight="650" dominant-baseline="middle">+0.449</text>
+<text x="247.5" y="80" font-size="13" fill="#191919" text-anchor="start" font-weight="400" dominant-baseline="middle">F1 over F2, same budget</text>
+<text x="247.5" y="102" font-size="12" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="middle">Holm p = 1.5 × 10⁻⁴</text>
+<rect x="447.5" y="0.5" width="208.5" height="127" rx="10" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<path d="M447.5,10.5 Q447.5,0.5 457.5,0.5 H461 V127.5 H457.5 Q447.5,127.5 447.5,117.5 Z" fill="#257de0"/>
+<rect x="451.5" y="0.5" width="10" height="127" rx="0" fill="#ffffff"/>
+<text x="471" y="42" font-size="32" fill="#191919" text-anchor="start" font-weight="650" dominant-baseline="middle">+0.251</text>
+<text x="471" y="80" font-size="13" fill="#191919" text-anchor="start" font-weight="400" dominant-baseline="middle">blind LLM over trials 1–50</text>
+<text x="471" y="102" font-size="12" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="middle">AUBC₅₀ · p = 7.8 × 10⁻⁵</text>
+<rect x="671" y="0.5" width="208.5" height="127" rx="10" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<path d="M671,10.5 Q671,0.5 681,0.5 H684.5 V127.5 H681 Q671,127.5 671,117.5 Z" fill="#ec4647"/>
+<rect x="675" y="0.5" width="10" height="127" rx="0" fill="#ffffff"/>
+<text x="694.5" y="42" font-size="32" fill="#191919" text-anchor="start" font-weight="650" dominant-baseline="middle">26%</text>
+<text x="694.5" y="80" font-size="13" fill="#191919" text-anchor="start" font-weight="400" dominant-baseline="middle">validation gain lost on test</text>
+<text x="694.5" y="102" font-size="12" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="middle">classification datasets</text>
+</svg>

@@ -1,0 +1,17 @@
+kol,egitim_sure_sn_ort,done_sure_sn_ort,done_sure_sn_toplam_5seed,kuyruklar
+baseline,2.286,4.4,22.0,"tur2-v2,tur2-v3"
+rs-g-cs,159.596,160.57999999999998,802.9,"tur2-v2,tur2-v3"
+tpe-cs,983.3,984.3199999999999,4921.599999999999,"tur2-v2,tur2-v3"
+rs-g-es,1838.7559999999999,1839.7599999999998,9198.8,"tur2-v2,tur2-v3"
+h04-tpe-es,1798.616,1799.6799999999998,8998.4,"tur2-v2,tur2-v3"
+h05-probst,78.674,79.96000000000001,399.8,"tur2-v2,tur2-v3"
+h06-tpe-cs-top5,90.354,91.46,457.29999999999995,"tur2-v2,tur2-v3"
+h04-tpe-es_s/set-deneme_par1,1.9581275000000002,,,
+rs-g-es_s/set-deneme_par1,1.8288360000000001,,,
+tpe(ESsiz)_s/set-deneme_tur1par2,2.7361615,,,
+tpe(ESsiz)_s/set-deneme_par1_tahmini(/c_refit),1.9261672237178022,,,
+rs-g(ESsiz)_s/set-deneme_tur1par2,1.9701764999999998,,,
+cv_sn_aday_set_tpecs_par1,6.019281034767627,,,
+cv_sn_aday_set_rsgcs_par1,3.590421327352524,,,
+cv_sn_aday_set_h04_par1,6.164719943106175,,,
+cv_sn_aday_set_rsges_par1,5.409409728050232,,,

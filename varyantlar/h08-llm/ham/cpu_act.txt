@@ -1,0 +1,5 @@
+[{"max_depth":6,"learning_rate":0.02,"min_child_weight":3,"subsample":0.8,"colsample_bytree":0.8,"colsample_bylevel":0.9,"gamma":1e-8,"reg_alpha":0.01,"reg_lambda":2.0,"transformed_target":false},
+{"max_depth":8,"learning_rate":0.01,"min_child_weight":5,"subsample":0.7,"colsample_bytree":0.7,"colsample_bylevel":0.8,"gamma":1e-8,"reg_alpha":0.1,"reg_lambda":3.0,"transformed_target":false},
+{"max_depth":4,"learning_rate":0.05,"min_child_weight":2,"subsample":0.85,"colsample_bytree":0.9,"colsample_bylevel":1.0,"gamma":1e-8,"reg_alpha":1e-8,"reg_lambda":1.0,"transformed_target":false},
+{"max_depth":6,"learning_rate":0.02,"min_child_weight":3,"subsample":0.8,"colsample_bytree":0.8,"colsample_bylevel":0.9,"gamma":1e-8,"reg_alpha":0.01,"reg_lambda":2.0,"transformed_target":true},
+{"max_depth":10,"learning_rate":0.005,"min_child_weight":10,"subsample":0.6,"colsample_bytree":0.6,"colsample_bylevel":0.7,"gamma":1e-8,"reg_alpha":1.0,"reg_lambda":4.0,"transformed_target":false}]

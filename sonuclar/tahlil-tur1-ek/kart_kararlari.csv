@@ -1,0 +1,4 @@
+kart,karar,ebeveyn,n_seed,ana_olcu,deger,GA95,p_wilcoxon40_veya_20,ongorulen,kirmizi_bayrak,sari_bayrak,not
+H01,TUT,baseline(C),5 (s0-4) + 5 taze (s5-9),G_ort^G (s0-4),0.501,[0.390;0.603],2.1e-08 (40 çift),~0.50 (keşif yeniden üretimi),0,2,"taze s5-9: G .429 [.255;.610] p=1.1e-4; Δclf +.0059 ∈[.004;.016], Δreg +.0047 ∈[.004;.008]"
+H02,İNCELE (teşhis bu tahlilde koşuldu; arıza bulunmadı; kapanış önerisi TUT),rs-g,5,ΔAUBC (G),0.166,[0.136;0.198],7.3e-07 (40 çift),[0;0.10],1,4,"electricity G_j=2.66>1.5 (ön-kayıtlı eşik); elec hariç ΔAUBC .083 p=7e-6; duvar-saati eşitlenmiş ΔG@T_rs(100) +.37"
+H03,TUT (K4 benimseme; kesin karar K5 test),rs-g-valsec,5,proxy_dB_kucuk4,0.0053,[0.0017;0.0084],0.0032 (20 çift),[0.001;0.008],0,1,"ayni_secim_orani .25 <.80; mekanik ihlal 0; house kontrol .0004"

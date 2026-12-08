@@ -1,0 +1,15 @@
+tur,kol,n,G_test_5seed (birincil tanım),G_test_fold<k (Grinsztajn fold'ları),G_test_fold<k elec hariç,G_test_payda_tamhavuz,kol_fold<k − RS400 test (set),|fark|<.001 set sayısı,G_j_test,G_j_val,ezber_alt_grubu
+payda/fold,h08-tpe-llm-n100 (F1),100,1.1825,1.1651,1.0971,1.1194,Magic:+0.0026 elect:+0.0048 bank-:-0.0003 compa:+0.0002 eye_m:+0.0081 cpu_a:-0.0007 house:+0.0000 Bike_:-0.0003,5,,,
+payda/fold,h08-tpe-llm-n100 (F1),50,1.0566,1.1258,1.0616,1.0004,Magic:+0.0007 elect:+0.0043 bank-:+0.0006 compa:+0.0002 eye_m:+0.0048 cpu_a:-0.0007 house:+0.0000 Bike_:-0.0001,6,,,
+payda/fold,"rs-g-es-n100 (F2, M3)",100,0.7339,0.9092,0.8654,0.6919,Magic:-0.0003 elect:+0.0016 bank-:+0.0005 compa:-0.0010 eye_m:-0.0073 cpu_a:-0.0012 house:-0.0035 Bike_:-0.0006,3,,,
+payda/fold,rs-g-cs-n100 (F3),100,0.787,1.0405,1.005,0.7315,Magic:+0.0009 elect:+0.0022 bank-:+0.0029 compa:-0.0010 eye_m:-0.0015 cpu_a:-0.0012 house:-0.0008 Bike_:-0.0019,2,,,
+payda/fold,rs-g (val-argmax),100,0.6965,0.7735,0.6998,0.6471,Magic:+0.0009 elect:+0.0022 bank-:-0.0007 compa:-0.0100 eye_m:-0.0035 cpu_a:-0.0042 house:-0.0008 Bike_:-0.0019,3,,,
+payda/fold,h02-tpe (val-argmax),100,0.9125,0.8178,0.6517,0.8689,Magic:-0.0013 elect:+0.0074 bank-:-0.0038 compa:-0.0202 eye_m:+0.0058 cpu_a:-0.0024 house:-0.0007 Bike_:-0.0010,2,,,
+"H08 ezber set dökümü (ΔAUBC_cs, F1 − tpe-cs, n ≤ 50)",MagicTelescope,AUBC50,,,,,,,0.4381,0.2319,True
+"H08 ezber set dökümü (ΔAUBC_cs, F1 − tpe-cs, n ≤ 50)",electricity,AUBC50,,,,,,,-0.0467,-0.0608,True
+"H08 ezber set dökümü (ΔAUBC_cs, F1 − tpe-cs, n ≤ 50)",bank-marketing,AUBC50,,,,,,,0.6486,0.2226,True
+"H08 ezber set dökümü (ΔAUBC_cs, F1 − tpe-cs, n ≤ 50)",compas-two-years,AUBC50,,,,,,,0.0434,-0.0712,False
+"H08 ezber set dökümü (ΔAUBC_cs, F1 − tpe-cs, n ≤ 50)",eye_movements,AUBC50,,,,,,,-0.1533,0.1037,False
+"H08 ezber set dökümü (ΔAUBC_cs, F1 − tpe-cs, n ≤ 50)",cpu_act,AUBC50,,,,,,,0.3932,0.1702,False
+"H08 ezber set dökümü (ΔAUBC_cs, F1 − tpe-cs, n ≤ 50)",house_sales,AUBC50,,,,,,,0.3438,0.3346,False
+"H08 ezber set dökümü (ΔAUBC_cs, F1 − tpe-cs, n ≤ 50)",Bike_Sharing_Demand,AUBC50,,,,,,,0.3404,0.3707,False

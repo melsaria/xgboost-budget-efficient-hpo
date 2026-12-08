@@ -1,0 +1,554 @@
+{
+ "_meta": {
+  "model": "claude-opus-5-5 (oturum modeli; general-purpose alt-ajan, taze ba\u011flam)",
+  "tarih": "2026-10-06",
+  "llm_arac_cagrisi_n_not": "Her ajan\u0131n usage.tool_uses=1; bu tek \u00e7a\u011fr\u0131 rapor teslim (SubagentHandback) \u00e7a\u011fr\u0131s\u0131d\u0131r \u2014 veri/dosya/web arac\u0131 kullan\u0131lmad\u0131 \u2192 veri eri\u015fimli ara\u00e7 \u00e7a\u011fr\u0131s\u0131 = 0",
+  "llm_gecersiz_n": 0,
+  "yeniden_isteme_n": 0,
+  "promptlar_sha256": "aa209fb15ff2a6771dcf69fe80ca1feb3fc5c4dd947ab3c553c2a7e3bd974b6c"
+ },
+ "MagicTelescope": {
+  "ajan": "A1",
+  "oneriler": [
+   {
+    "max_depth": 5,
+    "learning_rate": 0.02,
+    "min_child_weight": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.9,
+    "gamma": 0.1,
+    "reg_alpha": 0.01,
+    "reg_lambda": 2.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 4,
+    "learning_rate": 0.03,
+    "min_child_weight": 5,
+    "subsample": 0.75,
+    "colsample_bytree": 0.9,
+    "colsample_bylevel": 0.8,
+    "gamma": 0.5,
+    "reg_alpha": 0.1,
+    "reg_lambda": 3.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 7,
+    "learning_rate": 0.01,
+    "min_child_weight": 8,
+    "subsample": 0.7,
+    "colsample_bytree": 0.7,
+    "colsample_bylevel": 0.8,
+    "gamma": 1.0,
+    "reg_alpha": 1.0,
+    "reg_lambda": 2.5,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "min_child_weight": 2,
+    "subsample": 0.85,
+    "colsample_bytree": 1.0,
+    "colsample_bylevel": 1.0,
+    "gamma": 0.01,
+    "reg_alpha": 0.001,
+    "reg_lambda": 1.5,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 6,
+    "learning_rate": 0.005,
+    "min_child_weight": 1,
+    "subsample": 0.9,
+    "colsample_bytree": 0.6,
+    "colsample_bylevel": 0.7,
+    "gamma": 0.05,
+    "reg_alpha": 1e-05,
+    "reg_lambda": 1.0,
+    "transformed_target": false
+   }
+  ],
+  "llm_oneri_aralik_ici": 1,
+  "llm_oneri_sayisi": 5,
+  "llm_arac_cagrisi_n": 0
+ },
+ "electricity": {
+  "ajan": "A2",
+  "oneriler": [
+   {
+    "max_depth": 5,
+    "learning_rate": 0.02,
+    "min_child_weight": 5,
+    "subsample": 0.8,
+    "colsample_bytree": 0.9,
+    "colsample_bylevel": 0.9,
+    "gamma": 0.1,
+    "reg_alpha": 0.01,
+    "reg_lambda": 2.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 4,
+    "learning_rate": 0.03,
+    "min_child_weight": 10,
+    "subsample": 0.75,
+    "colsample_bytree": 0.85,
+    "colsample_bylevel": 1.0,
+    "gamma": 0.5,
+    "reg_alpha": 0.1,
+    "reg_lambda": 3.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 7,
+    "learning_rate": 0.01,
+    "min_child_weight": 15,
+    "subsample": 0.7,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.8,
+    "gamma": 1.0,
+    "reg_alpha": 1.0,
+    "reg_lambda": 2.5,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "min_child_weight": 3,
+    "subsample": 0.85,
+    "colsample_bytree": 1.0,
+    "colsample_bylevel": 1.0,
+    "gamma": 0.01,
+    "reg_alpha": 0.001,
+    "reg_lambda": 1.5,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 6,
+    "learning_rate": 0.005,
+    "min_child_weight": 30,
+    "subsample": 0.6,
+    "colsample_bytree": 0.7,
+    "colsample_bylevel": 0.9,
+    "gamma": 2.0,
+    "reg_alpha": 5.0,
+    "reg_lambda": 4.0,
+    "transformed_target": false
+   }
+  ],
+  "llm_oneri_aralik_ici": 1,
+  "llm_oneri_sayisi": 5,
+  "llm_arac_cagrisi_n": 0
+ },
+ "bank-marketing": {
+  "ajan": "A3",
+  "oneriler": [
+   {
+    "max_depth": 5,
+    "learning_rate": 0.02,
+    "min_child_weight": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.9,
+    "colsample_bylevel": 0.9,
+    "gamma": 0.1,
+    "reg_alpha": 0.01,
+    "reg_lambda": 2.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 4,
+    "learning_rate": 0.01,
+    "min_child_weight": 5,
+    "subsample": 0.75,
+    "colsample_bytree": 1.0,
+    "colsample_bylevel": 1.0,
+    "gamma": 0.5,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.5,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 7,
+    "learning_rate": 0.008,
+    "min_child_weight": 10,
+    "subsample": 0.7,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.8,
+    "gamma": 1.0,
+    "reg_alpha": 1.0,
+    "reg_lambda": 3.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "min_child_weight": 2,
+    "subsample": 0.85,
+    "colsample_bytree": 0.9,
+    "colsample_bylevel": 1.0,
+    "gamma": 1e-08,
+    "reg_alpha": 1e-08,
+    "reg_lambda": 1.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 9,
+    "learning_rate": 0.004,
+    "min_child_weight": 20,
+    "subsample": 0.6,
+    "colsample_bytree": 0.7,
+    "colsample_bylevel": 0.7,
+    "gamma": 2.0,
+    "reg_alpha": 5.0,
+    "reg_lambda": 4.0,
+    "transformed_target": false
+   }
+  ],
+  "llm_oneri_aralik_ici": 1,
+  "llm_oneri_sayisi": 5,
+  "llm_arac_cagrisi_n": 0
+ },
+ "compas-two-years": {
+  "ajan": "A4",
+  "oneriler": [
+   {
+    "max_depth": 4,
+    "learning_rate": 0.01,
+    "min_child_weight": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.9,
+    "gamma": 0.1,
+    "reg_alpha": 0.01,
+    "reg_lambda": 2.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 3,
+    "learning_rate": 0.02,
+    "min_child_weight": 5,
+    "subsample": 0.75,
+    "colsample_bytree": 0.9,
+    "colsample_bylevel": 0.8,
+    "gamma": 0.5,
+    "reg_alpha": 0.1,
+    "reg_lambda": 3.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 6,
+    "learning_rate": 0.005,
+    "min_child_weight": 2,
+    "subsample": 0.85,
+    "colsample_bytree": 0.7,
+    "colsample_bylevel": 1.0,
+    "gamma": 0.01,
+    "reg_alpha": 0.001,
+    "reg_lambda": 1.5,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 2,
+    "learning_rate": 0.05,
+    "min_child_weight": 10,
+    "subsample": 0.7,
+    "colsample_bytree": 1.0,
+    "colsample_bylevel": 1.0,
+    "gamma": 1.0,
+    "reg_alpha": 1.0,
+    "reg_lambda": 2.5,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 8,
+    "learning_rate": 0.002,
+    "min_child_weight": 8,
+    "subsample": 0.6,
+    "colsample_bytree": 0.6,
+    "colsample_bylevel": 0.7,
+    "gamma": 2.0,
+    "reg_alpha": 0.5,
+    "reg_lambda": 4.0,
+    "transformed_target": false
+   }
+  ],
+  "llm_oneri_aralik_ici": 1,
+  "llm_oneri_sayisi": 5,
+  "llm_arac_cagrisi_n": 0
+ },
+ "eye_movements": {
+  "ajan": "A5",
+  "oneriler": [
+   {
+    "max_depth": 5,
+    "learning_rate": 0.02,
+    "min_child_weight": 2,
+    "subsample": 0.8,
+    "colsample_bytree": 0.7,
+    "colsample_bylevel": 0.8,
+    "gamma": 0.1,
+    "reg_alpha": 0.01,
+    "reg_lambda": 2.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 4,
+    "learning_rate": 0.01,
+    "min_child_weight": 1,
+    "subsample": 0.7,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.9,
+    "gamma": 0.01,
+    "reg_alpha": 0.001,
+    "reg_lambda": 1.5,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 7,
+    "learning_rate": 0.01,
+    "min_child_weight": 5,
+    "subsample": 0.75,
+    "colsample_bytree": 0.6,
+    "colsample_bylevel": 0.7,
+    "gamma": 0.5,
+    "reg_alpha": 0.1,
+    "reg_lambda": 3.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 3,
+    "learning_rate": 0.04,
+    "min_child_weight": 3,
+    "subsample": 0.85,
+    "colsample_bytree": 0.75,
+    "colsample_bylevel": 0.75,
+    "gamma": 0.2,
+    "reg_alpha": 0.5,
+    "reg_lambda": 2.5,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 9,
+    "learning_rate": 0.005,
+    "min_child_weight": 10,
+    "subsample": 0.65,
+    "colsample_bytree": 0.55,
+    "colsample_bylevel": 0.6,
+    "gamma": 1.0,
+    "reg_alpha": 1.0,
+    "reg_lambda": 4.0,
+    "transformed_target": false
+   }
+  ],
+  "llm_oneri_aralik_ici": 1,
+  "llm_oneri_sayisi": 5,
+  "llm_arac_cagrisi_n": 0
+ },
+ "cpu_act": {
+  "ajan": "A6",
+  "oneriler": [
+   {
+    "max_depth": 6,
+    "learning_rate": 0.02,
+    "min_child_weight": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.9,
+    "gamma": 1e-08,
+    "reg_alpha": 0.01,
+    "reg_lambda": 2.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 8,
+    "learning_rate": 0.01,
+    "min_child_weight": 5,
+    "subsample": 0.7,
+    "colsample_bytree": 0.7,
+    "colsample_bylevel": 0.8,
+    "gamma": 1e-08,
+    "reg_alpha": 0.1,
+    "reg_lambda": 3.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "min_child_weight": 2,
+    "subsample": 0.85,
+    "colsample_bytree": 0.9,
+    "colsample_bylevel": 1.0,
+    "gamma": 1e-08,
+    "reg_alpha": 1e-08,
+    "reg_lambda": 1.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 6,
+    "learning_rate": 0.02,
+    "min_child_weight": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.9,
+    "gamma": 1e-08,
+    "reg_alpha": 0.01,
+    "reg_lambda": 2.0,
+    "transformed_target": true
+   },
+   {
+    "max_depth": 10,
+    "learning_rate": 0.005,
+    "min_child_weight": 10,
+    "subsample": 0.6,
+    "colsample_bytree": 0.6,
+    "colsample_bylevel": 0.7,
+    "gamma": 1e-08,
+    "reg_alpha": 1.0,
+    "reg_lambda": 4.0,
+    "transformed_target": false
+   }
+  ],
+  "llm_oneri_aralik_ici": 1,
+  "llm_oneri_sayisi": 5,
+  "llm_arac_cagrisi_n": 0
+ },
+ "house_sales": {
+  "ajan": "A7",
+  "oneriler": [
+   {
+    "max_depth": 6,
+    "learning_rate": 0.02,
+    "min_child_weight": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.9,
+    "gamma": 1e-08,
+    "reg_alpha": 0.01,
+    "reg_lambda": 2.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 8,
+    "learning_rate": 0.01,
+    "min_child_weight": 5,
+    "subsample": 0.7,
+    "colsample_bytree": 0.7,
+    "colsample_bylevel": 0.8,
+    "gamma": 1e-08,
+    "reg_alpha": 0.1,
+    "reg_lambda": 3.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "min_child_weight": 2,
+    "subsample": 0.85,
+    "colsample_bytree": 0.9,
+    "colsample_bylevel": 1.0,
+    "gamma": 1e-08,
+    "reg_alpha": 1e-08,
+    "reg_lambda": 1.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 6,
+    "learning_rate": 0.02,
+    "min_child_weight": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.9,
+    "gamma": 1e-08,
+    "reg_alpha": 0.01,
+    "reg_lambda": 2.0,
+    "transformed_target": true
+   },
+   {
+    "max_depth": 10,
+    "learning_rate": 0.005,
+    "min_child_weight": 10,
+    "subsample": 0.6,
+    "colsample_bytree": 0.6,
+    "colsample_bylevel": 0.7,
+    "gamma": 0.01,
+    "reg_alpha": 1.0,
+    "reg_lambda": 4.0,
+    "transformed_target": false
+   }
+  ],
+  "llm_oneri_aralik_ici": 1,
+  "llm_oneri_sayisi": 5,
+  "llm_arac_cagrisi_n": 0
+ },
+ "Bike_Sharing_Demand": {
+  "ajan": "A8",
+  "oneriler": [
+   {
+    "max_depth": 6,
+    "learning_rate": 0.02,
+    "min_child_weight": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.9,
+    "gamma": 1e-08,
+    "reg_alpha": 0.01,
+    "reg_lambda": 2.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 5,
+    "learning_rate": 0.03,
+    "min_child_weight": 5,
+    "subsample": 0.75,
+    "colsample_bytree": 0.9,
+    "colsample_bylevel": 0.8,
+    "gamma": 1e-08,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.5,
+    "transformed_target": true
+   },
+   {
+    "max_depth": 8,
+    "learning_rate": 0.01,
+    "min_child_weight": 8,
+    "subsample": 0.7,
+    "colsample_bytree": 0.7,
+    "colsample_bylevel": 0.8,
+    "gamma": 0.01,
+    "reg_alpha": 1.0,
+    "reg_lambda": 3.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "min_child_weight": 2,
+    "subsample": 0.9,
+    "colsample_bytree": 1.0,
+    "colsample_bylevel": 1.0,
+    "gamma": 1e-08,
+    "reg_alpha": 1e-08,
+    "reg_lambda": 1.0,
+    "transformed_target": false
+   },
+   {
+    "max_depth": 7,
+    "learning_rate": 0.015,
+    "min_child_weight": 15,
+    "subsample": 0.85,
+    "colsample_bytree": 0.6,
+    "colsample_bylevel": 0.7,
+    "gamma": 1e-08,
+    "reg_alpha": 0.5,
+    "reg_lambda": 2.5,
+    "transformed_target": true
+   }
+  ],
+  "llm_oneri_aralik_ici": 1,
+  "llm_oneri_sayisi": 5,
+  "llm_arac_cagrisi_n": 0
+ }
+}

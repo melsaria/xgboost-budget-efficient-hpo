@@ -1,0 +1,1258 @@
+kart,esik,deger,sinir,asildi
+H01/H04,LLM-d1 (F1 deneme 1)@1 MagicTelescope ham Δ_test vs C > .025,0.00377,0.025,0
+H01/H04,LLM-d1 (F1 deneme 1)@1 electricity ham Δ_test vs C > .025,-0.01626,0.025,0
+H01/H04,LLM-d1 (F1 deneme 1)@1 bank-marketing ham Δ_test vs C > .025,0.00936,0.025,0
+H01/H04,LLM-d1 (F1 deneme 1)@1 compas-two-years ham Δ_test vs C > .025,0.00825,0.025,0
+H01/H04,LLM-d1 (F1 deneme 1)@1 eye_movements ham Δ_test vs C > .025,-0.00963,0.025,0
+H01/H04,LLM-d1 (F1 deneme 1)@1 cpu_act ham Δ_test vs C > .025,0.00422,0.025,0
+H01/H04,LLM-d1 (F1 deneme 1)@1 house_sales ham Δ_test vs C > .025,0.01363,0.025,0
+H01/H04,LLM-d1 (F1 deneme 1)@1 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00523,0.025,0
+H02,LLM-d1 (F1 deneme 1)@1 Δclf_test vs C > .036,-0.0009,0.036,0
+H02,LLM-d1 (F1 deneme 1)@1 Δreg_test vs C > .016,0.00769,0.016,0
+H02/H04,"LLM-d1 (F1 deneme 1)@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.55069,1.5,0
+H02/H04,"LLM-d1 (F1 deneme 1)@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.97344,1.5,0
+H02/H04,"LLM-d1 (F1 deneme 1)@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.7118,1.5,0
+Z5,LLM-d1 (F1 deneme 1)@1 compas test (seed maks) > .72,0.69415,0.72,0
+H01 Ek D,LLM-d1 (F1 deneme 1)@1 bank test (seed maks) > .8295,0.81413,0.8295,0
+H01/H04,h01-es-lr005@1 MagicTelescope ham Δ_test vs C > .025,0.00185,0.025,0
+H01/H04,h01-es-lr005@1 electricity ham Δ_test vs C > .025,0.00481,0.025,0
+H01/H04,h01-es-lr005@1 bank-marketing ham Δ_test vs C > .025,0.0045,0.025,0
+H01/H04,h01-es-lr005@1 compas-two-years ham Δ_test vs C > .025,0.01189,0.025,0
+H01/H04,h01-es-lr005@1 eye_movements ham Δ_test vs C > .025,0.00338,0.025,0
+H01/H04,h01-es-lr005@1 cpu_act ham Δ_test vs C > .025,0.0015,0.025,0
+H01/H04,h01-es-lr005@1 house_sales ham Δ_test vs C > .025,0.01126,0.025,0
+H01/H04,h01-es-lr005@1 Bike_Sharing_Demand ham Δ_test vs C > .025,0.002,0.025,0
+H02,h01-es-lr005@1 Δclf_test vs C > .036,0.00528,0.036,0
+H02,h01-es-lr005@1 Δreg_test vs C > .016,0.00492,0.016,0
+H02/H04,"h01-es-lr005@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.27015,1.5,0
+H02/H04,"h01-es-lr005@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.80439,1.5,0
+H02/H04,"h01-es-lr005@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.27236,1.5,0
+Z5,h01-es-lr005@1 compas test (seed maks) > .72,0.68744,0.72,0
+H01 Ek D,h01-es-lr005@1 bank test (seed maks) > .8295,0.81143,0.8295,0
+H01/H04,h02-tpe (val-argmax)@1 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@1 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@1 bank-marketing ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@1 compas-two-years ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@1 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@1 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@1 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@1 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,h02-tpe (val-argmax)@1 Δclf_test vs C > .036,0.0,0.036,0
+H02,h02-tpe (val-argmax)@1 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"h02-tpe (val-argmax)@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"h02-tpe (val-argmax)@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"h02-tpe (val-argmax)@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,h02-tpe (val-argmax)@1 compas test (seed maks) > .72,0.67402,0.72,0
+H01 Ek D,h02-tpe (val-argmax)@1 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,h02-tpe (val-argmax)@2 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@2 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@2 bank-marketing ham Δ_test vs C > .025,-0.00099,0.025,0
+H01/H04,h02-tpe (val-argmax)@2 compas-two-years ham Δ_test vs C > .025,0.00422,0.025,0
+H01/H04,h02-tpe (val-argmax)@2 eye_movements ham Δ_test vs C > .025,-0.00738,0.025,0
+H01/H04,h02-tpe (val-argmax)@2 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@2 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@2 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,h02-tpe (val-argmax)@2 Δclf_test vs C > .036,-0.00083,0.036,0
+H02,h02-tpe (val-argmax)@2 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"h02-tpe (val-argmax)@2 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"h02-tpe (val-argmax)@2 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"h02-tpe (val-argmax)@2 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,h02-tpe (val-argmax)@2 compas test (seed maks) > .72,0.67593,0.72,0
+H01 Ek D,h02-tpe (val-argmax)@2 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,h02-tpe (val-argmax)@5 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,h02-tpe (val-argmax)@5 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@5 bank-marketing ham Δ_test vs C > .025,0.00072,0.025,0
+H01/H04,h02-tpe (val-argmax)@5 compas-two-years ham Δ_test vs C > .025,0.00364,0.025,0
+H01/H04,h02-tpe (val-argmax)@5 eye_movements ham Δ_test vs C > .025,-0.00313,0.025,0
+H01/H04,h02-tpe (val-argmax)@5 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h02-tpe (val-argmax)@5 house_sales ham Δ_test vs C > .025,0.00194,0.025,0
+H01/H04,h02-tpe (val-argmax)@5 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,h02-tpe (val-argmax)@5 Δclf_test vs C > .036,0.00018,0.036,0
+H02,h02-tpe (val-argmax)@5 Δreg_test vs C > .016,0.00065,0.016,0
+H02/H04,"h02-tpe (val-argmax)@5 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"h02-tpe (val-argmax)@5 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.13869,1.5,0
+H02/H04,"h02-tpe (val-argmax)@5 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,h02-tpe (val-argmax)@5 compas test (seed maks) > .72,0.68265,0.72,0
+H01 Ek D,h02-tpe (val-argmax)@5 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,h02-tpe (val-argmax)@10 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,h02-tpe (val-argmax)@10 electricity ham Δ_test vs C > .025,0.001,0.025,0
+H01/H04,h02-tpe (val-argmax)@10 bank-marketing ham Δ_test vs C > .025,0.00639,0.025,0
+H01/H04,h02-tpe (val-argmax)@10 compas-two-years ham Δ_test vs C > .025,0.00249,0.025,0
+H01/H04,h02-tpe (val-argmax)@10 eye_movements ham Δ_test vs C > .025,-0.00563,0.025,0
+H01/H04,h02-tpe (val-argmax)@10 cpu_act ham Δ_test vs C > .025,0.00095,0.025,0
+H01/H04,h02-tpe (val-argmax)@10 house_sales ham Δ_test vs C > .025,0.01041,0.025,0
+H01/H04,h02-tpe (val-argmax)@10 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00275,0.025,0
+H02,h02-tpe (val-argmax)@10 Δclf_test vs C > .036,0.00078,0.036,0
+H02,h02-tpe (val-argmax)@10 Δreg_test vs C > .016,0.0047,0.016,0
+H02/H04,"h02-tpe (val-argmax)@10 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"h02-tpe (val-argmax)@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.74373,1.5,0
+H02/H04,"h02-tpe (val-argmax)@10 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.37433,1.5,0
+Z5,h02-tpe (val-argmax)@10 compas test (seed maks) > .72,0.68073,0.72,0
+H01 Ek D,h02-tpe (val-argmax)@10 bank test (seed maks) > .8295,0.81188,0.8295,0
+H01/H04,h02-tpe (val-argmax)@20 MagicTelescope ham Δ_test vs C > .025,0.00214,0.025,0
+H01/H04,h02-tpe (val-argmax)@20 electricity ham Δ_test vs C > .025,0.01095,0.025,0
+H01/H04,h02-tpe (val-argmax)@20 bank-marketing ham Δ_test vs C > .025,0.00666,0.025,0
+H01/H04,h02-tpe (val-argmax)@20 compas-two-years ham Δ_test vs C > .025,0.00575,0.025,0
+H01/H04,h02-tpe (val-argmax)@20 eye_movements ham Δ_test vs C > .025,0.00713,0.025,0
+H01/H04,h02-tpe (val-argmax)@20 cpu_act ham Δ_test vs C > .025,0.00178,0.025,0
+H01/H04,h02-tpe (val-argmax)@20 house_sales ham Δ_test vs C > .025,0.0128,0.025,0
+H01/H04,h02-tpe (val-argmax)@20 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00521,0.025,0
+H02,h02-tpe (val-argmax)@20 Δclf_test vs C > .036,0.00653,0.036,0
+H02,h02-tpe (val-argmax)@20 Δreg_test vs C > .016,0.0066,0.016,0
+H02/H04,"h02-tpe (val-argmax)@20 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.31171,1.5,0
+H02/H04,"h02-tpe (val-argmax)@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.91464,1.5,0
+H02/H04,"h02-tpe (val-argmax)@20 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.70882,1.5,0
+Z5,h02-tpe (val-argmax)@20 compas test (seed maks) > .72,0.68265,0.72,0
+H01 Ek D,h02-tpe (val-argmax)@20 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,h02-tpe (val-argmax)@50 MagicTelescope ham Δ_test vs C > .025,-0.00043,0.025,0
+H01/H04,h02-tpe (val-argmax)@50 electricity ham Δ_test vs C > .025,0.0133,0.025,0
+H01/H04,h02-tpe (val-argmax)@50 bank-marketing ham Δ_test vs C > .025,0.00558,0.025,0
+H01/H04,h02-tpe (val-argmax)@50 compas-two-years ham Δ_test vs C > .025,0.00882,0.025,0
+H01/H04,h02-tpe (val-argmax)@50 eye_movements ham Δ_test vs C > .025,0.00388,0.025,0
+H01/H04,h02-tpe (val-argmax)@50 cpu_act ham Δ_test vs C > .025,0.00214,0.025,0
+H01/H04,h02-tpe (val-argmax)@50 house_sales ham Δ_test vs C > .025,0.01553,0.025,0
+H01/H04,h02-tpe (val-argmax)@50 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00649,0.025,0
+H02,h02-tpe (val-argmax)@50 Δclf_test vs C > .036,0.00623,0.036,0
+H02,h02-tpe (val-argmax)@50 Δreg_test vs C > .016,0.00805,0.016,0
+H02/H04,"h02-tpe (val-argmax)@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.06234,1.5,0
+H02/H04,"h02-tpe (val-argmax)@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.10931,1.5,0
+H02/H04,"h02-tpe (val-argmax)@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.88318,1.5,0
+Z5,h02-tpe (val-argmax)@50 compas test (seed maks) > .72,0.68265,0.72,0
+H01 Ek D,h02-tpe (val-argmax)@50 bank test (seed maks) > .8295,0.81368,0.8295,0
+H01/H04,h02-tpe (val-argmax)@100 MagicTelescope ham Δ_test vs C > .025,0.00285,0.025,0
+H01/H04,h02-tpe (val-argmax)@100 electricity ham Δ_test vs C > .025,0.01456,0.025,0
+H01/H04,h02-tpe (val-argmax)@100 bank-marketing ham Δ_test vs C > .025,0.00522,0.025,0
+H01/H04,h02-tpe (val-argmax)@100 compas-two-years ham Δ_test vs C > .025,0.00192,0.025,0
+H01/H04,h02-tpe (val-argmax)@100 eye_movements ham Δ_test vs C > .025,0.01676,0.025,0
+H01/H04,h02-tpe (val-argmax)@100 cpu_act ham Δ_test vs C > .025,0.00303,0.025,0
+H01/H04,h02-tpe (val-argmax)@100 house_sales ham Δ_test vs C > .025,0.01561,0.025,0
+H01/H04,h02-tpe (val-argmax)@100 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00738,0.025,0
+H02,h02-tpe (val-argmax)@100 Δclf_test vs C > .036,0.00826,0.036,0
+H02,h02-tpe (val-argmax)@100 Δreg_test vs C > .016,0.00867,0.016,0
+H02/H04,"h02-tpe (val-argmax)@100 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.41562,1.5,0
+H02/H04,"h02-tpe (val-argmax)@100 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.11504,1.5,0
+H02/H04,"h02-tpe (val-argmax)@100 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.00401,1.5,0
+Z5,h02-tpe (val-argmax)@100 compas test (seed maks) > .72,0.68265,0.72,0
+H01 Ek D,h02-tpe (val-argmax)@100 bank test (seed maks) > .8295,0.81323,0.8295,0
+H01/H04,h03-cvsec@10 bank-marketing ham Δ_test vs C > .025,0.00603,0.025,0
+H01/H04,h03-cvsec@10 compas-two-years ham Δ_test vs C > .025,0.00825,0.025,0
+H01/H04,h03-cvsec@10 eye_movements ham Δ_test vs C > .025,-0.00388,0.025,0
+H01/H04,h03-cvsec@10 cpu_act ham Δ_test vs C > .025,0.0042,0.025,0
+H01/H04,h03-cvsec@10 house_sales ham Δ_test vs C > .025,0.01041,0.025,0
+H02,h03-cvsec@10 Δclf_test vs C > .036,0.00347,0.036,0
+H02,h03-cvsec@10 Δreg_test vs C > .016,0.00731,0.016,0
+H02/H04,"h03-cvsec@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.74373,1.5,0
+Z5,h03-cvsec@10 compas test (seed maks) > .72,0.68456,0.72,0
+H01 Ek D,h03-cvsec@10 bank test (seed maks) > .8295,0.81188,0.8295,0
+H01/H04,h03-cvsec@20 bank-marketing ham Δ_test vs C > .025,0.00792,0.025,0
+H01/H04,h03-cvsec@20 compas-two-years ham Δ_test vs C > .025,0.00825,0.025,0
+H01/H04,h03-cvsec@20 eye_movements ham Δ_test vs C > .025,-0.00313,0.025,0
+H01/H04,h03-cvsec@20 cpu_act ham Δ_test vs C > .025,0.00392,0.025,0
+H01/H04,h03-cvsec@20 house_sales ham Δ_test vs C > .025,0.01207,0.025,0
+H02,h03-cvsec@20 Δclf_test vs C > .036,0.00435,0.036,0
+H02,h03-cvsec@20 Δreg_test vs C > .016,0.00799,0.016,0
+H02/H04,"h03-cvsec@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.86193,1.5,0
+Z5,h03-cvsec@20 compas test (seed maks) > .72,0.68456,0.72,0
+H01 Ek D,h03-cvsec@20 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,h03-cvsec@50 bank-marketing ham Δ_test vs C > .025,0.00711,0.025,0
+H01/H04,h03-cvsec@50 compas-two-years ham Δ_test vs C > .025,0.01208,0.025,0
+H01/H04,h03-cvsec@50 eye_movements ham Δ_test vs C > .025,0.00013,0.025,0
+H01/H04,h03-cvsec@50 cpu_act ham Δ_test vs C > .025,0.00401,0.025,0
+H01/H04,h03-cvsec@50 house_sales ham Δ_test vs C > .025,0.01392,0.025,0
+H02,h03-cvsec@50 Δclf_test vs C > .036,0.00644,0.036,0
+H02,h03-cvsec@50 Δreg_test vs C > .016,0.00897,0.016,0
+H02/H04,"h03-cvsec@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.99463,1.5,0
+Z5,h03-cvsec@50 compas test (seed maks) > .72,0.69511,0.72,0
+H01 Ek D,h03-cvsec@50 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,h04-tpe-es@1 MagicTelescope ham Δ_test vs C > .025,0.0005,0.025,0
+H01/H04,h04-tpe-es@1 electricity ham Δ_test vs C > .025,0.00846,0.025,0
+H01/H04,h04-tpe-es@1 bank-marketing ham Δ_test vs C > .025,0.00216,0.025,0
+H01/H04,h04-tpe-es@1 compas-two-years ham Δ_test vs C > .025,0.01151,0.025,0
+H01/H04,h04-tpe-es@1 eye_movements ham Δ_test vs C > .025,-0.01951,0.025,0
+H01/H04,h04-tpe-es@1 cpu_act ham Δ_test vs C > .025,-7e-05,0.025,0
+H01/H04,h04-tpe-es@1 house_sales ham Δ_test vs C > .025,0.0003,0.025,0
+H01/H04,h04-tpe-es@1 Bike_Sharing_Demand ham Δ_test vs C > .025,-0.00027,0.025,0
+H02,h04-tpe-es@1 Δclf_test vs C > .036,0.00062,0.036,0
+H02,h04-tpe-es@1 Δreg_test vs C > .016,-2e-05,0.016,0
+H02/H04,"h04-tpe-es@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.07273,1.5,0
+H02/H04,"h04-tpe-es@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.02155,1.5,0
+H02/H04,"h04-tpe-es@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.03737,1.5,0
+Z5,h04-tpe-es@1 compas test (seed maks) > .72,0.69223,0.72,0
+H01 Ek D,h04-tpe-es@1 bank test (seed maks) > .8295,0.80963,0.8295,0
+H01/H04,h04-tpe-es@2 MagicTelescope ham Δ_test vs C > .025,-0.00263,0.025,0
+H01/H04,h04-tpe-es@2 electricity ham Δ_test vs C > .025,0.00846,0.025,0
+H01/H04,h04-tpe-es@2 bank-marketing ham Δ_test vs C > .025,0.00306,0.025,0
+H01/H04,h04-tpe-es@2 compas-two-years ham Δ_test vs C > .025,0.00556,0.025,0
+H01/H04,h04-tpe-es@2 eye_movements ham Δ_test vs C > .025,-0.02714,0.025,0
+H01/H04,h04-tpe-es@2 cpu_act ham Δ_test vs C > .025,-7e-05,0.025,0
+H01/H04,h04-tpe-es@2 house_sales ham Δ_test vs C > .025,0.0003,0.025,0
+H01/H04,h04-tpe-es@2 Bike_Sharing_Demand ham Δ_test vs C > .025,-0.00027,0.025,0
+H02,h04-tpe-es@2 Δclf_test vs C > .036,-0.00254,0.036,0
+H02,h04-tpe-es@2 Δreg_test vs C > .016,-2e-05,0.016,0
+H02/H04,"h04-tpe-es@2 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.38445,1.5,0
+H02/H04,"h04-tpe-es@2 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.02155,1.5,0
+H02/H04,"h04-tpe-es@2 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.03737,1.5,0
+Z5,h04-tpe-es@2 compas test (seed maks) > .72,0.67593,0.72,0
+H01 Ek D,h04-tpe-es@2 bank test (seed maks) > .8295,0.80963,0.8295,0
+H01/H04,h04-tpe-es@5 MagicTelescope ham Δ_test vs C > .025,0.00164,0.025,0
+H01/H04,h04-tpe-es@5 electricity ham Δ_test vs C > .025,0.00846,0.025,0
+H01/H04,h04-tpe-es@5 bank-marketing ham Δ_test vs C > .025,0.00216,0.025,0
+H01/H04,h04-tpe-es@5 compas-two-years ham Δ_test vs C > .025,0.00844,0.025,0
+H01/H04,h04-tpe-es@5 eye_movements ham Δ_test vs C > .025,-0.02852,0.025,0
+H01/H04,h04-tpe-es@5 cpu_act ham Δ_test vs C > .025,-7e-05,0.025,0
+H01/H04,h04-tpe-es@5 house_sales ham Δ_test vs C > .025,0.00098,0.025,0
+H01/H04,h04-tpe-es@5 Bike_Sharing_Demand ham Δ_test vs C > .025,-0.00027,0.025,0
+H02,h04-tpe-es@5 Δclf_test vs C > .036,-0.00156,0.036,0
+H02,h04-tpe-es@5 Δreg_test vs C > .016,0.00021,0.016,0
+H02/H04,"h04-tpe-es@5 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.23898,1.5,0
+H02/H04,"h04-tpe-es@5 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.07021,1.5,0
+H02/H04,"h04-tpe-es@5 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.03737,1.5,0
+Z5,h04-tpe-es@5 compas test (seed maks) > .72,0.67593,0.72,0
+H01 Ek D,h04-tpe-es@5 bank test (seed maks) > .8295,0.80693,0.8295,0
+H01/H04,h04-tpe-es@10 MagicTelescope ham Δ_test vs C > .025,0.00057,0.025,0
+H01/H04,h04-tpe-es@10 electricity ham Δ_test vs C > .025,0.00846,0.025,0
+H01/H04,h04-tpe-es@10 bank-marketing ham Δ_test vs C > .025,0.00711,0.025,0
+H01/H04,h04-tpe-es@10 compas-two-years ham Δ_test vs C > .025,0.01074,0.025,0
+H01/H04,h04-tpe-es@10 eye_movements ham Δ_test vs C > .025,-0.01213,0.025,0
+H01/H04,h04-tpe-es@10 cpu_act ham Δ_test vs C > .025,0.00398,0.025,0
+H01/H04,h04-tpe-es@10 house_sales ham Δ_test vs C > .025,0.01141,0.025,0
+H01/H04,h04-tpe-es@10 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00179,0.025,0
+H02,h04-tpe-es@10 Δclf_test vs C > .036,0.00295,0.036,0
+H02,h04-tpe-es@10 Δreg_test vs C > .016,0.00573,0.016,0
+H02/H04,"h04-tpe-es@10 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.08312,1.5,0
+H02/H04,"h04-tpe-es@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.8149,1.5,0
+H02/H04,"h04-tpe-es@10 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.24342,1.5,0
+Z5,h04-tpe-es@10 compas test (seed maks) > .72,0.68456,0.72,0
+H01 Ek D,h04-tpe-es@10 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,h04-tpe-es@20 MagicTelescope ham Δ_test vs C > .025,0.00142,0.025,0
+H01/H04,h04-tpe-es@20 electricity ham Δ_test vs C > .025,0.0081,0.025,0
+H01/H04,h04-tpe-es@20 bank-marketing ham Δ_test vs C > .025,0.00603,0.025,0
+H01/H04,h04-tpe-es@20 compas-two-years ham Δ_test vs C > .025,0.01016,0.025,0
+H01/H04,h04-tpe-es@20 eye_movements ham Δ_test vs C > .025,-0.00538,0.025,0
+H01/H04,h04-tpe-es@20 cpu_act ham Δ_test vs C > .025,0.00344,0.025,0
+H01/H04,h04-tpe-es@20 house_sales ham Δ_test vs C > .025,0.0145,0.025,0
+H01/H04,h04-tpe-es@20 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0048,0.025,0
+H02,h04-tpe-es@20 Δclf_test vs C > .036,0.00407,0.036,0
+H02,h04-tpe-es@20 Δreg_test vs C > .016,0.00758,0.016,0
+H02/H04,"h04-tpe-es@20 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.20781,1.5,0
+H02/H04,"h04-tpe-es@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.03572,1.5,0
+H02/H04,"h04-tpe-es@20 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.65246,1.5,0
+Z5,h04-tpe-es@20 compas test (seed maks) > .72,0.68265,0.72,0
+H01 Ek D,h04-tpe-es@20 bank test (seed maks) > .8295,0.81143,0.8295,0
+H01/H04,h04-tpe-es@50 MagicTelescope ham Δ_test vs C > .025,0.00178,0.025,0
+H01/H04,h04-tpe-es@50 electricity ham Δ_test vs C > .025,0.01033,0.025,0
+H01/H04,h04-tpe-es@50 bank-marketing ham Δ_test vs C > .025,0.00495,0.025,0
+H01/H04,h04-tpe-es@50 compas-two-years ham Δ_test vs C > .025,0.01112,0.025,0
+H01/H04,h04-tpe-es@50 eye_movements ham Δ_test vs C > .025,0.00213,0.025,0
+H01/H04,h04-tpe-es@50 cpu_act ham Δ_test vs C > .025,0.00402,0.025,0
+H01/H04,h04-tpe-es@50 house_sales ham Δ_test vs C > .025,0.01506,0.025,0
+H01/H04,h04-tpe-es@50 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00669,0.025,0
+H02,h04-tpe-es@50 Δclf_test vs C > .036,0.00606,0.036,0
+H02,h04-tpe-es@50 Δreg_test vs C > .016,0.00859,0.016,0
+H02/H04,"h04-tpe-es@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.25976,1.5,0
+H02/H04,"h04-tpe-es@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.07582,1.5,0
+H02/H04,"h04-tpe-es@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.91017,1.5,0
+Z5,h04-tpe-es@50 compas test (seed maks) > .72,0.68744,0.72,0
+H01 Ek D,h04-tpe-es@50 bank test (seed maks) > .8295,0.80918,0.8295,0
+H01/H04,h05-probst@1 MagicTelescope ham Δ_test vs C > .025,0.00399,0.025,0
+H01/H04,h05-probst@1 electricity ham Δ_test vs C > .025,0.00883,0.025,0
+H01/H04,h05-probst@1 bank-marketing ham Δ_test vs C > .025,-0.01251,0.025,0
+H01/H04,h05-probst@1 compas-two-years ham Δ_test vs C > .025,-0.05216,0.025,0
+H01/H04,h05-probst@1 eye_movements ham Δ_test vs C > .025,0.01201,0.025,0
+H01/H04,h05-probst@1 cpu_act ham Δ_test vs C > .025,0.00426,0.025,0
+H01/H04,h05-probst@1 house_sales ham Δ_test vs C > .025,0.01274,0.025,0
+H02,h05-probst@1 Δclf_test vs C > .036,-0.00797,0.036,0
+H02,h05-probst@1 Δreg_test vs C > .016,0.0085,0.016,0
+H02/H04,"h05-probst@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.58186,1.5,0
+H02/H04,"h05-probst@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.91002,1.5,0
+Z5,h05-probst@1 compas test (seed maks) > .72,0.62224,0.72,0
+H01 Ek D,h05-probst@1 bank test (seed maks) > .8295,0.80243,0.8295,0
+H01/H04,h06-tpe-cs-top5@50 MagicTelescope ham Δ_test vs C > .025,0.00463,0.025,0
+H01/H04,h06-tpe-cs-top5@50 electricity ham Δ_test vs C > .025,0.01399,0.025,0
+H01/H04,h06-tpe-cs-top5@50 bank-marketing ham Δ_test vs C > .025,0.00738,0.025,0
+H01/H04,h06-tpe-cs-top5@50 compas-two-years ham Δ_test vs C > .025,0.01304,0.025,0
+H01/H04,h06-tpe-cs-top5@50 eye_movements ham Δ_test vs C > .025,0.01576,0.025,0
+H01/H04,h06-tpe-cs-top5@50 cpu_act ham Δ_test vs C > .025,0.00428,0.025,0
+H01/H04,h06-tpe-cs-top5@50 house_sales ham Δ_test vs C > .025,0.01587,0.025,0
+H01/H04,h06-tpe-cs-top5@50 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00756,0.025,0
+H02,h06-tpe-cs-top5@50 Δclf_test vs C > .036,0.01096,0.036,0
+H02,h06-tpe-cs-top5@50 Δreg_test vs C > .016,0.00924,0.016,0
+H02/H04,"h06-tpe-cs-top5@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.67538,1.5,0
+H02/H04,"h06-tpe-cs-top5@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.13369,1.5,0
+H02/H04,"h06-tpe-cs-top5@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.02869,1.5,0
+Z5,h06-tpe-cs-top5@50 compas test (seed maks) > .72,0.69799,0.72,0
+H01 Ek D,h06-tpe-cs-top5@50 bank test (seed maks) > .8295,0.81413,0.8295,0
+H01/H04,h08-tpe-llm-n100 (F1)@1 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@1 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@1 bank-marketing ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@1 compas-two-years ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@1 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@1 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@1 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@1 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,h08-tpe-llm-n100 (F1)@1 Δclf_test vs C > .036,0.0,0.036,0
+H02,h08-tpe-llm-n100 (F1)@1 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"h08-tpe-llm-n100 (F1)@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,h08-tpe-llm-n100 (F1)@1 compas test (seed maks) > .72,0.67402,0.72,0
+H01 Ek D,h08-tpe-llm-n100 (F1)@1 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,h08-tpe-llm-n100 (F1)@2 MagicTelescope ham Δ_test vs C > .025,0.0037,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@2 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@2 bank-marketing ham Δ_test vs C > .025,0.00936,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@2 compas-two-years ham Δ_test vs C > .025,0.00825,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@2 eye_movements ham Δ_test vs C > .025,-0.00763,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@2 cpu_act ham Δ_test vs C > .025,0.00422,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@2 house_sales ham Δ_test vs C > .025,0.01363,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@2 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00523,0.025,0
+H02,h08-tpe-llm-n100 (F1)@2 Δclf_test vs C > .036,0.00274,0.036,0
+H02,h08-tpe-llm-n100 (F1)@2 Δreg_test vs C > .016,0.00769,0.016,0
+H02/H04,"h08-tpe-llm-n100 (F1)@2 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.5403,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@2 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.97344,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@2 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.7118,1.5,0
+Z5,h08-tpe-llm-n100 (F1)@2 compas test (seed maks) > .72,0.69415,0.72,0
+H01 Ek D,h08-tpe-llm-n100 (F1)@2 bank test (seed maks) > .8295,0.81413,0.8295,0
+H01/H04,h08-tpe-llm-n100 (F1)@5 MagicTelescope ham Δ_test vs C > .025,0.00363,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@5 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@5 bank-marketing ham Δ_test vs C > .025,0.00873,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@5 compas-two-years ham Δ_test vs C > .025,0.00844,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@5 eye_movements ham Δ_test vs C > .025,-0.00763,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@5 cpu_act ham Δ_test vs C > .025,0.00415,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@5 house_sales ham Δ_test vs C > .025,0.01369,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@5 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00521,0.025,0
+H02,h08-tpe-llm-n100 (F1)@5 Δclf_test vs C > .036,0.00263,0.036,0
+H02,h08-tpe-llm-n100 (F1)@5 Δreg_test vs C > .016,0.00768,0.016,0
+H02/H04,"h08-tpe-llm-n100 (F1)@5 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.52991,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@5 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.97808,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@5 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.70914,1.5,0
+Z5,h08-tpe-llm-n100 (F1)@5 compas test (seed maks) > .72,0.69415,0.72,0
+H01 Ek D,h08-tpe-llm-n100 (F1)@5 bank test (seed maks) > .8295,0.81413,0.8295,0
+H01/H04,h08-tpe-llm-n100 (F1)@10 MagicTelescope ham Δ_test vs C > .025,0.00363,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@10 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@10 bank-marketing ham Δ_test vs C > .025,0.009,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@10 compas-two-years ham Δ_test vs C > .025,0.0092,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@10 eye_movements ham Δ_test vs C > .025,-0.00763,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@10 cpu_act ham Δ_test vs C > .025,0.00415,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@10 house_sales ham Δ_test vs C > .025,0.01369,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@10 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00481,0.025,0
+H02,h08-tpe-llm-n100 (F1)@10 Δclf_test vs C > .036,0.00284,0.036,0
+H02,h08-tpe-llm-n100 (F1)@10 Δreg_test vs C > .016,0.00755,0.016,0
+H02/H04,"h08-tpe-llm-n100 (F1)@10 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.52991,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.97808,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@10 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.65456,1.5,0
+Z5,h08-tpe-llm-n100 (F1)@10 compas test (seed maks) > .72,0.69415,0.72,0
+H01 Ek D,h08-tpe-llm-n100 (F1)@10 bank test (seed maks) > .8295,0.81413,0.8295,0
+H01/H04,h08-tpe-llm-n100 (F1)@20 MagicTelescope ham Δ_test vs C > .025,0.00406,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@20 electricity ham Δ_test vs C > .025,0.01102,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@20 bank-marketing ham Δ_test vs C > .025,0.0072,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@20 compas-two-years ham Δ_test vs C > .025,0.01074,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@20 eye_movements ham Δ_test vs C > .025,0.00363,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@20 cpu_act ham Δ_test vs C > .025,0.00396,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@20 house_sales ham Δ_test vs C > .025,0.01389,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@20 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00663,0.025,0
+H02,h08-tpe-llm-n100 (F1)@20 Δclf_test vs C > .036,0.00733,0.036,0
+H02,h08-tpe-llm-n100 (F1)@20 Δreg_test vs C > .016,0.00816,0.016,0
+H02/H04,"h08-tpe-llm-n100 (F1)@20 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.59225,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.99206,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@20 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.90182,1.5,0
+Z5,h08-tpe-llm-n100 (F1)@20 compas test (seed maks) > .72,0.69415,0.72,0
+H01 Ek D,h08-tpe-llm-n100 (F1)@20 bank test (seed maks) > .8295,0.81413,0.8295,0
+H01/H04,h08-tpe-llm-n100 (F1)@50 MagicTelescope ham Δ_test vs C > .025,0.00399,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@50 electricity ham Δ_test vs C > .025,0.01211,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@50 bank-marketing ham Δ_test vs C > .025,0.0072,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@50 compas-two-years ham Δ_test vs C > .025,0.01342,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@50 eye_movements ham Δ_test vs C > .025,0.01826,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@50 cpu_act ham Δ_test vs C > .025,0.00391,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@50 house_sales ham Δ_test vs C > .025,0.01466,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@50 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00758,0.025,0
+H02,h08-tpe-llm-n100 (F1)@50 Δclf_test vs C > .036,0.011,0.036,0
+H02,h08-tpe-llm-n100 (F1)@50 Δreg_test vs C > .016,0.00872,0.016,0
+H02/H04,"h08-tpe-llm-n100 (F1)@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.58186,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.04745,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.0312,1.5,0
+Z5,h08-tpe-llm-n100 (F1)@50 compas test (seed maks) > .72,0.69511,0.72,0
+H01 Ek D,h08-tpe-llm-n100 (F1)@50 bank test (seed maks) > .8295,0.81413,0.8295,0
+H01/H04,h08-tpe-llm-n100 (F1)@100 MagicTelescope ham Δ_test vs C > .025,0.00712,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@100 electricity ham Δ_test vs C > .025,0.01379,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@100 bank-marketing ham Δ_test vs C > .025,0.00765,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@100 compas-two-years ham Δ_test vs C > .025,0.01342,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@100 eye_movements ham Δ_test vs C > .025,0.02489,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@100 cpu_act ham Δ_test vs C > .025,0.00324,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@100 house_sales ham Δ_test vs C > .025,0.01545,0.025,0
+H01/H04,h08-tpe-llm-n100 (F1)@100 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00771,0.025,0
+H02,h08-tpe-llm-n100 (F1)@100 Δclf_test vs C > .036,0.01337,0.036,0
+H02,h08-tpe-llm-n100 (F1)@100 Δreg_test vs C > .016,0.0088,0.016,0
+H02/H04,"h08-tpe-llm-n100 (F1)@100 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.03904,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@100 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.10359,1.5,0
+H02/H04,"h08-tpe-llm-n100 (F1)@100 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.04863,1.5,0
+Z5,h08-tpe-llm-n100 (F1)@100 compas test (seed maks) > .72,0.69511,0.72,0
+H01 Ek D,h08-tpe-llm-n100 (F1)@100 bank test (seed maks) > .8295,0.81143,0.8295,0
+H01/H04,h09-tpe-cvobj@20 bank-marketing ham Δ_test vs C > .025,0.00702,0.025,0
+H01/H04,h09-tpe-cvobj@20 compas-two-years ham Δ_test vs C > .025,0.01304,0.025,0
+H01/H04,h09-tpe-cvobj@20 eye_movements ham Δ_test vs C > .025,0.01326,0.025,0
+H01/H04,h09-tpe-cvobj@20 cpu_act ham Δ_test vs C > .025,0.00475,0.025,0
+H02,h09-tpe-cvobj@20 Δclf_test vs C > .036,0.01111,0.036,0
+H02,h09-tpe-cvobj@20 Δreg_test vs C > .016,0.00475,0.016,0
+Z5,h09-tpe-cvobj@20 compas test (seed maks) > .72,0.69511,0.72,0
+H01 Ek D,h09-tpe-cvobj@20 bank test (seed maks) > .8295,0.81188,0.8295,0
+H01/H04,h09-tpe-cvobj@50 bank-marketing ham Δ_test vs C > .025,0.00801,0.025,0
+H01/H04,h09-tpe-cvobj@50 compas-two-years ham Δ_test vs C > .025,0.01246,0.025,0
+H01/H04,h09-tpe-cvobj@50 eye_movements ham Δ_test vs C > .025,0.01839,0.025,0
+H01/H04,h09-tpe-cvobj@50 cpu_act ham Δ_test vs C > .025,0.00449,0.025,0
+H02,h09-tpe-cvobj@50 Δclf_test vs C > .036,0.01295,0.036,0
+H02,h09-tpe-cvobj@50 Δreg_test vs C > .016,0.00449,0.016,0
+Z5,h09-tpe-cvobj@50 compas test (seed maks) > .72,0.68936,0.72,0
+H01 Ek D,h09-tpe-cvobj@50 bank test (seed maks) > .8295,0.81458,0.8295,0
+H01/H04,h11-hist_ohe@100 compas-two-years ham Δ_test vs C > .025,0.01016,0.025,0
+H01/H04,h11-hist_ohe@100 eye_movements ham Δ_test vs C > .025,0.01864,0.025,0
+H01/H04,h11-hist_ohe@100 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00756,0.025,0
+H02,h11-hist_ohe@100 Δclf_test vs C > .036,0.0144,0.036,0
+H02,h11-hist_ohe@100 Δreg_test vs C > .016,0.00756,0.016,0
+H02/H04,"h11-hist_ohe@100 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.02847,1.5,0
+Z5,h11-hist_ohe@100 compas test (seed maks) > .72,0.69319,0.72,0
+H01/H04,h11-hist_ordinal@100 compas-two-years ham Δ_test vs C > .025,0.01208,0.025,0
+H01/H04,h11-hist_ordinal@100 eye_movements ham Δ_test vs C > .025,0.01889,0.025,0
+H01/H04,h11-hist_ordinal@100 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00687,0.025,0
+H02,h11-hist_ordinal@100 Δclf_test vs C > .036,0.01548,0.036,0
+H02,h11-hist_ordinal@100 Δreg_test vs C > .016,0.00687,0.016,0
+H02/H04,"h11-hist_ordinal@100 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.93422,1.5,0
+Z5,h11-hist_ordinal@100 compas test (seed maks) > .72,0.69032,0.72,0
+H01/H04,h11-ordinal@100 compas-two-years ham Δ_test vs C > .025,0.01342,0.025,0
+H01/H04,h11-ordinal@100 eye_movements ham Δ_test vs C > .025,0.02026,0.025,0
+H01/H04,h11-ordinal@100 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00728,0.025,0
+H02,h11-ordinal@100 Δclf_test vs C > .036,0.01684,0.036,0
+H02,h11-ordinal@100 Δreg_test vs C > .016,0.00728,0.016,0
+H02/H04,"h11-ordinal@100 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.99047,1.5,0
+Z5,h11-ordinal@100 compas test (seed maks) > .72,0.69511,0.72,0
+H01/H04,h11-yerel@100 compas-two-years ham Δ_test vs C > .025,0.01208,0.025,0
+H01/H04,h11-yerel@100 eye_movements ham Δ_test vs C > .025,0.01889,0.025,0
+H01/H04,h11-yerel@100 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00718,0.025,0
+H02,h11-yerel@100 Δclf_test vs C > .036,0.01548,0.036,0
+H02,h11-yerel@100 Δreg_test vs C > .016,0.00718,0.016,0
+H02/H04,"h11-yerel@100 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.97691,1.5,0
+Z5,h11-yerel@100 compas test (seed maks) > .72,0.69032,0.72,0
+H01/H04,rs-dar@1 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-dar@1 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-dar@1 bank-marketing ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-dar@1 compas-two-years ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-dar@1 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-dar@1 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-dar@1 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-dar@1 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,rs-dar@1 Δclf_test vs C > .036,0.0,0.036,0
+H02,rs-dar@1 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"rs-dar@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-dar@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-dar@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,rs-dar@1 compas test (seed maks) > .72,0.67402,0.72,0
+H01 Ek D,rs-dar@1 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,rs-dar@2 MagicTelescope ham Δ_test vs C > .025,0.00085,0.025,0
+H01/H04,rs-dar@2 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-dar@2 bank-marketing ham Δ_test vs C > .025,0.0018,0.025,0
+H01/H04,rs-dar@2 compas-two-years ham Δ_test vs C > .025,-0.00288,0.025,0
+H01/H04,rs-dar@2 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-dar@2 cpu_act ham Δ_test vs C > .025,0.00212,0.025,0
+H01/H04,rs-dar@2 house_sales ham Δ_test vs C > .025,0.00455,0.025,0
+H01/H04,rs-dar@2 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00124,0.025,0
+H02,rs-dar@2 Δclf_test vs C > .036,-4e-05,0.036,0
+H02,rs-dar@2 Δreg_test vs C > .016,0.00264,0.016,0
+H02/H04,"rs-dar@2 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.12469,1.5,0
+H02/H04,"rs-dar@2 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.32498,1.5,0
+H02/H04,"rs-dar@2 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.16869,1.5,0
+Z5,rs-dar@2 compas test (seed maks) > .72,0.67306,0.72,0
+H01 Ek D,rs-dar@2 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,rs-dar@5 MagicTelescope ham Δ_test vs C > .025,0.00142,0.025,0
+H01/H04,rs-dar@5 electricity ham Δ_test vs C > .025,0.0005,0.025,0
+H01/H04,rs-dar@5 bank-marketing ham Δ_test vs C > .025,0.00414,0.025,0
+H01/H04,rs-dar@5 compas-two-years ham Δ_test vs C > .025,-0.00077,0.025,0
+H01/H04,rs-dar@5 eye_movements ham Δ_test vs C > .025,-0.003,0.025,0
+H01/H04,rs-dar@5 cpu_act ham Δ_test vs C > .025,0.00315,0.025,0
+H01/H04,rs-dar@5 house_sales ham Δ_test vs C > .025,0.01074,0.025,0
+H01/H04,rs-dar@5 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00338,0.025,0
+H02,rs-dar@5 Δclf_test vs C > .036,0.00046,0.036,0
+H02,rs-dar@5 Δreg_test vs C > .016,0.00576,0.016,0
+H02/H04,"rs-dar@5 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.20781,1.5,0
+H02/H04,"rs-dar@5 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.76723,1.5,0
+H02/H04,"rs-dar@5 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.45945,1.5,0
+Z5,rs-dar@5 compas test (seed maks) > .72,0.67881,0.72,0
+H01 Ek D,rs-dar@5 bank test (seed maks) > .8295,0.80873,0.8295,0
+H01/H04,rs-dar@10 MagicTelescope ham Δ_test vs C > .025,0.00185,0.025,0
+H01/H04,rs-dar@10 electricity ham Δ_test vs C > .025,0.0005,0.025,0
+H01/H04,rs-dar@10 bank-marketing ham Δ_test vs C > .025,0.00585,0.025,0
+H01/H04,rs-dar@10 compas-two-years ham Δ_test vs C > .025,0.00575,0.025,0
+H01/H04,rs-dar@10 eye_movements ham Δ_test vs C > .025,-0.00188,0.025,0
+H01/H04,rs-dar@10 cpu_act ham Δ_test vs C > .025,0.00369,0.025,0
+H01/H04,rs-dar@10 house_sales ham Δ_test vs C > .025,0.01397,0.025,0
+H01/H04,rs-dar@10 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00353,0.025,0
+H02,rs-dar@10 Δclf_test vs C > .036,0.00242,0.036,0
+H02,rs-dar@10 Δreg_test vs C > .016,0.00706,0.016,0
+H02/H04,"rs-dar@10 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.27015,1.5,0
+H02/H04,"rs-dar@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.99769,1.5,0
+H02/H04,"rs-dar@10 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.48082,1.5,0
+Z5,rs-dar@10 compas test (seed maks) > .72,0.69223,0.72,0
+H01 Ek D,rs-dar@10 bank test (seed maks) > .8295,0.81143,0.8295,0
+H01/H04,rs-dar@20 MagicTelescope ham Δ_test vs C > .025,0.00256,0.025,0
+H01/H04,rs-dar@20 electricity ham Δ_test vs C > .025,0.0005,0.025,0
+H01/H04,rs-dar@20 bank-marketing ham Δ_test vs C > .025,0.00648,0.025,0
+H01/H04,rs-dar@20 compas-two-years ham Δ_test vs C > .025,0.00652,0.025,0
+H01/H04,rs-dar@20 eye_movements ham Δ_test vs C > .025,0.00175,0.025,0
+H01/H04,rs-dar@20 cpu_act ham Δ_test vs C > .025,0.0042,0.025,0
+H01/H04,rs-dar@20 house_sales ham Δ_test vs C > .025,0.01506,0.025,0
+H01/H04,rs-dar@20 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00521,0.025,0
+H02,rs-dar@20 Δclf_test vs C > .036,0.00356,0.036,0
+H02,rs-dar@20 Δreg_test vs C > .016,0.00816,0.016,0
+H02/H04,"rs-dar@20 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.37406,1.5,0
+H02/H04,"rs-dar@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.07584,1.5,0
+H02/H04,"rs-dar@20 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.70901,1.5,0
+Z5,rs-dar@20 compas test (seed maks) > .72,0.69319,0.72,0
+H01 Ek D,rs-dar@20 bank test (seed maks) > .8295,0.81548,0.8295,0
+H01/H04,rs-dar@50 MagicTelescope ham Δ_test vs C > .025,0.00413,0.025,0
+H01/H04,rs-dar@50 electricity ham Δ_test vs C > .025,0.00142,0.025,0
+H01/H04,rs-dar@50 bank-marketing ham Δ_test vs C > .025,0.00684,0.025,0
+H01/H04,rs-dar@50 compas-two-years ham Δ_test vs C > .025,0.00978,0.025,0
+H01/H04,rs-dar@50 eye_movements ham Δ_test vs C > .025,0.00863,0.025,0
+H01/H04,rs-dar@50 cpu_act ham Δ_test vs C > .025,0.00424,0.025,0
+H01/H04,rs-dar@50 house_sales ham Δ_test vs C > .025,0.01485,0.025,0
+H01/H04,rs-dar@50 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00719,0.025,0
+H02,rs-dar@50 Δclf_test vs C > .036,0.00616,0.036,0
+H02,rs-dar@50 Δreg_test vs C > .016,0.00876,0.016,0
+H02/H04,"rs-dar@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.60264,1.5,0
+H02/H04,"rs-dar@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.06076,1.5,0
+H02/H04,"rs-dar@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.97809,1.5,0
+Z5,rs-dar@50 compas test (seed maks) > .72,0.69799,0.72,0
+H01 Ek D,rs-dar@50 bank test (seed maks) > .8295,0.81548,0.8295,0
+H01/H04,rs-g (val-argmax)@1 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@1 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@1 bank-marketing ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@1 compas-two-years ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@1 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@1 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@1 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@1 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,rs-g (val-argmax)@1 Δclf_test vs C > .036,0.0,0.036,0
+H02,rs-g (val-argmax)@1 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"rs-g (val-argmax)@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g (val-argmax)@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g (val-argmax)@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,rs-g (val-argmax)@1 compas test (seed maks) > .72,0.67402,0.72,0
+H01 Ek D,rs-g (val-argmax)@1 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,rs-g (val-argmax)@2 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@2 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@2 bank-marketing ham Δ_test vs C > .025,-0.00099,0.025,0
+H01/H04,rs-g (val-argmax)@2 compas-two-years ham Δ_test vs C > .025,0.00422,0.025,0
+H01/H04,rs-g (val-argmax)@2 eye_movements ham Δ_test vs C > .025,-0.00738,0.025,0
+H01/H04,rs-g (val-argmax)@2 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@2 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@2 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,rs-g (val-argmax)@2 Δclf_test vs C > .036,-0.00083,0.036,0
+H02,rs-g (val-argmax)@2 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"rs-g (val-argmax)@2 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g (val-argmax)@2 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g (val-argmax)@2 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,rs-g (val-argmax)@2 compas test (seed maks) > .72,0.67593,0.72,0
+H01 Ek D,rs-g (val-argmax)@2 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,rs-g (val-argmax)@5 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,rs-g (val-argmax)@5 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@5 bank-marketing ham Δ_test vs C > .025,0.00072,0.025,0
+H01/H04,rs-g (val-argmax)@5 compas-two-years ham Δ_test vs C > .025,0.00364,0.025,0
+H01/H04,rs-g (val-argmax)@5 eye_movements ham Δ_test vs C > .025,-0.00313,0.025,0
+H01/H04,rs-g (val-argmax)@5 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g (val-argmax)@5 house_sales ham Δ_test vs C > .025,0.00194,0.025,0
+H01/H04,rs-g (val-argmax)@5 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,rs-g (val-argmax)@5 Δclf_test vs C > .036,0.00018,0.036,0
+H02,rs-g (val-argmax)@5 Δreg_test vs C > .016,0.00065,0.016,0
+H02/H04,"rs-g (val-argmax)@5 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"rs-g (val-argmax)@5 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.13869,1.5,0
+H02/H04,"rs-g (val-argmax)@5 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,rs-g (val-argmax)@5 compas test (seed maks) > .72,0.68265,0.72,0
+H01 Ek D,rs-g (val-argmax)@5 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,rs-g (val-argmax)@10 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,rs-g (val-argmax)@10 electricity ham Δ_test vs C > .025,0.001,0.025,0
+H01/H04,rs-g (val-argmax)@10 bank-marketing ham Δ_test vs C > .025,0.00639,0.025,0
+H01/H04,rs-g (val-argmax)@10 compas-two-years ham Δ_test vs C > .025,0.00249,0.025,0
+H01/H04,rs-g (val-argmax)@10 eye_movements ham Δ_test vs C > .025,-0.00563,0.025,0
+H01/H04,rs-g (val-argmax)@10 cpu_act ham Δ_test vs C > .025,0.00095,0.025,0
+H01/H04,rs-g (val-argmax)@10 house_sales ham Δ_test vs C > .025,0.01041,0.025,0
+H01/H04,rs-g (val-argmax)@10 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00275,0.025,0
+H02,rs-g (val-argmax)@10 Δclf_test vs C > .036,0.00078,0.036,0
+H02,rs-g (val-argmax)@10 Δreg_test vs C > .016,0.0047,0.016,0
+H02/H04,"rs-g (val-argmax)@10 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"rs-g (val-argmax)@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.74373,1.5,0
+H02/H04,"rs-g (val-argmax)@10 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.37433,1.5,0
+Z5,rs-g (val-argmax)@10 compas test (seed maks) > .72,0.68073,0.72,0
+H01 Ek D,rs-g (val-argmax)@10 bank test (seed maks) > .8295,0.81188,0.8295,0
+H01/H04,rs-g (val-argmax)@20 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,rs-g (val-argmax)@20 electricity ham Δ_test vs C > .025,0.00169,0.025,0
+H01/H04,rs-g (val-argmax)@20 bank-marketing ham Δ_test vs C > .025,0.00558,0.025,0
+H01/H04,rs-g (val-argmax)@20 compas-two-years ham Δ_test vs C > .025,0.00441,0.025,0
+H01/H04,rs-g (val-argmax)@20 eye_movements ham Δ_test vs C > .025,-0.00125,0.025,0
+H01/H04,rs-g (val-argmax)@20 cpu_act ham Δ_test vs C > .025,0.00068,0.025,0
+H01/H04,rs-g (val-argmax)@20 house_sales ham Δ_test vs C > .025,0.01202,0.025,0
+H01/H04,rs-g (val-argmax)@20 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00324,0.025,0
+H02,rs-g (val-argmax)@20 Δclf_test vs C > .036,0.00201,0.036,0
+H02,rs-g (val-argmax)@20 Δreg_test vs C > .016,0.00531,0.016,0
+H02/H04,"rs-g (val-argmax)@20 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"rs-g (val-argmax)@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.85858,1.5,0
+H02/H04,"rs-g (val-argmax)@20 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.44052,1.5,0
+Z5,rs-g (val-argmax)@20 compas test (seed maks) > .72,0.68073,0.72,0
+H01 Ek D,rs-g (val-argmax)@20 bank test (seed maks) > .8295,0.81188,0.8295,0
+H01/H04,rs-g (val-argmax)@50 MagicTelescope ham Δ_test vs C > .025,0.0027,0.025,0
+H01/H04,rs-g (val-argmax)@50 electricity ham Δ_test vs C > .025,0.00283,0.025,0
+H01/H04,rs-g (val-argmax)@50 bank-marketing ham Δ_test vs C > .025,0.00522,0.025,0
+H01/H04,rs-g (val-argmax)@50 compas-two-years ham Δ_test vs C > .025,0.00441,0.025,0
+H01/H04,rs-g (val-argmax)@50 eye_movements ham Δ_test vs C > .025,0.00225,0.025,0
+H01/H04,rs-g (val-argmax)@50 cpu_act ham Δ_test vs C > .025,0.00212,0.025,0
+H01/H04,rs-g (val-argmax)@50 house_sales ham Δ_test vs C > .025,0.01382,0.025,0
+H01/H04,rs-g (val-argmax)@50 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00597,0.025,0
+H02,rs-g (val-argmax)@50 Δclf_test vs C > .036,0.00348,0.036,0
+H02,rs-g (val-argmax)@50 Δreg_test vs C > .016,0.00731,0.016,0
+H02/H04,"rs-g (val-argmax)@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.39484,1.5,0
+H02/H04,"rs-g (val-argmax)@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.98733,1.5,0
+H02/H04,"rs-g (val-argmax)@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.81279,1.5,0
+Z5,rs-g (val-argmax)@50 compas test (seed maks) > .72,0.68073,0.72,0
+H01 Ek D,rs-g (val-argmax)@50 bank test (seed maks) > .8295,0.81008,0.8295,0
+H01/H04,rs-g (val-argmax)@100 MagicTelescope ham Δ_test vs C > .025,0.00463,0.025,0
+H01/H04,rs-g (val-argmax)@100 electricity ham Δ_test vs C > .025,0.0053,0.025,0
+H01/H04,rs-g (val-argmax)@100 bank-marketing ham Δ_test vs C > .025,0.00648,0.025,0
+H01/H04,rs-g (val-argmax)@100 compas-two-years ham Δ_test vs C > .025,0.00863,0.025,0
+H01/H04,rs-g (val-argmax)@100 eye_movements ham Δ_test vs C > .025,0.00663,0.025,0
+H01/H04,rs-g (val-argmax)@100 cpu_act ham Δ_test vs C > .025,0.00129,0.025,0
+H01/H04,rs-g (val-argmax)@100 house_sales ham Δ_test vs C > .025,0.01407,0.025,0
+H01/H04,rs-g (val-argmax)@100 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00556,0.025,0
+H02,rs-g (val-argmax)@100 Δclf_test vs C > .036,0.00633,0.036,0
+H02,rs-g (val-argmax)@100 Δreg_test vs C > .016,0.00697,0.016,0
+H02/H04,"rs-g (val-argmax)@100 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.67538,1.5,0
+H02/H04,"rs-g (val-argmax)@100 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.00468,1.5,0
+H02/H04,"rs-g (val-argmax)@100 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.7567,1.5,0
+Z5,rs-g (val-argmax)@100 compas test (seed maks) > .72,0.68073,0.72,0
+H01 Ek D,rs-g (val-argmax)@100 bank test (seed maks) > .8295,0.81233,0.8295,0
+H01/H04,rs-g-cs@1 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@1 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@1 bank-marketing ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@1 compas-two-years ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@1 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@1 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@1 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@1 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,rs-g-cs@1 Δclf_test vs C > .036,0.0,0.036,0
+H02,rs-g-cs@1 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"rs-g-cs@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g-cs@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g-cs@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,rs-g-cs@1 compas test (seed maks) > .72,0.67402,0.72,0
+H01 Ek D,rs-g-cs@1 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,rs-g-cs@2 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@2 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@2 bank-marketing ham Δ_test vs C > .025,9e-05,0.025,0
+H01/H04,rs-g-cs@2 compas-two-years ham Δ_test vs C > .025,0.00594,0.025,0
+H01/H04,rs-g-cs@2 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@2 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@2 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@2 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,rs-g-cs@2 Δclf_test vs C > .036,0.00121,0.036,0
+H02,rs-g-cs@2 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"rs-g-cs@2 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g-cs@2 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g-cs@2 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,rs-g-cs@2 compas test (seed maks) > .72,0.67593,0.72,0
+H01 Ek D,rs-g-cs@2 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,rs-g-cs@5 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,rs-g-cs@5 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@5 bank-marketing ham Δ_test vs C > .025,0.00036,0.025,0
+H01/H04,rs-g-cs@5 compas-two-years ham Δ_test vs C > .025,0.01016,0.025,0
+H01/H04,rs-g-cs@5 eye_movements ham Δ_test vs C > .025,-0.005,0.025,0
+H01/H04,rs-g-cs@5 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs@5 house_sales ham Δ_test vs C > .025,0.00194,0.025,0
+H01/H04,rs-g-cs@5 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,rs-g-cs@5 Δclf_test vs C > .036,0.00103,0.036,0
+H02,rs-g-cs@5 Δreg_test vs C > .016,0.00065,0.016,0
+H02/H04,"rs-g-cs@5 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"rs-g-cs@5 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.13869,1.5,0
+H02/H04,"rs-g-cs@5 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,rs-g-cs@5 compas test (seed maks) > .72,0.68265,0.72,0
+H01 Ek D,rs-g-cs@5 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,rs-g-cs@10 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,rs-g-cs@10 electricity ham Δ_test vs C > .025,0.001,0.025,0
+H01/H04,rs-g-cs@10 bank-marketing ham Δ_test vs C > .025,0.00603,0.025,0
+H01/H04,rs-g-cs@10 compas-two-years ham Δ_test vs C > .025,0.00825,0.025,0
+H01/H04,rs-g-cs@10 eye_movements ham Δ_test vs C > .025,-0.00388,0.025,0
+H01/H04,rs-g-cs@10 cpu_act ham Δ_test vs C > .025,0.0042,0.025,0
+H01/H04,rs-g-cs@10 house_sales ham Δ_test vs C > .025,0.01041,0.025,0
+H01/H04,rs-g-cs@10 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00275,0.025,0
+H02,rs-g-cs@10 Δclf_test vs C > .036,0.00221,0.036,0
+H02,rs-g-cs@10 Δreg_test vs C > .016,0.00579,0.016,0
+H02/H04,"rs-g-cs@10 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"rs-g-cs@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.74373,1.5,0
+H02/H04,"rs-g-cs@10 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.37433,1.5,0
+Z5,rs-g-cs@10 compas test (seed maks) > .72,0.68456,0.72,0
+H01 Ek D,rs-g-cs@10 bank test (seed maks) > .8295,0.81188,0.8295,0
+H01/H04,rs-g-cs@20 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,rs-g-cs@20 electricity ham Δ_test vs C > .025,0.00169,0.025,0
+H01/H04,rs-g-cs@20 bank-marketing ham Δ_test vs C > .025,0.00792,0.025,0
+H01/H04,rs-g-cs@20 compas-two-years ham Δ_test vs C > .025,0.00825,0.025,0
+H01/H04,rs-g-cs@20 eye_movements ham Δ_test vs C > .025,-0.00313,0.025,0
+H01/H04,rs-g-cs@20 cpu_act ham Δ_test vs C > .025,0.00392,0.025,0
+H01/H04,rs-g-cs@20 house_sales ham Δ_test vs C > .025,0.01202,0.025,0
+H01/H04,rs-g-cs@20 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00324,0.025,0
+H02,rs-g-cs@20 Δclf_test vs C > .036,0.00287,0.036,0
+H02,rs-g-cs@20 Δreg_test vs C > .016,0.00639,0.016,0
+H02/H04,"rs-g-cs@20 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"rs-g-cs@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.85858,1.5,0
+H02/H04,"rs-g-cs@20 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.44052,1.5,0
+Z5,rs-g-cs@20 compas test (seed maks) > .72,0.68456,0.72,0
+H01 Ek D,rs-g-cs@20 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,rs-g-cs@50 MagicTelescope ham Δ_test vs C > .025,0.0027,0.025,0
+H01/H04,rs-g-cs@50 electricity ham Δ_test vs C > .025,0.00283,0.025,0
+H01/H04,rs-g-cs@50 bank-marketing ham Δ_test vs C > .025,0.00711,0.025,0
+H01/H04,rs-g-cs@50 compas-two-years ham Δ_test vs C > .025,0.01208,0.025,0
+H01/H04,rs-g-cs@50 eye_movements ham Δ_test vs C > .025,0.00013,0.025,0
+H01/H04,rs-g-cs@50 cpu_act ham Δ_test vs C > .025,0.00401,0.025,0
+H01/H04,rs-g-cs@50 house_sales ham Δ_test vs C > .025,0.01382,0.025,0
+H01/H04,rs-g-cs@50 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00597,0.025,0
+H02,rs-g-cs@50 Δclf_test vs C > .036,0.00497,0.036,0
+H02,rs-g-cs@50 Δreg_test vs C > .016,0.00794,0.016,0
+H02/H04,"rs-g-cs@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.39484,1.5,0
+H02/H04,"rs-g-cs@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.98733,1.5,0
+H02/H04,"rs-g-cs@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.81279,1.5,0
+Z5,rs-g-cs@50 compas test (seed maks) > .72,0.69511,0.72,0
+H01 Ek D,rs-g-cs@50 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,rs-g-cs-n100 (F3)@1 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@1 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@1 bank-marketing ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@1 compas-two-years ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@1 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@1 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@1 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@1 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,rs-g-cs-n100 (F3)@1 Δclf_test vs C > .036,0.0,0.036,0
+H02,rs-g-cs-n100 (F3)@1 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"rs-g-cs-n100 (F3)@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,rs-g-cs-n100 (F3)@1 compas test (seed maks) > .72,0.67402,0.72,0
+H01 Ek D,rs-g-cs-n100 (F3)@1 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,rs-g-cs-n100 (F3)@2 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@2 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@2 bank-marketing ham Δ_test vs C > .025,9e-05,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@2 compas-two-years ham Δ_test vs C > .025,0.00594,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@2 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@2 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@2 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@2 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,rs-g-cs-n100 (F3)@2 Δclf_test vs C > .036,0.00121,0.036,0
+H02,rs-g-cs-n100 (F3)@2 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"rs-g-cs-n100 (F3)@2 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@2 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@2 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,rs-g-cs-n100 (F3)@2 compas test (seed maks) > .72,0.67593,0.72,0
+H01 Ek D,rs-g-cs-n100 (F3)@2 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,rs-g-cs-n100 (F3)@5 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@5 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@5 bank-marketing ham Δ_test vs C > .025,0.00036,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@5 compas-two-years ham Δ_test vs C > .025,0.01016,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@5 eye_movements ham Δ_test vs C > .025,-0.005,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@5 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@5 house_sales ham Δ_test vs C > .025,0.00194,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@5 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,rs-g-cs-n100 (F3)@5 Δclf_test vs C > .036,0.00103,0.036,0
+H02,rs-g-cs-n100 (F3)@5 Δreg_test vs C > .016,0.00065,0.016,0
+H02/H04,"rs-g-cs-n100 (F3)@5 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@5 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.13869,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@5 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,rs-g-cs-n100 (F3)@5 compas test (seed maks) > .72,0.68265,0.72,0
+H01 Ek D,rs-g-cs-n100 (F3)@5 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,rs-g-cs-n100 (F3)@10 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@10 electricity ham Δ_test vs C > .025,0.001,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@10 bank-marketing ham Δ_test vs C > .025,0.00603,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@10 compas-two-years ham Δ_test vs C > .025,0.00825,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@10 eye_movements ham Δ_test vs C > .025,-0.00388,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@10 cpu_act ham Δ_test vs C > .025,0.0042,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@10 house_sales ham Δ_test vs C > .025,0.01041,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@10 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00275,0.025,0
+H02,rs-g-cs-n100 (F3)@10 Δclf_test vs C > .036,0.00221,0.036,0
+H02,rs-g-cs-n100 (F3)@10 Δreg_test vs C > .016,0.00579,0.016,0
+H02/H04,"rs-g-cs-n100 (F3)@10 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.74373,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@10 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.37433,1.5,0
+Z5,rs-g-cs-n100 (F3)@10 compas test (seed maks) > .72,0.68456,0.72,0
+H01 Ek D,rs-g-cs-n100 (F3)@10 bank test (seed maks) > .8295,0.81188,0.8295,0
+H01/H04,rs-g-cs-n100 (F3)@20 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@20 electricity ham Δ_test vs C > .025,0.00169,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@20 bank-marketing ham Δ_test vs C > .025,0.00792,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@20 compas-two-years ham Δ_test vs C > .025,0.00825,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@20 eye_movements ham Δ_test vs C > .025,-0.00313,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@20 cpu_act ham Δ_test vs C > .025,0.00392,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@20 house_sales ham Δ_test vs C > .025,0.01202,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@20 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00324,0.025,0
+H02,rs-g-cs-n100 (F3)@20 Δclf_test vs C > .036,0.00287,0.036,0
+H02,rs-g-cs-n100 (F3)@20 Δreg_test vs C > .016,0.00639,0.016,0
+H02/H04,"rs-g-cs-n100 (F3)@20 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.85858,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@20 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.44052,1.5,0
+Z5,rs-g-cs-n100 (F3)@20 compas test (seed maks) > .72,0.68456,0.72,0
+H01 Ek D,rs-g-cs-n100 (F3)@20 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,rs-g-cs-n100 (F3)@50 MagicTelescope ham Δ_test vs C > .025,0.0027,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@50 electricity ham Δ_test vs C > .025,0.00283,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@50 bank-marketing ham Δ_test vs C > .025,0.00711,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@50 compas-two-years ham Δ_test vs C > .025,0.01208,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@50 eye_movements ham Δ_test vs C > .025,0.00013,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@50 cpu_act ham Δ_test vs C > .025,0.00401,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@50 house_sales ham Δ_test vs C > .025,0.01382,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@50 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00597,0.025,0
+H02,rs-g-cs-n100 (F3)@50 Δclf_test vs C > .036,0.00497,0.036,0
+H02,rs-g-cs-n100 (F3)@50 Δreg_test vs C > .016,0.00794,0.016,0
+H02/H04,"rs-g-cs-n100 (F3)@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.39484,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.98733,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.81279,1.5,0
+Z5,rs-g-cs-n100 (F3)@50 compas test (seed maks) > .72,0.69511,0.72,0
+H01 Ek D,rs-g-cs-n100 (F3)@50 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,rs-g-cs-n100 (F3)@100 MagicTelescope ham Δ_test vs C > .025,0.00463,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@100 electricity ham Δ_test vs C > .025,0.0053,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@100 bank-marketing ham Δ_test vs C > .025,0.00792,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@100 compas-two-years ham Δ_test vs C > .025,0.00997,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@100 eye_movements ham Δ_test vs C > .025,0.00425,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@100 cpu_act ham Δ_test vs C > .025,0.00309,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@100 house_sales ham Δ_test vs C > .025,0.01407,0.025,0
+H01/H04,rs-g-cs-n100 (F3)@100 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00556,0.025,0
+H02,rs-g-cs-n100 (F3)@100 Δclf_test vs C > .036,0.00641,0.036,0
+H02,rs-g-cs-n100 (F3)@100 Δreg_test vs C > .016,0.00757,0.016,0
+H02/H04,"rs-g-cs-n100 (F3)@100 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.67538,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@100 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.00468,1.5,0
+H02/H04,"rs-g-cs-n100 (F3)@100 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.7567,1.5,0
+Z5,rs-g-cs-n100 (F3)@100 compas test (seed maks) > .72,0.69511,0.72,0
+H01 Ek D,rs-g-cs-n100 (F3)@100 bank test (seed maks) > .8295,0.81323,0.8295,0
+H01/H04,rs-g-es@1 MagicTelescope ham Δ_test vs C > .025,0.0005,0.025,0
+H01/H04,rs-g-es@1 electricity ham Δ_test vs C > .025,0.00846,0.025,0
+H01/H04,rs-g-es@1 bank-marketing ham Δ_test vs C > .025,0.00216,0.025,0
+H01/H04,rs-g-es@1 compas-two-years ham Δ_test vs C > .025,0.01151,0.025,0
+H01/H04,rs-g-es@1 eye_movements ham Δ_test vs C > .025,-0.01951,0.025,0
+H01/H04,rs-g-es@1 cpu_act ham Δ_test vs C > .025,-7e-05,0.025,0
+H01/H04,rs-g-es@1 house_sales ham Δ_test vs C > .025,0.0003,0.025,0
+H01/H04,rs-g-es@1 Bike_Sharing_Demand ham Δ_test vs C > .025,-0.00027,0.025,0
+H02,rs-g-es@1 Δclf_test vs C > .036,0.00062,0.036,0
+H02,rs-g-es@1 Δreg_test vs C > .016,-2e-05,0.016,0
+H02/H04,"rs-g-es@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.07273,1.5,0
+H02/H04,"rs-g-es@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.02155,1.5,0
+H02/H04,"rs-g-es@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.03737,1.5,0
+Z5,rs-g-es@1 compas test (seed maks) > .72,0.69223,0.72,0
+H01 Ek D,rs-g-es@1 bank test (seed maks) > .8295,0.80963,0.8295,0
+H01/H04,rs-g-es@2 MagicTelescope ham Δ_test vs C > .025,-0.00263,0.025,0
+H01/H04,rs-g-es@2 electricity ham Δ_test vs C > .025,0.00846,0.025,0
+H01/H04,rs-g-es@2 bank-marketing ham Δ_test vs C > .025,0.00306,0.025,0
+H01/H04,rs-g-es@2 compas-two-years ham Δ_test vs C > .025,0.00556,0.025,0
+H01/H04,rs-g-es@2 eye_movements ham Δ_test vs C > .025,-0.02714,0.025,0
+H01/H04,rs-g-es@2 cpu_act ham Δ_test vs C > .025,-7e-05,0.025,0
+H01/H04,rs-g-es@2 house_sales ham Δ_test vs C > .025,0.0003,0.025,0
+H01/H04,rs-g-es@2 Bike_Sharing_Demand ham Δ_test vs C > .025,-0.00027,0.025,0
+H02,rs-g-es@2 Δclf_test vs C > .036,-0.00254,0.036,0
+H02,rs-g-es@2 Δreg_test vs C > .016,-2e-05,0.016,0
+H02/H04,"rs-g-es@2 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.38445,1.5,0
+H02/H04,"rs-g-es@2 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.02155,1.5,0
+H02/H04,"rs-g-es@2 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.03737,1.5,0
+Z5,rs-g-es@2 compas test (seed maks) > .72,0.67593,0.72,0
+H01 Ek D,rs-g-es@2 bank test (seed maks) > .8295,0.80963,0.8295,0
+H01/H04,rs-g-es@5 MagicTelescope ham Δ_test vs C > .025,0.00164,0.025,0
+H01/H04,rs-g-es@5 electricity ham Δ_test vs C > .025,0.00846,0.025,0
+H01/H04,rs-g-es@5 bank-marketing ham Δ_test vs C > .025,0.00216,0.025,0
+H01/H04,rs-g-es@5 compas-two-years ham Δ_test vs C > .025,0.00844,0.025,0
+H01/H04,rs-g-es@5 eye_movements ham Δ_test vs C > .025,-0.02852,0.025,0
+H01/H04,rs-g-es@5 cpu_act ham Δ_test vs C > .025,-7e-05,0.025,0
+H01/H04,rs-g-es@5 house_sales ham Δ_test vs C > .025,0.00098,0.025,0
+H01/H04,rs-g-es@5 Bike_Sharing_Demand ham Δ_test vs C > .025,-0.00027,0.025,0
+H02,rs-g-es@5 Δclf_test vs C > .036,-0.00156,0.036,0
+H02,rs-g-es@5 Δreg_test vs C > .016,0.00021,0.016,0
+H02/H04,"rs-g-es@5 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.23898,1.5,0
+H02/H04,"rs-g-es@5 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.07021,1.5,0
+H02/H04,"rs-g-es@5 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.03737,1.5,0
+Z5,rs-g-es@5 compas test (seed maks) > .72,0.67593,0.72,0
+H01 Ek D,rs-g-es@5 bank test (seed maks) > .8295,0.80693,0.8295,0
+H01/H04,rs-g-es@10 MagicTelescope ham Δ_test vs C > .025,0.00057,0.025,0
+H01/H04,rs-g-es@10 electricity ham Δ_test vs C > .025,0.00846,0.025,0
+H01/H04,rs-g-es@10 bank-marketing ham Δ_test vs C > .025,0.00711,0.025,0
+H01/H04,rs-g-es@10 compas-two-years ham Δ_test vs C > .025,0.01074,0.025,0
+H01/H04,rs-g-es@10 eye_movements ham Δ_test vs C > .025,-0.01213,0.025,0
+H01/H04,rs-g-es@10 cpu_act ham Δ_test vs C > .025,0.00398,0.025,0
+H01/H04,rs-g-es@10 house_sales ham Δ_test vs C > .025,0.01141,0.025,0
+H01/H04,rs-g-es@10 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00179,0.025,0
+H02,rs-g-es@10 Δclf_test vs C > .036,0.00295,0.036,0
+H02,rs-g-es@10 Δreg_test vs C > .016,0.00573,0.016,0
+H02/H04,"rs-g-es@10 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.08312,1.5,0
+H02/H04,"rs-g-es@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.8149,1.5,0
+H02/H04,"rs-g-es@10 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.24342,1.5,0
+Z5,rs-g-es@10 compas test (seed maks) > .72,0.68456,0.72,0
+H01 Ek D,rs-g-es@10 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,rs-g-es@20 MagicTelescope ham Δ_test vs C > .025,-0.00107,0.025,0
+H01/H04,rs-g-es@20 electricity ham Δ_test vs C > .025,0.00846,0.025,0
+H01/H04,rs-g-es@20 bank-marketing ham Δ_test vs C > .025,0.00711,0.025,0
+H01/H04,rs-g-es@20 compas-two-years ham Δ_test vs C > .025,0.01227,0.025,0
+H01/H04,rs-g-es@20 eye_movements ham Δ_test vs C > .025,-0.00851,0.025,0
+H01/H04,rs-g-es@20 cpu_act ham Δ_test vs C > .025,0.00392,0.025,0
+H01/H04,rs-g-es@20 house_sales ham Δ_test vs C > .025,0.01216,0.025,0
+H01/H04,rs-g-es@20 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00275,0.025,0
+H02,rs-g-es@20 Δclf_test vs C > .036,0.00365,0.036,0
+H02,rs-g-es@20 Δreg_test vs C > .016,0.00628,0.016,0
+H02/H04,"rs-g-es@20 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.15586,1.5,0
+H02/H04,"rs-g-es@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.86876,1.5,0
+H02/H04,"rs-g-es@20 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.37372,1.5,0
+Z5,rs-g-es@20 compas test (seed maks) > .72,0.6884,0.72,0
+H01 Ek D,rs-g-es@20 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,rs-g-es@50 MagicTelescope ham Δ_test vs C > .025,0.00107,0.025,0
+H01/H04,rs-g-es@50 electricity ham Δ_test vs C > .025,0.00846,0.025,0
+H01/H04,rs-g-es@50 bank-marketing ham Δ_test vs C > .025,0.00666,0.025,0
+H01/H04,rs-g-es@50 compas-two-years ham Δ_test vs C > .025,0.01131,0.025,0
+H01/H04,rs-g-es@50 eye_movements ham Δ_test vs C > .025,-0.00388,0.025,0
+H01/H04,rs-g-es@50 cpu_act ham Δ_test vs C > .025,0.00399,0.025,0
+H01/H04,rs-g-es@50 house_sales ham Δ_test vs C > .025,0.01342,0.025,0
+H01/H04,rs-g-es@50 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00574,0.025,0
+H02,rs-g-es@50 Δclf_test vs C > .036,0.00472,0.036,0
+H02,rs-g-es@50 Δreg_test vs C > .016,0.00772,0.016,0
+H02/H04,"rs-g-es@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.15586,1.5,0
+H02/H04,"rs-g-es@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.9585,1.5,0
+H02/H04,"rs-g-es@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.78102,1.5,0
+Z5,rs-g-es@50 compas test (seed maks) > .72,0.68936,0.72,0
+H01 Ek D,rs-g-es@50 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,"rs-g-es-n100 (F2, M3)@1 MagicTelescope ham Δ_test vs C > .025",0.0005,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@1 electricity ham Δ_test vs C > .025",0.00846,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@1 bank-marketing ham Δ_test vs C > .025",0.00216,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@1 compas-two-years ham Δ_test vs C > .025",0.01151,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@1 eye_movements ham Δ_test vs C > .025",-0.01951,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@1 cpu_act ham Δ_test vs C > .025",-7e-05,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@1 house_sales ham Δ_test vs C > .025",0.0003,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@1 Bike_Sharing_Demand ham Δ_test vs C > .025",-0.00027,0.025,0
+H02,"rs-g-es-n100 (F2, M3)@1 Δclf_test vs C > .036",0.00062,0.036,0
+H02,"rs-g-es-n100 (F2, M3)@1 Δreg_test vs C > .016",-2e-05,0.016,0
+H02/H04,"rs-g-es-n100 (F2, M3)@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.07273,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.02155,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.03737,1.5,0
+Z5,"rs-g-es-n100 (F2, M3)@1 compas test (seed maks) > .72",0.69223,0.72,0
+H01 Ek D,"rs-g-es-n100 (F2, M3)@1 bank test (seed maks) > .8295",0.80963,0.8295,0
+H01/H04,"rs-g-es-n100 (F2, M3)@2 MagicTelescope ham Δ_test vs C > .025",-0.00263,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@2 electricity ham Δ_test vs C > .025",0.00846,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@2 bank-marketing ham Δ_test vs C > .025",0.00306,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@2 compas-two-years ham Δ_test vs C > .025",0.00556,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@2 eye_movements ham Δ_test vs C > .025",-0.02714,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@2 cpu_act ham Δ_test vs C > .025",-7e-05,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@2 house_sales ham Δ_test vs C > .025",0.0003,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@2 Bike_Sharing_Demand ham Δ_test vs C > .025",-0.00027,0.025,0
+H02,"rs-g-es-n100 (F2, M3)@2 Δclf_test vs C > .036",-0.00254,0.036,0
+H02,"rs-g-es-n100 (F2, M3)@2 Δreg_test vs C > .016",-2e-05,0.016,0
+H02/H04,"rs-g-es-n100 (F2, M3)@2 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.38445,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@2 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.02155,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@2 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.03737,1.5,0
+Z5,"rs-g-es-n100 (F2, M3)@2 compas test (seed maks) > .72",0.67593,0.72,0
+H01 Ek D,"rs-g-es-n100 (F2, M3)@2 bank test (seed maks) > .8295",0.80963,0.8295,0
+H01/H04,"rs-g-es-n100 (F2, M3)@5 MagicTelescope ham Δ_test vs C > .025",0.00164,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@5 electricity ham Δ_test vs C > .025",0.00846,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@5 bank-marketing ham Δ_test vs C > .025",0.00216,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@5 compas-two-years ham Δ_test vs C > .025",0.00844,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@5 eye_movements ham Δ_test vs C > .025",-0.02852,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@5 cpu_act ham Δ_test vs C > .025",-7e-05,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@5 house_sales ham Δ_test vs C > .025",0.00098,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@5 Bike_Sharing_Demand ham Δ_test vs C > .025",-0.00027,0.025,0
+H02,"rs-g-es-n100 (F2, M3)@5 Δclf_test vs C > .036",-0.00156,0.036,0
+H02,"rs-g-es-n100 (F2, M3)@5 Δreg_test vs C > .016",0.00021,0.016,0
+H02/H04,"rs-g-es-n100 (F2, M3)@5 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.23898,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@5 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.07021,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@5 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.03737,1.5,0
+Z5,"rs-g-es-n100 (F2, M3)@5 compas test (seed maks) > .72",0.67593,0.72,0
+H01 Ek D,"rs-g-es-n100 (F2, M3)@5 bank test (seed maks) > .8295",0.80693,0.8295,0
+H01/H04,"rs-g-es-n100 (F2, M3)@10 MagicTelescope ham Δ_test vs C > .025",0.00057,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@10 electricity ham Δ_test vs C > .025",0.00846,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@10 bank-marketing ham Δ_test vs C > .025",0.00711,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@10 compas-two-years ham Δ_test vs C > .025",0.01074,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@10 eye_movements ham Δ_test vs C > .025",-0.01213,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@10 cpu_act ham Δ_test vs C > .025",0.00398,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@10 house_sales ham Δ_test vs C > .025",0.01141,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@10 Bike_Sharing_Demand ham Δ_test vs C > .025",0.00179,0.025,0
+H02,"rs-g-es-n100 (F2, M3)@10 Δclf_test vs C > .036",0.00295,0.036,0
+H02,"rs-g-es-n100 (F2, M3)@10 Δreg_test vs C > .016",0.00573,0.016,0
+H02/H04,"rs-g-es-n100 (F2, M3)@10 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.08312,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.8149,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@10 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.24342,1.5,0
+Z5,"rs-g-es-n100 (F2, M3)@10 compas test (seed maks) > .72",0.68456,0.72,0
+H01 Ek D,"rs-g-es-n100 (F2, M3)@10 bank test (seed maks) > .8295",0.81278,0.8295,0
+H01/H04,"rs-g-es-n100 (F2, M3)@20 MagicTelescope ham Δ_test vs C > .025",-0.00107,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@20 electricity ham Δ_test vs C > .025",0.00846,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@20 bank-marketing ham Δ_test vs C > .025",0.00711,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@20 compas-two-years ham Δ_test vs C > .025",0.01227,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@20 eye_movements ham Δ_test vs C > .025",-0.00851,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@20 cpu_act ham Δ_test vs C > .025",0.00392,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@20 house_sales ham Δ_test vs C > .025",0.01216,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@20 Bike_Sharing_Demand ham Δ_test vs C > .025",0.00275,0.025,0
+H02,"rs-g-es-n100 (F2, M3)@20 Δclf_test vs C > .036",0.00365,0.036,0
+H02,"rs-g-es-n100 (F2, M3)@20 Δreg_test vs C > .016",0.00628,0.016,0
+H02/H04,"rs-g-es-n100 (F2, M3)@20 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.15586,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.86876,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@20 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.37372,1.5,0
+Z5,"rs-g-es-n100 (F2, M3)@20 compas test (seed maks) > .72",0.6884,0.72,0
+H01 Ek D,"rs-g-es-n100 (F2, M3)@20 bank test (seed maks) > .8295",0.81278,0.8295,0
+H01/H04,"rs-g-es-n100 (F2, M3)@50 MagicTelescope ham Δ_test vs C > .025",0.00107,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@50 electricity ham Δ_test vs C > .025",0.00846,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@50 bank-marketing ham Δ_test vs C > .025",0.00666,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@50 compas-two-years ham Δ_test vs C > .025",0.01131,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@50 eye_movements ham Δ_test vs C > .025",-0.00388,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@50 cpu_act ham Δ_test vs C > .025",0.00399,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@50 house_sales ham Δ_test vs C > .025",0.01342,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@50 Bike_Sharing_Demand ham Δ_test vs C > .025",0.00574,0.025,0
+H02,"rs-g-es-n100 (F2, M3)@50 Δclf_test vs C > .036",0.00472,0.036,0
+H02,"rs-g-es-n100 (F2, M3)@50 Δreg_test vs C > .016",0.00772,0.016,0
+H02/H04,"rs-g-es-n100 (F2, M3)@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.15586,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.9585,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.78102,1.5,0
+Z5,"rs-g-es-n100 (F2, M3)@50 compas test (seed maks) > .72",0.68936,0.72,0
+H01 Ek D,"rs-g-es-n100 (F2, M3)@50 bank test (seed maks) > .8295",0.81278,0.8295,0
+H01/H04,"rs-g-es-n100 (F2, M3)@100 MagicTelescope ham Δ_test vs C > .025",0.00164,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@100 electricity ham Δ_test vs C > .025",0.00846,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@100 bank-marketing ham Δ_test vs C > .025",0.00621,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@100 compas-two-years ham Δ_test vs C > .025",0.00978,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@100 eye_movements ham Δ_test vs C > .025",0.00338,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@100 cpu_act ham Δ_test vs C > .025",0.00307,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@100 house_sales ham Δ_test vs C > .025",0.01283,0.025,0
+H01/H04,"rs-g-es-n100 (F2, M3)@100 Bike_Sharing_Demand ham Δ_test vs C > .025",0.00608,0.025,0
+H02,"rs-g-es-n100 (F2, M3)@100 Δclf_test vs C > .036",0.00589,0.036,0
+H02,"rs-g-es-n100 (F2, M3)@100 Δreg_test vs C > .016",0.00733,0.016,0
+H02/H04,"rs-g-es-n100 (F2, M3)@100 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.23898,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@100 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.91616,1.5,0
+H02/H04,"rs-g-es-n100 (F2, M3)@100 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.82757,1.5,0
+Z5,"rs-g-es-n100 (F2, M3)@100 compas test (seed maks) > .72",0.68936,0.72,0
+H01 Ek D,"rs-g-es-n100 (F2, M3)@100 bank test (seed maks) > .8295",0.81278,0.8295,0
+H01/H04,rs-g-valsec@10 bank-marketing ham Δ_test vs C > .025,0.00639,0.025,0
+H01/H04,rs-g-valsec@10 compas-two-years ham Δ_test vs C > .025,0.00249,0.025,0
+H01/H04,rs-g-valsec@10 eye_movements ham Δ_test vs C > .025,-0.00563,0.025,0
+H01/H04,rs-g-valsec@10 cpu_act ham Δ_test vs C > .025,0.00095,0.025,0
+H01/H04,rs-g-valsec@10 house_sales ham Δ_test vs C > .025,0.01041,0.025,0
+H02,rs-g-valsec@10 Δclf_test vs C > .036,0.00108,0.036,0
+H02,rs-g-valsec@10 Δreg_test vs C > .016,0.00568,0.016,0
+H02/H04,"rs-g-valsec@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.74373,1.5,0
+Z5,rs-g-valsec@10 compas test (seed maks) > .72,0.68073,0.72,0
+H01 Ek D,rs-g-valsec@10 bank test (seed maks) > .8295,0.81188,0.8295,0
+H01/H04,rs-g-valsec@20 bank-marketing ham Δ_test vs C > .025,0.00558,0.025,0
+H01/H04,rs-g-valsec@20 compas-two-years ham Δ_test vs C > .025,0.00441,0.025,0
+H01/H04,rs-g-valsec@20 eye_movements ham Δ_test vs C > .025,-0.00125,0.025,0
+H01/H04,rs-g-valsec@20 cpu_act ham Δ_test vs C > .025,0.00068,0.025,0
+H01/H04,rs-g-valsec@20 house_sales ham Δ_test vs C > .025,0.01202,0.025,0
+H02,rs-g-valsec@20 Δclf_test vs C > .036,0.00291,0.036,0
+H02,rs-g-valsec@20 Δreg_test vs C > .016,0.00635,0.016,0
+H02/H04,"rs-g-valsec@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.85858,1.5,0
+Z5,rs-g-valsec@20 compas test (seed maks) > .72,0.68073,0.72,0
+H01 Ek D,rs-g-valsec@20 bank test (seed maks) > .8295,0.81188,0.8295,0
+H01/H04,rs-g-valsec@50 bank-marketing ham Δ_test vs C > .025,0.00522,0.025,0
+H01/H04,rs-g-valsec@50 compas-two-years ham Δ_test vs C > .025,0.00441,0.025,0
+H01/H04,rs-g-valsec@50 eye_movements ham Δ_test vs C > .025,0.00225,0.025,0
+H01/H04,rs-g-valsec@50 cpu_act ham Δ_test vs C > .025,0.00212,0.025,0
+H01/H04,rs-g-valsec@50 house_sales ham Δ_test vs C > .025,0.01382,0.025,0
+H02,rs-g-valsec@50 Δclf_test vs C > .036,0.00396,0.036,0
+H02,rs-g-valsec@50 Δreg_test vs C > .016,0.00797,0.016,0
+H02/H04,"rs-g-valsec@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.98733,1.5,0
+Z5,rs-g-valsec@50 compas test (seed maks) > .72,0.68073,0.72,0
+H01 Ek D,rs-g-valsec@50 bank test (seed maks) > .8295,0.81008,0.8295,0
+H01/H04,tpe-cs@1 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@1 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@1 bank-marketing ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@1 compas-two-years ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@1 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@1 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@1 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@1 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,tpe-cs@1 Δclf_test vs C > .036,0.0,0.036,0
+H02,tpe-cs@1 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"tpe-cs@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"tpe-cs@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"tpe-cs@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,tpe-cs@1 compas test (seed maks) > .72,0.67402,0.72,0
+H01 Ek D,tpe-cs@1 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,tpe-cs@2 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@2 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@2 bank-marketing ham Δ_test vs C > .025,9e-05,0.025,0
+H01/H04,tpe-cs@2 compas-two-years ham Δ_test vs C > .025,0.00594,0.025,0
+H01/H04,tpe-cs@2 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@2 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@2 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@2 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,tpe-cs@2 Δclf_test vs C > .036,0.00121,0.036,0
+H02,tpe-cs@2 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"tpe-cs@2 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"tpe-cs@2 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"tpe-cs@2 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,tpe-cs@2 compas test (seed maks) > .72,0.67593,0.72,0
+H01 Ek D,tpe-cs@2 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,tpe-cs@5 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,tpe-cs@5 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@5 bank-marketing ham Δ_test vs C > .025,0.00036,0.025,0
+H01/H04,tpe-cs@5 compas-two-years ham Δ_test vs C > .025,0.01016,0.025,0
+H01/H04,tpe-cs@5 eye_movements ham Δ_test vs C > .025,-0.005,0.025,0
+H01/H04,tpe-cs@5 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-cs@5 house_sales ham Δ_test vs C > .025,0.00194,0.025,0
+H01/H04,tpe-cs@5 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,tpe-cs@5 Δclf_test vs C > .036,0.00103,0.036,0
+H02,tpe-cs@5 Δreg_test vs C > .016,0.00065,0.016,0
+H02/H04,"tpe-cs@5 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"tpe-cs@5 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.13869,1.5,0
+H02/H04,"tpe-cs@5 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,tpe-cs@5 compas test (seed maks) > .72,0.68265,0.72,0
+H01 Ek D,tpe-cs@5 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,tpe-cs@10 MagicTelescope ham Δ_test vs C > .025,-0.00036,0.025,0
+H01/H04,tpe-cs@10 electricity ham Δ_test vs C > .025,0.001,0.025,0
+H01/H04,tpe-cs@10 bank-marketing ham Δ_test vs C > .025,0.00603,0.025,0
+H01/H04,tpe-cs@10 compas-two-years ham Δ_test vs C > .025,0.00825,0.025,0
+H01/H04,tpe-cs@10 eye_movements ham Δ_test vs C > .025,-0.00388,0.025,0
+H01/H04,tpe-cs@10 cpu_act ham Δ_test vs C > .025,0.0042,0.025,0
+H01/H04,tpe-cs@10 house_sales ham Δ_test vs C > .025,0.01041,0.025,0
+H01/H04,tpe-cs@10 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00275,0.025,0
+H02,tpe-cs@10 Δclf_test vs C > .036,0.00221,0.036,0
+H02,tpe-cs@10 Δreg_test vs C > .016,0.00579,0.016,0
+H02/H04,"tpe-cs@10 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.05195,1.5,0
+H02/H04,"tpe-cs@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.74373,1.5,0
+H02/H04,"tpe-cs@10 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.37433,1.5,0
+Z5,tpe-cs@10 compas test (seed maks) > .72,0.68456,0.72,0
+H01 Ek D,tpe-cs@10 bank test (seed maks) > .8295,0.81188,0.8295,0
+H01/H04,tpe-cs@20 MagicTelescope ham Δ_test vs C > .025,0.00214,0.025,0
+H01/H04,tpe-cs@20 electricity ham Δ_test vs C > .025,0.01095,0.025,0
+H01/H04,tpe-cs@20 bank-marketing ham Δ_test vs C > .025,0.00729,0.025,0
+H01/H04,tpe-cs@20 compas-two-years ham Δ_test vs C > .025,0.01055,0.025,0
+H01/H04,tpe-cs@20 eye_movements ham Δ_test vs C > .025,0.00788,0.025,0
+H01/H04,tpe-cs@20 cpu_act ham Δ_test vs C > .025,0.00347,0.025,0
+H01/H04,tpe-cs@20 house_sales ham Δ_test vs C > .025,0.0128,0.025,0
+H01/H04,tpe-cs@20 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00521,0.025,0
+H02,tpe-cs@20 Δclf_test vs C > .036,0.00776,0.036,0
+H02,tpe-cs@20 Δreg_test vs C > .016,0.00716,0.016,0
+H02/H04,"tpe-cs@20 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.31171,1.5,0
+H02/H04,"tpe-cs@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.91464,1.5,0
+H02/H04,"tpe-cs@20 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.70882,1.5,0
+Z5,tpe-cs@20 compas test (seed maks) > .72,0.69607,0.72,0
+H01 Ek D,tpe-cs@20 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,tpe-cs@50 MagicTelescope ham Δ_test vs C > .025,-0.00043,0.025,0
+H01/H04,tpe-cs@50 electricity ham Δ_test vs C > .025,0.0133,0.025,0
+H01/H04,tpe-cs@50 bank-marketing ham Δ_test vs C > .025,0.00729,0.025,0
+H01/H04,tpe-cs@50 compas-two-years ham Δ_test vs C > .025,0.01055,0.025,0
+H01/H04,tpe-cs@50 eye_movements ham Δ_test vs C > .025,0.01726,0.025,0
+H01/H04,tpe-cs@50 cpu_act ham Δ_test vs C > .025,0.00418,0.025,0
+H01/H04,tpe-cs@50 house_sales ham Δ_test vs C > .025,0.01553,0.025,0
+H01/H04,tpe-cs@50 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00649,0.025,0
+H02,tpe-cs@50 Δclf_test vs C > .036,0.00959,0.036,0
+H02,tpe-cs@50 Δreg_test vs C > .016,0.00874,0.016,0
+H02/H04,"tpe-cs@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",-0.06234,1.5,0
+H02/H04,"tpe-cs@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.10931,1.5,0
+H02/H04,"tpe-cs@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.88318,1.5,0
+Z5,tpe-cs@50 compas test (seed maks) > .72,0.69607,0.72,0
+H01 Ek D,tpe-cs@50 bank test (seed maks) > .8295,0.81278,0.8295,0
+H01/H04,tpe-dar@1 MagicTelescope ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-dar@1 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-dar@1 bank-marketing ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-dar@1 compas-two-years ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-dar@1 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-dar@1 cpu_act ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-dar@1 house_sales ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-dar@1 Bike_Sharing_Demand ham Δ_test vs C > .025,0.0,0.025,0
+H02,tpe-dar@1 Δclf_test vs C > .036,0.0,0.036,0
+H02,tpe-dar@1 Δreg_test vs C > .016,0.0,0.016,0
+H02/H04,"tpe-dar@1 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"tpe-dar@1 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+H02/H04,"tpe-dar@1 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.0,1.5,0
+Z5,tpe-dar@1 compas test (seed maks) > .72,0.67402,0.72,0
+H01 Ek D,tpe-dar@1 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,tpe-dar@2 MagicTelescope ham Δ_test vs C > .025,0.00085,0.025,0
+H01/H04,tpe-dar@2 electricity ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-dar@2 bank-marketing ham Δ_test vs C > .025,0.0018,0.025,0
+H01/H04,tpe-dar@2 compas-two-years ham Δ_test vs C > .025,-0.00288,0.025,0
+H01/H04,tpe-dar@2 eye_movements ham Δ_test vs C > .025,0.0,0.025,0
+H01/H04,tpe-dar@2 cpu_act ham Δ_test vs C > .025,0.00212,0.025,0
+H01/H04,tpe-dar@2 house_sales ham Δ_test vs C > .025,0.00455,0.025,0
+H01/H04,tpe-dar@2 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00124,0.025,0
+H02,tpe-dar@2 Δclf_test vs C > .036,-4e-05,0.036,0
+H02,tpe-dar@2 Δreg_test vs C > .016,0.00264,0.016,0
+H02/H04,"tpe-dar@2 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.12469,1.5,0
+H02/H04,"tpe-dar@2 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.32498,1.5,0
+H02/H04,"tpe-dar@2 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.16869,1.5,0
+Z5,tpe-dar@2 compas test (seed maks) > .72,0.67306,0.72,0
+H01 Ek D,tpe-dar@2 bank test (seed maks) > .8295,0.80783,0.8295,0
+H01/H04,tpe-dar@5 MagicTelescope ham Δ_test vs C > .025,0.00142,0.025,0
+H01/H04,tpe-dar@5 electricity ham Δ_test vs C > .025,0.0005,0.025,0
+H01/H04,tpe-dar@5 bank-marketing ham Δ_test vs C > .025,0.00414,0.025,0
+H01/H04,tpe-dar@5 compas-two-years ham Δ_test vs C > .025,-0.00077,0.025,0
+H01/H04,tpe-dar@5 eye_movements ham Δ_test vs C > .025,-0.003,0.025,0
+H01/H04,tpe-dar@5 cpu_act ham Δ_test vs C > .025,0.00315,0.025,0
+H01/H04,tpe-dar@5 house_sales ham Δ_test vs C > .025,0.01074,0.025,0
+H01/H04,tpe-dar@5 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00338,0.025,0
+H02,tpe-dar@5 Δclf_test vs C > .036,0.00046,0.036,0
+H02,tpe-dar@5 Δreg_test vs C > .016,0.00576,0.016,0
+H02/H04,"tpe-dar@5 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.20781,1.5,0
+H02/H04,"tpe-dar@5 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.76723,1.5,0
+H02/H04,"tpe-dar@5 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.45945,1.5,0
+Z5,tpe-dar@5 compas test (seed maks) > .72,0.67881,0.72,0
+H01 Ek D,tpe-dar@5 bank test (seed maks) > .8295,0.80873,0.8295,0
+H01/H04,tpe-dar@10 MagicTelescope ham Δ_test vs C > .025,0.00185,0.025,0
+H01/H04,tpe-dar@10 electricity ham Δ_test vs C > .025,0.0005,0.025,0
+H01/H04,tpe-dar@10 bank-marketing ham Δ_test vs C > .025,0.00585,0.025,0
+H01/H04,tpe-dar@10 compas-two-years ham Δ_test vs C > .025,0.00575,0.025,0
+H01/H04,tpe-dar@10 eye_movements ham Δ_test vs C > .025,-0.00188,0.025,0
+H01/H04,tpe-dar@10 cpu_act ham Δ_test vs C > .025,0.00369,0.025,0
+H01/H04,tpe-dar@10 house_sales ham Δ_test vs C > .025,0.01397,0.025,0
+H01/H04,tpe-dar@10 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00353,0.025,0
+H02,tpe-dar@10 Δclf_test vs C > .036,0.00242,0.036,0
+H02,tpe-dar@10 Δreg_test vs C > .016,0.00706,0.016,0
+H02/H04,"tpe-dar@10 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.27015,1.5,0
+H02/H04,"tpe-dar@10 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.99769,1.5,0
+H02/H04,"tpe-dar@10 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.48082,1.5,0
+Z5,tpe-dar@10 compas test (seed maks) > .72,0.69223,0.72,0
+H01 Ek D,tpe-dar@10 bank test (seed maks) > .8295,0.81143,0.8295,0
+H01/H04,tpe-dar@20 MagicTelescope ham Δ_test vs C > .025,0.0027,0.025,0
+H01/H04,tpe-dar@20 electricity ham Δ_test vs C > .025,0.00451,0.025,0
+H01/H04,tpe-dar@20 bank-marketing ham Δ_test vs C > .025,0.00675,0.025,0
+H01/H04,tpe-dar@20 compas-two-years ham Δ_test vs C > .025,0.00671,0.025,0
+H01/H04,tpe-dar@20 eye_movements ham Δ_test vs C > .025,0.01038,0.025,0
+H01/H04,tpe-dar@20 cpu_act ham Δ_test vs C > .025,0.00428,0.025,0
+H01/H04,tpe-dar@20 house_sales ham Δ_test vs C > .025,0.01522,0.025,0
+H01/H04,tpe-dar@20 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00713,0.025,0
+H02,tpe-dar@20 Δclf_test vs C > .036,0.00621,0.036,0
+H02,tpe-dar@20 Δreg_test vs C > .016,0.00888,0.016,0
+H02/H04,"tpe-dar@20 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.39484,1.5,0
+H02/H04,"tpe-dar@20 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.08706,1.5,0
+H02/H04,"tpe-dar@20 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.9695,1.5,0
+Z5,tpe-dar@20 compas test (seed maks) > .72,0.69223,0.72,0
+H01 Ek D,tpe-dar@20 bank test (seed maks) > .8295,0.81548,0.8295,0
+H01/H04,tpe-dar@50 MagicTelescope ham Δ_test vs C > .025,0.00306,0.025,0
+H01/H04,tpe-dar@50 electricity ham Δ_test vs C > .025,0.00538,0.025,0
+H01/H04,tpe-dar@50 bank-marketing ham Δ_test vs C > .025,0.00657,0.025,0
+H01/H04,tpe-dar@50 compas-two-years ham Δ_test vs C > .025,0.01055,0.025,0
+H01/H04,tpe-dar@50 eye_movements ham Δ_test vs C > .025,0.01088,0.025,0
+H01/H04,tpe-dar@50 cpu_act ham Δ_test vs C > .025,0.00438,0.025,0
+H01/H04,tpe-dar@50 house_sales ham Δ_test vs C > .025,0.01556,0.025,0
+H01/H04,tpe-dar@50 Bike_Sharing_Demand ham Δ_test vs C > .025,0.00703,0.025,0
+H02,tpe-dar@50 Δclf_test vs C > .036,0.00729,0.036,0
+H02,tpe-dar@50 Δreg_test vs C > .016,0.00899,0.016,0
+H02/H04,"tpe-dar@50 MagicTelescope G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.44679,1.5,0
+H02/H04,"tpe-dar@50 house_sales G_test_j > 1.5 (ölçülebilir-4, elec hariç)",1.11122,1.5,0
+H02/H04,"tpe-dar@50 Bike_Sharing_Demand G_test_j > 1.5 (ölçülebilir-4, elec hariç)",0.95608,1.5,0
+Z5,tpe-dar@50 compas test (seed maks) > .72,0.69223,0.72,0
+H01 Ek D,tpe-dar@50 bank test (seed maks) > .8295,0.81278,0.8295,0
+Z5,C@1 compas test (seed maks) > .72,0.67402,0.72,0
+H01 Ek D,C@1 bank test (seed maks) > .8295,0.80783,0.8295,0
+H03,Δ_test(CV − valsec)@10 bank-marketing > .010,-0.00036,0.01,0
+H03,Δ_test(CV − valsec)@10 compas-two-years > .010,0.00575,0.01,0
+H03,Δ_test(CV − valsec)@10 eye_movements > .010,0.00175,0.01,0
+H03,Δ_test(CV − valsec)@10 cpu_act > .010,0.00325,0.01,0
+H03,Δ_test(CV − valsec)@20 bank-marketing > .010,0.00234,0.01,0
+H03,Δ_test(CV − valsec)@20 compas-two-years > .010,0.00384,0.01,0
+H03,Δ_test(CV − valsec)@20 eye_movements > .010,-0.00188,0.01,0
+H03,Δ_test(CV − valsec)@20 cpu_act > .010,0.00324,0.01,0
+H03,Δ_test(CV − valsec)@50 bank-marketing > .010,0.00189,0.01,0
+H03,Δ_test(CV − valsec)@50 compas-two-years > .010,0.00767,0.01,0
+H03,Δ_test(CV − valsec)@50 eye_movements > .010,-0.00213,0.01,0
+H03,Δ_test(CV − valsec)@50 cpu_act > .010,0.00189,0.01,0
+H11,ordinal (birincil; − F1@100) compas-two-years Δ̄_test > .010,0.0,0.01,0
+H11,ordinal (birincil; − F1@100) compas-two-years Δ̄_test < −.010,0.0,-0.01,0
+H11,ordinal (birincil; − F1@100) eye_movements Δ̄_test > .010,-0.00463,0.01,0
+H11,ordinal (birincil; − F1@100) eye_movements Δ̄_test < −.010,-0.00463,-0.01,0
+H11,ordinal (birincil; − F1@100) Bike_Sharing_Demand Δ̄_test > .010,-0.00043,0.01,0
+H11,ordinal (birincil; − F1@100) Bike_Sharing_Demand Δ̄_test < −.010,-0.00043,-0.01,0
+H11,ordinal (birincil; − F1@100) havuz Δ̄_test > .0075,-0.00169,0.0075,0
+H11,yerel (ikincil; − hist_ohe) compas-two-years Δ̄_test > .010,0.00192,0.01,0
+H11,yerel (ikincil; − hist_ohe) compas-two-years Δ̄_test < −.010,0.00192,-0.01,0
+H11,yerel (ikincil; − hist_ohe) eye_movements Δ̄_test > .010,0.00025,0.01,0
+H11,yerel (ikincil; − hist_ohe) eye_movements Δ̄_test < −.010,0.00025,-0.01,0
+H11,yerel (ikincil; − hist_ohe) Bike_Sharing_Demand Δ̄_test > .010,-0.00038,0.01,0
+H11,yerel (ikincil; − hist_ohe) Bike_Sharing_Demand Δ̄_test < −.010,-0.00038,-0.01,0
+H11,yerel (ikincil; − hist_ohe) havuz Δ̄_test > .0075,0.0006,0.0075,0
+mekanik,val_yeniden_esit ≠ 1 olan satır sayısı > 0,0.0,0,0
+mekanik,test erişim günlüğü satırı ≠ 40 (|satır − 40|),0.0,0,0

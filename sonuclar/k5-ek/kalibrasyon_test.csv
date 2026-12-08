@@ -1,0 +1,36 @@
+kol,set,n_seed,ECE15_test_ort,Brier_test_ort
+C,MagicTelescope,5,0.0332,0.1038
+C,electricity,5,0.0087,0.0961
+C,bank-marketing,5,0.0414,0.144
+C,compas-two-years,5,0.0724,0.2225
+C,eye_movements,5,0.0677,0.22
+F1@100,MagicTelescope,5,0.0285,0.1013
+F1@100,electricity,5,0.0393,0.0905
+F1@100,bank-marketing,5,0.0255,0.1373
+F1@100,compas-two-years,5,0.0361,0.208
+F1@100,eye_movements,5,0.045,0.2074
+F1@50,MagicTelescope,5,0.0264,0.1019
+F1@50,electricity,5,0.0417,0.0917
+F1@50,bank-marketing,5,0.0225,0.137
+F1@50,compas-two-years,5,0.0361,0.208
+F1@50,eye_movements,5,0.04,0.2103
+F2@100,MagicTelescope,5,0.0223,0.1023
+F2@100,electricity,5,0.0143,0.0913
+F2@100,bank-marketing,5,0.0225,0.1377
+F2@100,compas-two-years,5,0.041,0.2088
+F2@100,eye_movements,5,0.0351,0.2146
+F3@100,MagicTelescope,5,0.029,0.1014
+F3@100,electricity,5,0.0417,0.0974
+F3@100,bank-marketing,5,0.0219,0.1372
+F3@100,compas-two-years,5,0.0331,0.2084
+F3@100,eye_movements,5,0.0577,0.2175
+H01,MagicTelescope,5,0.0176,0.1014
+H01,electricity,5,0.0097,0.0933
+H01,bank-marketing,5,0.0228,0.1383
+H01,compas-two-years,5,0.0383,0.2096
+H01,eye_movements,5,0.0316,0.2132
+H05 T7,MagicTelescope,5,0.0781,0.1096
+H05 T7,electricity,5,0.0558,0.0964
+H05 T7,bank-marketing,5,0.1223,0.1677
+H05 T7,compas-two-years,5,0.1896,0.2715
+H05 T7,eye_movements,5,0.1404,0.2359

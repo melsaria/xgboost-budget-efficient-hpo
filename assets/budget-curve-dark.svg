@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 530" width="880" height="530" role="img" aria-label="Budget curve: G_test against the number of trials (1 to 100, log scale) for five arms; F1 crosses the RS400 level between 20 and 50 trials and ends at 1.183." font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif">
+<title>Budget curve: G_test against the number of trials (1 to 100, log scale) for five arms; F1 crosses the RS400 level between 20 and 50 trials and ends at 1.183.</title>
+<rect width="880" height="530" fill="#0d1117"/>
+<text x="28" y="30" font-size="20" fill="#efefef" text-anchor="start" font-weight="650" dominant-baseline="middle">Budget curve: how fast each arm closes the gap</text>
+<text x="28" y="56" font-size="13" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="middle">Test gap-closure ratio against the number of trials n (log scale) · shaded band: 95% CI of F1</text>
+<line x1="28" y1="86" x2="52" y2="86" stroke="#338ced" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="40" cy="86" r="4" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text x="60" y="86" font-size="13" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="middle">F1 · proposed pipeline</text>
+<line x1="312" y1="86" x2="336" y2="86" stroke="#d28e05" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="324" cy="86" r="4" fill="#d28e05" stroke="#0d1117" stroke-width="2"/>
+<text x="344" y="86" font-size="13" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="middle">TPE · default Optuna</text>
+<line x1="596" y1="86" x2="620" y2="86" stroke="#00a888" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="608" cy="86" r="4" fill="#00a888" stroke="#0d1117" stroke-width="2"/>
+<text x="628" y="86" font-size="13" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="middle">F3 · RS + CV selection</text>
+<line x1="28" y1="110" x2="52" y2="110" stroke="#e76624" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="40" cy="110" r="4" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="60" y="110" font-size="13" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="middle">F2 · RS + within-trial ES</text>
+<line x1="312" y1="110" x2="336" y2="110" stroke="#e24d8b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="324" cy="110" r="4" fill="#e24d8b" stroke="#0d1117" stroke-width="2"/>
+<text x="344" y="110" font-size="13" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="middle">rs-g · Grinsztajn RS</text>
+<line x1="70" y1="416.67" x2="742" y2="416.67" stroke="#262b33" stroke-width="1" stroke-linecap="butt"/>
+<text x="60" y="416.67" font-size="12" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">0</text>
+<line x1="70" y1="368.33" x2="742" y2="368.33" stroke="#262b33" stroke-width="1" stroke-linecap="butt"/>
+<text x="60" y="368.33" font-size="12" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">0.25</text>
+<line x1="70" y1="320" x2="742" y2="320" stroke="#262b33" stroke-width="1" stroke-linecap="butt"/>
+<text x="60" y="320" font-size="12" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">0.5</text>
+<line x1="70" y1="271.67" x2="742" y2="271.67" stroke="#262b33" stroke-width="1" stroke-linecap="butt"/>
+<text x="60" y="271.67" font-size="12" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">0.75</text>
+<line x1="70" y1="223.33" x2="742" y2="223.33" stroke="#262b33" stroke-width="1" stroke-linecap="butt"/>
+<text x="60" y="223.33" font-size="12" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">1</text>
+<line x1="70" y1="175" x2="742" y2="175" stroke="#262b33" stroke-width="1" stroke-linecap="butt"/>
+<text x="60" y="175" font-size="12" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">1.25</text>
+<line x1="70" y1="416.67" x2="742" y2="416.67" stroke="#474747" stroke-width="1" stroke-linecap="butt"/>
+<line x1="70" y1="436" x2="70" y2="441" stroke="#474747" stroke-width="1" stroke-linecap="butt"/>
+<text x="70" y="456" font-size="12" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">1</text>
+<line x1="171.15" y1="436" x2="171.15" y2="441" stroke="#474747" stroke-width="1" stroke-linecap="butt"/>
+<text x="171.15" y="456" font-size="12" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">2</text>
+<line x1="304.85" y1="436" x2="304.85" y2="441" stroke="#474747" stroke-width="1" stroke-linecap="butt"/>
+<text x="304.85" y="456" font-size="12" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">5</text>
+<line x1="406" y1="436" x2="406" y2="441" stroke="#474747" stroke-width="1" stroke-linecap="butt"/>
+<text x="406" y="456" font-size="12" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">10</text>
+<line x1="507.15" y1="436" x2="507.15" y2="441" stroke="#474747" stroke-width="1" stroke-linecap="butt"/>
+<text x="507.15" y="456" font-size="12" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">20</text>
+<line x1="640.85" y1="436" x2="640.85" y2="441" stroke="#474747" stroke-width="1" stroke-linecap="butt"/>
+<text x="640.85" y="456" font-size="12" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">50</text>
+<line x1="742" y1="436" x2="742" y2="441" stroke="#474747" stroke-width="1" stroke-linecap="butt"/>
+<text x="742" y="456" font-size="12" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">100</text>
+<text x="406" y="480" font-size="13" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="middle">number of trials n</text>
+<text x="20" y="291" font-size="13" fill="#9c9c9c" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 20 291)">G (test)</text>
+<line x1="70" y1="223.33" x2="742" y2="223.33" stroke="#efefef" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<text x="78" y="212.33" font-size="12" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="middle" stroke="#0d1117" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RS400 level (G = 1)</text>
+<polygon points="70,416.67 171.15,257.8 304.85,259.44 406,257.73 507.15,208.25 640.85,182.07 742,159.85 742,217.04 640.85,243.2 507.15,276.33 406,324.75 304.85,326.3 171.15,320.04 70,416.67" fill="#338ced" fill-opacity="0.22"/>
+<polyline points="70,416.67 171.15,424.96 304.85,410.3 406,355.76 507.15,346.45 640.85,307.4 742,282.01" fill="none" stroke="#e24d8b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="416.67" r="4" fill="#e24d8b" stroke="#0d1117" stroke-width="2"/>
+<circle cx="171.15" cy="424.96" r="4" fill="#e24d8b" stroke="#0d1117" stroke-width="2"/>
+<circle cx="304.85" cy="410.3" r="4" fill="#e24d8b" stroke="#0d1117" stroke-width="2"/>
+<circle cx="406" cy="355.76" r="4" fill="#e24d8b" stroke="#0d1117" stroke-width="2"/>
+<circle cx="507.15" cy="346.45" r="4" fill="#e24d8b" stroke="#0d1117" stroke-width="2"/>
+<circle cx="640.85" cy="307.4" r="4" fill="#e24d8b" stroke="#0d1117" stroke-width="2"/>
+<circle cx="742" cy="282.01" r="4" fill="#e24d8b" stroke="#0d1117" stroke-width="2"/>
+<polyline points="70,388.15 171.15,413.02 304.85,398.76 406,303.55 507.15,298.54 640.85,275.94 742,274.79" fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="388.15" r="4" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<circle cx="171.15" cy="413.02" r="4" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<circle cx="304.85" cy="398.76" r="4" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<circle cx="406" cy="303.55" r="4" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<circle cx="507.15" cy="298.54" r="4" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<circle cx="640.85" cy="275.94" r="4" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<circle cx="742" cy="274.79" r="4" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<polyline points="70,416.67 171.15,408.12 304.85,405.45 406,325.52 507.15,311.19 640.85,278.27 742,264.52" fill="none" stroke="#00a888" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="416.67" r="4" fill="#00a888" stroke="#0d1117" stroke-width="2"/>
+<circle cx="171.15" cy="408.12" r="4" fill="#00a888" stroke="#0d1117" stroke-width="2"/>
+<circle cx="304.85" cy="405.45" r="4" fill="#00a888" stroke="#0d1117" stroke-width="2"/>
+<circle cx="406" cy="325.52" r="4" fill="#00a888" stroke="#0d1117" stroke-width="2"/>
+<circle cx="507.15" cy="311.19" r="4" fill="#00a888" stroke="#0d1117" stroke-width="2"/>
+<circle cx="640.85" cy="278.27" r="4" fill="#00a888" stroke="#0d1117" stroke-width="2"/>
+<circle cx="742" cy="264.52" r="4" fill="#00a888" stroke="#0d1117" stroke-width="2"/>
+<polyline points="70,416.67 171.15,424.96 304.85,410.3 406,355.76 507.15,275.25 640.85,270.39 742,240.25" fill="none" stroke="#d28e05" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="416.67" r="4" fill="#d28e05" stroke="#0d1117" stroke-width="2"/>
+<circle cx="171.15" cy="424.96" r="4" fill="#d28e05" stroke="#0d1117" stroke-width="2"/>
+<circle cx="304.85" cy="410.3" r="4" fill="#d28e05" stroke="#0d1117" stroke-width="2"/>
+<circle cx="406" cy="355.76" r="4" fill="#d28e05" stroke="#0d1117" stroke-width="2"/>
+<circle cx="507.15" cy="275.25" r="4" fill="#d28e05" stroke="#0d1117" stroke-width="2"/>
+<circle cx="640.85" cy="270.39" r="4" fill="#d28e05" stroke="#0d1117" stroke-width="2"/>
+<circle cx="742" cy="240.25" r="4" fill="#d28e05" stroke="#0d1117" stroke-width="2"/>
+<polyline points="70,416.67 171.15,290.11 304.85,293.42 406,292.44 507.15,242.32 640.85,212.4 742,188.04" fill="none" stroke="#338ced" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="416.67" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<circle cx="171.15" cy="290.11" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<circle cx="304.85" cy="293.42" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<circle cx="406" cy="292.44" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<circle cx="507.15" cy="242.32" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<circle cx="640.85" cy="212.4" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<circle cx="742" cy="188.04" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text x="762" y="188.04" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="650" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">F1  1.183</text>
+<text x="762" y="240.25" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">TPE  0.913</text>
+<text x="762" y="264.52" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">F3  0.787</text>
+<line x1="749" y1="274.79" x2="758" y2="282.52" stroke="#474747" stroke-width="1" stroke-linecap="butt"/>
+<text x="762" y="282.52" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">F2  0.734</text>
+<line x1="749" y1="282.01" x2="758" y2="300.52" stroke="#474747" stroke-width="1" stroke-linecap="butt"/>
+<text x="762" y="300.52" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="middle" style="font-variant-numeric:tabular-nums">rs-g  0.697</text>
+<text x="28" y="512" font-size="11.5" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="middle">Each point applies the arm's selection rule to the first n trials of the same 100-trial run; TPE and rs-g coincide up to n = 10. Source: article, Figure 3(a)</text>
+</svg>

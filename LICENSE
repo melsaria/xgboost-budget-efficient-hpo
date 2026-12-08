@@ -1,0 +1,36 @@
+This repository is distributed under two licenses.
+
+1) Code — MIT License
+   Scope: all .py files (scripts/, varyantlar/).
+
+2) Result files and LLM files — Creative Commons Attribution 4.0 International (CC BY 4.0)
+   Scope: all other files (sonuclar/, varyantlar/h08-llm/ data files, assets/ charts, README.md).
+   https://creativecommons.org/licenses/by/4.0/
+
+Exceptions
+- The datasets are not distributed here; they are downloaded from OpenML and keep their own licences.
+- The code of Grinsztajn et al. (github.com/LeoGrin/tabular-benchmark,
+  commit 9d54cf53d9fd3159e367e70a00005f4fcbf2c79d) is not distributed here.
+
+-------------------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2026 Melisa Nursu Karatepe, Ufuk Asıl
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

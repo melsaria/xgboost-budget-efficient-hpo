@@ -1,0 +1,88 @@
+{
+  "sahte": false,
+  "runs": {
+    "0": "20261007-175137_k5-test_s0",
+    "1": "20261007-175801_k5-test_s1",
+    "2": "20261007-180533_k5-test_s2",
+    "3": "20261007-181255_k5-test_s3",
+    "4": "20261007-182121_k5-test_s4"
+  },
+  "basarisiz_k5_kosumlari": [],
+  "mekanik": {
+    "val_esit": "3485/3485",
+    "gunluk": "40 satır; çağıran ['k5_test_kos.py']; tekil (set, seed) 40",
+    "gunluk_ok": true,
+    "mekanik_ok": true
+  },
+  "C": {
+    "C1_tetik": false,
+    "C1_disarida_set": 0,
+    "C1_2x_asan": 0,
+    "C2_tetik": false,
+    "C2_rsg_G_test100": 0.6965210589100591
+  },
+  "gorulmemis_asilan": [],
+  "A": {
+    "A1": true,
+    "A2": true,
+    "A3": true,
+    "A4": true,
+    "A4_ters": {
+      "TPE (h02-tpe va − rs-g va @100)": false,
+      "CS (H03 birincil, 20 çift)": false,
+      "LLM warm-start (H08 ΔAUBC_cs vs tpe-cs)": false
+    },
+    "S2_holm_ok": true,
+    "S3_holm_ok": true,
+    "varyant": "A-tam",
+    "k_kat": 5.0,
+    "n_esit_F1_vs_F2@100": 20
+  },
+  "B": {
+    "B1": true,
+    "B1_p": 0.008263762760179816,
+    "B1_ort": 0.0034788721488969694,
+    "B1_kucuk4": 0.004722361599415436,
+    "B1_buyuk4": 0.002235382698378502,
+    "B2": false,
+    "B2_olc4_p": 1.9073486328125e-06,
+    "B2_olc4_GA": [
+      1.135297003348932,
+      1.3761722058878127
+    ],
+    "B2_kucuk4_G": 1.110754722980331,
+    "B2_kucuk4_SE": 0.08312864884696383,
+    "B3": false,
+    "B3_std": 0.1127026497857316,
+    "B4": false,
+    "B4_pozitif_set": 8
+  },
+  "cikis_on_etiket": "A — GEÇTİ (A-tam)",
+  "etiket_ertelendi_INCELE": false,
+  "H11_test_birincil": {
+    "d_ort": -0.0016851092592606199,
+    "s": 0.002631856158207268,
+    "n": 15,
+    "GA90_lo": -0.0028819871792211383,
+    "GA90_hi": -0.00048823133930010146,
+    "etiket": "EŞDEĞER",
+    "GA95_0_disinda": 1,
+    "t_p": 0.02648079492957656
+  },
+  "betik_sha256": "dc5546f32d4a708ea5dd93a834e8dcc387a5ff61a8e9e37593d86ccaec0ad608",
+  "UYGULAMA_NOTLARI": [
+    "U1 'İşaret val'dekiyle aynı ya da 0' = test ortalamasının işareti val'inkine eşit YA DA test %95 GA'sı 0'ı içeriyor.",
+    "U2 B2 'küçük-4'te |G_test| test SE'sinin içinde' = |G_küçük4| ≤ SE (SE = küçük-4 seed-düzeyi G'nin std/√5; 1 SE).",
+    "U3 B1 'anlamlı büyük' = d_(j,s) = [val−test](F1@100) − [val−test](C) üzerinde 40 çift iki yönlü Wilcoxon p < .05 ve ort > 0; 'küçük-4'te toplanmış' = küçük-4 ort(d) > büyük-4 ort(d).",
+    "U4 A4 'anlamlı ters işaret' = iki yönlü p < .05 VE ortalama < 0 (TPE, LLM: z = Δ/gT 40 çift; CS: H03 birincil 20 çift ham Δ).",
+    "U5 A-tam / A-sınırlı: S2 / S3 için Holm-düzeltilmiş p < .05 VE G > 0 (tez cümlesi 'geçer' / 'üstündür' der).",
+    "U6 §4.4 'compas test > .72', 'bank test > .8295' = (kol, n) başına seed maksimumu (tahlil-final gorulmemis_esikler.csv ile aynı).",
+    "U7 §4.4 eşikleri bütün test kollarına (C hariç; H06 ansamblı dahil; H11 yalnız kendi 3 setinde) ve kolun her n'ine uygulanır. H11 eşikleri (set ±.010, havuz > .0075) hem birincil (ordinal − F1@100) hem ikincil (yerel − hist_ohe) için.",
+    "U8 C1: 5-seed C test ortalaması − Grinsztajn default test ortalaması (k5_test_cipa_tolerans.csv), tolerans 2σ√(1/k+1/5); fold eşleşmeli ikincil kontrol (seed f ↔ Grinsztajn iterasyon f) yalnız fold değeri bulunan clf setlerde ve k = 1 setlerde.",
+    "U9 H06 'küçük-val kazancı test ≥ val' = küçük-4'te ham Δ (h06 ansamblı − tpe-cs @50) test ortalaması ≥ val ortalaması.",
+    "U10 H09 ön-kayıt n = 50'de denetlenir (kartın ana n'i); n = 20 betimsel. (iii) = küçük-4 set sayısı (ebeveyn düşüşü > varyant).",
+    "U11 H03 GA: 20 çiftin 10 000 tekrarlı çift-bootstrap'ı (default_rng(12345)); %95 ve %90 yüzdelik.",
+    "U12 Test bütçe eğrisinin duvar-saati ekseni sonuclar/final-egri.csv sure_kum_sn_ort ile birleştirilir (val koşumları, paralel 1).",
+    "U13 Bir karşıtlıkta GEÇERSİZ (val eşitliği tutmayan) hücre varsa o karşıtlık eksik çiftlerle hesaplanır ve 'eksik' işaretlenir; A3 zaten başarısız olur."
+  ]
+}

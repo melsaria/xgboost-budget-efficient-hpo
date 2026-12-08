@@ -1,0 +1,66 @@
+{
+ "MagicTelescope": {
+  "task": "binary classification, balanced classes, metric = accuracy",
+  "n_train": 9363,
+  "n_val": 1203,
+  "d_num": 10,
+  "d_cat": 0,
+  "k_max": 0
+ },
+ "electricity": {
+  "task": "binary classification, balanced classes, metric = accuracy",
+  "n_train": 10000,
+  "n_val": 8542,
+  "d_num": 7,
+  "d_cat": 0,
+  "k_max": 0
+ },
+ "bank-marketing": {
+  "task": "binary classification, balanced classes, metric = accuracy",
+  "n_train": 7404,
+  "n_val": 952,
+  "d_num": 7,
+  "d_cat": 0,
+  "k_max": 0
+ },
+ "compas-two-years": {
+  "task": "binary classification, balanced classes, metric = accuracy",
+  "n_train": 3476,
+  "n_val": 447,
+  "d_num": 3,
+  "d_cat": 8,
+  "k_max": 2
+ },
+ "eye_movements": {
+  "task": "binary classification, balanced classes, metric = accuracy",
+  "n_train": 5325,
+  "n_val": 684,
+  "d_num": 20,
+  "d_cat": 3,
+  "k_max": 2
+ },
+ "cpu_act": {
+  "task": "regression, metric = R^2 on the original target scale",
+  "n_train": 5734,
+  "n_val": 737,
+  "d_num": 21,
+  "d_cat": 0,
+  "k_max": 0
+ },
+ "house_sales": {
+  "task": "regression, metric = R^2 on the original target scale",
+  "n_train": 10000,
+  "n_val": 3483,
+  "d_num": 15,
+  "d_cat": 0,
+  "k_max": 0
+ },
+ "Bike_Sharing_Demand": {
+  "task": "regression, metric = R^2 on the original target scale",
+  "n_train": 10000,
+  "n_val": 2213,
+  "d_num": 6,
+  "d_cat": 5,
+  "k_max": 4
+ }
+}

@@ -1,0 +1,42 @@
+kaynak,tahmin,olculen,tahmin_icinde,not
+Tahlilci (D2),"G_test(F1@100) ∈ [0.4, 1.3], merkez .85",1.183,evet,
+Tahlilci (D2),"F1 − F2 @100 ∈ [−.15, +.40], merkez +.15",+0.449,HAYIR,
+Tahlilci (D2),"F1 − F2 @100 electricity hariç ∈ [−.15, +.30], merkez +.08",+0.412,HAYIR,
+H01,"Δ_test clf ∈ [+.003, +.010]",+0.00528,evet,
+H01,"Δ_test reg ∈ [+.002, +.008]",+0.00492,evet,
+H01,"G_test ∈ [.4, 1.0]",0.514,evet,
+H02,"Δ_test AUBC (tpe − rs-g) ∈ [−.05, +.10] G",+0.111,HAYIR,
+H02,işaret val'dekiyle aynı ya da 0 (U1),"test +0.111 GA [+0.063, +0.160]; val +0.166",evet,
+H02,"rs-g G_test@100 ∈ [.5, 1.1]",0.697,evet,
+H02,"küçük-val val − test iyimserliği TPE ≥ RS (@100, ham)",tpe +0.01757 · rs-g +0.01267,evet,
+H03,"birincil kural (n = 50, küçük-4 × 5 = 20 çift): TUT / EŞDEĞER / BELİRSİZ","Δ̄ +0.00233, p 0.514, %90 GA [-0.00147, +0.00667] → BELİRSİZ",evet,etiket; aralık tahmini yok
+H03,house |Δ_test| < .001 (negatif kontrol),+0.00010,evet,
+H03,"Ek D 4: val iyimserliği valsec > 0, CV ≈ 0 (küçük-4, @50)",valsec +0.01255 · CV +0.00388,evet,CV ≈ 0 betimsel
+H04,"test ΔG_TPE (h04-tpe-es − tpe-cs @50) ∈ [−.15, +.20]",-0.168,HAYIR,
+H04,işaret val ile aynı ya da 0 (U1),test -0.168; val -0.147,evet,
+H04,G_test@1 (C + ES) > 0,+0.147,evet,
+H04,etkileşim ΔG_TPE − ΔG_RS ≤ 0,-0.180 (ΔG_RS +0.012),evet,
+H05,"G_test (7 set) ∈ [−.1, +.6]",-0.122,HAYIR,
+H05,electricity G_test_j < G_val_j,test +1.170 · val +1.343,evet,
+H05,bank/compas Δ_test ≤ 0 olabilir (betimsel),bank -0.01251 · compas -0.05216,evet,betimsel
+H06,"ΔG_test (top-5 − tpe-cs @50) ∈ [−.05, +.20]",+0.138,evet,
+H06,küçük-val kazancı test ≥ val (U9; ham Δ),test +0.00029 · val +0.00177,HAYIR,
+H07,"test ΔG_TPE (tpe-dar − tpe-cs @50) ∈ [−.25, +.20]",-0.111,evet,
+H07,işaret val ile aynı ya da 0 (U1),test -0.111; val -0.155,evet,
+H07,test ΔG_RS (rs-dar − rs-g-cs @50) > 0,+0.074,evet,
+H07,etkileşim ≤ 0,-0.185,evet,
+H07,electricity Δ_test (tpe-dar − tpe-cs) ≤ 0,-0.00792,evet,
+H08,"test ΔAUBC_cs (F1 − tpe-cs, n ≤ 50) ∈ [−.05, +.25]",+0.251,HAYIR,
+H08,işaret val'dekiyle aynı ya da 0 (U1),test +0.251; val +0.163,evet,
+H08,"test ΔG@50 ∈ [−.10, +.10]",+0.087,evet,
+H08,LLM-d1 G_test > 0,+0.373,evet,
+H08,"ezber alt grubu {Magic, elec, bank} ΔAUBC_cs G_j ort vs diğer 5 (betimsel)",+0.347 vs +0.193 (fark +0.153),evet,betimsel; 'belirgin büyük' yorumu tahlilcinin
+H09,"@50 test ΔG_küçük4 (h09 − tpe-cs, /8) ∈ [−.10, +.20], merkez +.03",+0.049,evet,
+H09,"@50 (test-ΔG − val-ΔG) ∈ [−.05, +.20], merkez +.05",+0.030 (val +0.019),evet,
+H09,@50 set başına val − test düşüşü ebeveynde > varyant (küçük-4 set sayısı),3/4,HAYIR,
+H09,"@20 test ΔG_küçük4 (h09 − tpe-cs, /8) ∈ [−.10, +.20], merkez +.03",+0.091,evet,betimsel (U10)
+H09,"@20 (test-ΔG − val-ΔG) ∈ [−.05, +.20], merkez +.05",+0.109 (val -0.018),evet,betimsel (U10)
+H09,@20 set başına val − test düşüşü ebeveynde > varyant (küçük-4 set sayısı),4/4,evet,betimsel (U10)
+H11,"birincil test Δ̄ (ordinal − ebeveyn, 15 çift) ∈ [−.004, +.004]",-0.00169,evet,
+H11,"aynı TOST (±.005, 15 çift) → etiket (P(EŞDEĞER) ≈ .75)","%90 GA [-0.00288, -0.00049] → EŞDEĞER",evet,etiket
+H11,ikincil (yerel − hist_ohe) TOST etiketi,"%90 GA [-0.00271, +0.00390] → EŞDEĞER",evet,etiket

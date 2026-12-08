@@ -1,0 +1,2155 @@
+{
+  "gecersiz_rc_sifir_degil": [
+    "20261006-093227_h04-tpe-es_s0",
+    "20261006-095027_h05-probst_s0",
+    "20261006-124545_h05-probst_s1"
+  ],
+  "S_harita_uyum": "12/12",
+  "S": {
+    "S1_tur2_ilk_vs_v2": [
+      "20261006-091118_rs-g-cs_s0: 72/72",
+      "20261006-091118_tpe-cs_s0: 72/72",
+      "20261006-091435_rs-g-es_s0: 72/72",
+      "20261006-095021_baseline_s0: 14/14"
+    ],
+    "S2_baseline_vs_K3": "40/40",
+    "S3_Gw_yeniden_hesap_maxfark": 0.0,
+    "S4_yapisal_esitlik": {
+      "tpe_vs_rs_n<=10": 160,
+      "tpees_vs_rses_n<=10": 160,
+      "n1_vs_C": 40,
+      "toplam_hucre": 160
+    },
+    "S5_mekanik": "120/120 ok",
+    "S6_CS_yeniden_secim": "720/720",
+    "S7_h06_uye1_eq_tpecs": "40/40",
+    "S8_h05_gw7": "5/5; s0 Bike_var=1",
+    "S9_h04_s0_par2_vs_par1_val_bitbit": "400/400",
+    "S10_ES_tavan_refit_bitbit": "1249/1249"
+  },
+  "kol_ozet": [
+    {
+      "kol": "baseline",
+      "n": 5,
+      "val_score_ort_clf_ort": 0.7623037472934397,
+      "clf_std": 0.0030099059187756304,
+      "val_score_ort_reg_ort": 0.9307796208310378,
+      "reg_std": 0.002095447144164705,
+      "val_Gw_cs@n50_ort": 80.13788596602163,
+      "G_vs_C": 0.0,
+      "G_vs_C_std": 0.0,
+      "G_vs_C_GA_lo": 0.0,
+      "G_vs_C_GA_hi": 0.0,
+      "AUBC_cs_G_vs_C": null,
+      "egitim_sure_sn_ort": 2.286,
+      "egitim_sure_sn_std": 0.4320069443886291
+    },
+    {
+      "kol": "rs-g-cs",
+      "n": 5,
+      "val_score_ort_clf_ort": 0.7748123306936109,
+      "clf_std": 0.004712916588004062,
+      "val_score_ort_reg_ort": 0.9395800311275557,
+      "reg_std": 0.001250314792408296,
+      "val_Gw_cs@n50_ort": 80.84604936533421,
+      "G_vs_C": 0.70816339931256,
+      "G_vs_C_std": 0.1485470671878877,
+      "G_vs_C_GA_lo": 0.5678284316668298,
+      "G_vs_C_GA_hi": 0.8553211263912003,
+      "AUBC_cs_G_vs_C": 0.33417787872452037,
+      "egitim_sure_sn_ort": 159.596,
+      "egitim_sure_sn_std": 21.330046413451615
+    },
+    {
+      "kol": "tpe-cs",
+      "n": 5,
+      "val_score_ort_clf_ort": 0.7794921667509045,
+      "clf_std": 0.006211429089972295,
+      "val_score_ort_reg_ort": 0.9407186393882478,
+      "reg_std": 0.001518634665228307,
+      "val_Gw_cs@n50_ort": 81.19042342694824,
+      "G_vs_C": 1.0525374609266214,
+      "G_vs_C_std": 0.10939634779260057,
+      "G_vs_C_GA_lo": 0.9166291963096825,
+      "G_vs_C_GA_hi": 1.1875925507474376,
+      "AUBC_cs_G_vs_C": 0.44640441412385884,
+      "egitim_sure_sn_ort": 983.3,
+      "egitim_sure_sn_std": 159.76740484216427
+    },
+    {
+      "kol": "rs-g-es",
+      "n": 5,
+      "val_score_ort_clf_ort": 0.7753508118126924,
+      "clf_std": 0.003928422438499301,
+      "val_score_ort_reg_ort": 0.939449408189778,
+      "reg_std": 0.0013323979427093298,
+      "val_Gw_cs@n50_ort": 80.90382752762817,
+      "G_vs_C": 0.7659415616065199,
+      "G_vs_C_std": 0.21287448830194372,
+      "G_vs_C_GA_lo": 0.6068538544554772,
+      "G_vs_C_GA_hi": 0.9121991114449188,
+      "AUBC_cs_G_vs_C": 0.41856625189411145,
+      "egitim_sure_sn_ort": 1838.7559999999999,
+      "egitim_sure_sn_std": 397.1794978092399
+    },
+    {
+      "kol": "h04-tpe-es",
+      "n": 5,
+      "val_score_ort_clf_ort": 0.7751740225167815,
+      "clf_std": 0.0067357743245143875,
+      "val_score_ort_reg_ort": 0.9405820838014763,
+      "reg_std": 0.001247542383432179,
+      "val_Gw_cs@n50_ort": 81.04355597284707,
+      "G_vs_C": 0.9056700068254473,
+      "G_vs_C_std": 0.1660640493420715,
+      "G_vs_C_GA_lo": 0.7840295862663871,
+      "G_vs_C_GA_hi": 1.0254070314934929,
+      "AUBC_cs_G_vs_C": 0.4643193846898953,
+      "egitim_sure_sn_ort": 1798.616,
+      "egitim_sure_sn_std": 365.09818149369084
+    },
+    {
+      "kol": "h06-tpe-cs-top5",
+      "n": 5,
+      "val_score_ort_clf_ort": 0.7802863719442481,
+      "clf_std": 0.004359570035439152,
+      "val_score_ort_reg_ort": 0.9413429267180643,
+      "reg_std": 0.001324245513071903,
+      "val_Gw_cs@n50_ort": 81.20867224922372,
+      "G_vs_C": 1.070786283202089,
+      "G_vs_C_std": 0.12157092605963937,
+      "G_vs_C_GA_lo": 0.9332626547218619,
+      "G_vs_C_GA_hi": 1.226881977091341,
+      "AUBC_cs_G_vs_C": null,
+      "egitim_sure_sn_ort": 90.354,
+      "egitim_sure_sn_std": 10.910555897844983
+    }
+  ],
+  "G_RS": [
+    {
+      "kol": "tpe-cs",
+      "GRS_MagicTelescope": 1.6578947368421002,
+      "GRS_electricity": 4.541666666666662,
+      "GRS_bank-marketing": 1.0119047619047619,
+      "GRS_compas-two-years": 1.045454545454546,
+      "GRS_eye_movements": 1.5090909090909113,
+      "GRS_cpu_act": 0.9571289660834073,
+      "GRS_house_sales": 1.175843121696442,
+      "GRS_Bike_Sharing_Demand": 1.1630188768858893,
+      "GRS_ort": 1.6327503230780898,
+      "GRS_med": 1.1694309992911656
+    },
+    {
+      "kol": "rs-g-es",
+      "GRS_MagicTelescope": 0.6315789473684225,
+      "GRS_electricity": 2.4333333333333402,
+      "GRS_bank-marketing": 0.9761904761904763,
+      "GRS_compas-two-years": 1.2499999999999993,
+      "GRS_eye_movements": 0.781818181818181,
+      "GRS_cpu_act": 1.000706201900026,
+      "GRS_house_sales": 0.9781098723942926,
+      "GRS_Bike_Sharing_Demand": 0.987312811017783,
+      "GRS_ort": 1.129881228002815,
+      "GRS_med": 0.9827113417060378
+    },
+    {
+      "kol": "h04-tpe-es",
+      "GRS_MagicTelescope": 1.1842105263157905,
+      "GRS_electricity": 3.883333333333333,
+      "GRS_bank-marketing": 0.8571428571428575,
+      "GRS_compas-two-years": 1.0909090909090913,
+      "GRS_eye_movements": 0.5818181818181807,
+      "GRS_cpu_act": 0.9371686383400419,
+      "GRS_house_sales": 1.1559687851465001,
+      "GRS_Bike_Sharing_Demand": 1.1584797225226322,
+      "GRS_ort": 1.3561288919410532,
+      "GRS_med": 1.1234389380277956
+    },
+    {
+      "kol": "h06-tpe-cs-top5",
+      "GRS_MagicTelescope": 1.3684210526315774,
+      "GRS_electricity": 4.466666666666669,
+      "GRS_bank-marketing": 0.9761904761904763,
+      "GRS_compas-two-years": 1.2045454545454555,
+      "GRS_eye_movements": 1.7272727272727288,
+      "GRS_cpu_act": 1.1610892463579778,
+      "GRS_house_sales": 1.2034792404570431,
+      "GRS_Bike_Sharing_Demand": 1.22148679733874,
+      "GRS_ort": 1.6661439576825834,
+      "GRS_med": 1.2130161259420977
+    }
+  ],
+  "H04": {
+    "dG_TPE (h04-tpe-es - tpe-cs)": {
+      "G_ort": -0.14686745410117408,
+      "G_std_seed": 0.11582887977107076,
+      "G_seed": [
+        -0.22160109129369732,
+        0.019131992012166383,
+        -0.17038605614171048,
+        -0.27475280748818076,
+        -0.08672930759444819
+      ],
+      "G_med": -0.07389404948756423,
+      "GA95": [
+        -0.22086850219561163,
+        -0.0744599505500467
+      ],
+      "wilcoxon_n": 40,
+      "wilcoxon_sifirdisi": 37,
+      "wilcoxon_p": 0.011751588626897501,
+      "pozitif": 13,
+      "negatif": 24,
+      "d_clf": -0.004318144234123076,
+      "d_reg": -0.00013655558677157695,
+      "d_clf_seed_std": 0.00580321144013264,
+      "Gj": {
+        "MagicTelescope": -0.329572544409897,
+        "electricity": -0.32737768403080486,
+        "bank-marketing": -0.1295584647521243,
+        "compas-two-years": 0.026688177337600517,
+        "eye_movements": -0.3778130403282096,
+        "cpu_act": -0.01456681678267311,
+        "house_sales": -0.018229634223004155,
+        "Bike_Sharing_Demand": -0.004509625620280095
+      },
+      "Dj": {
+        "MagicTelescope": -0.0029925187032418645,
+        "electricity": -0.0018496839147740473,
+        "bank-marketing": -0.00273109243697478,
+        "compas-two-years": 0.0008948545861297453,
+        "eye_movements": -0.014912280701754432,
+        "cpu_act": -0.00010313306282132562,
+        "house_sales": -0.00027235073529168207,
+        "Bike_Sharing_Demand": -3.418296220172312e-05
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.007481296758104716,
+        "electricity": -0.004448606883633799,
+        "bank-marketing": -0.006302521008403339,
+        "compas-two-years": -0.015659955257270708,
+        "eye_movements": -0.04532163742690065,
+        "cpu_act": -0.0005116094564272533,
+        "house_sales": -0.0006404599593962113,
+        "Bike_Sharing_Demand": -0.0007162741778297121
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.0016625103906899863,
+        "electricity": 0.0005853430110044355,
+        "bank-marketing": 0.0,
+        "compas-two-years": 0.006711409395973145,
+        "eye_movements": 0.0014619883040934978,
+        "cpu_act": 9.462141544736014e-07,
+        "house_sales": 6.610798560902076e-05,
+        "Bike_Sharing_Demand": 0.0007131446176068534
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 1,
+        "electricity": 1,
+        "bank-marketing": 0,
+        "compas-two-years": 4,
+        "eye_movements": 2,
+        "cpu_act": 1,
+        "house_sales": 1,
+        "Bike_Sharing_Demand": 3
+      },
+      "dAUBC_cs": {
+        "ort": 0.01791497056603646,
+        "std": 0.07787058806611159,
+        "n": 5,
+        "pozitif": 4,
+        "t_p": 0.6340681496711443
+      },
+      "dGw_valargmax@50": {
+        "ort": -0.07712815480563506,
+        "std": 0.10020736798970901,
+        "n": 5,
+        "pozitif": 2,
+        "t_p": 0.16034930003611594
+      },
+      "dG@n": {
+        "1": 0.12906999845006908,
+        "2": 0.07968800364914444,
+        "5": 0.08314687211182559,
+        "10": 0.07364145432202633,
+        "20": -0.11118905103568863,
+        "50": -0.1468674541011808
+      }
+    },
+    "dG_RS (rs-g-es - rs-g-cs)": {
+      "G_ort": 0.057778162293960024,
+      "G_std_seed": 0.10729366746760115,
+      "G_seed": [
+        0.09780168179755289,
+        0.13537552466423639,
+        0.09552024170827714,
+        -0.1315527745191633,
+        0.09174613781889696
+      ],
+      "G_med": -0.016268363001542392,
+      "GA95": [
+        -0.032067033978845,
+        0.14169410537820226
+      ],
+      "wilcoxon_n": 40,
+      "wilcoxon_sifirdisi": 32,
+      "wilcoxon_p": 0.8663460999121027,
+      "pozitif": 16,
+      "negatif": 16,
+      "d_clf": 0.0005384811190813777,
+      "d_reg": -0.00013062293777796146,
+      "d_clf_seed_std": 0.0026760501070583554,
+      "Gj": {
+        "MagicTelescope": -0.2563342012076998,
+        "electricity": 0.712771666497457,
+        "bank-marketing": -0.019932071500326814,
+        "compas-two-years": 0.14678497535680382,
+        "eye_movements": -0.08889718595957873,
+        "cpu_act": 0.0005153779948664712,
+        "house_sales": -0.02007860832708391,
+        "Bike_Sharing_Demand": -0.012604654502757967
+      },
+      "Dj": {
+        "MagicTelescope": -0.002327514546965914,
+        "electricity": 0.004027159915710632,
+        "bank-marketing": -0.00042016806722688926,
+        "compas-two-years": 0.004921700223713632,
+        "eye_movements": -0.0035087719298245723,
+        "cpu_act": 3.6488762036546164e-06,
+        "house_sales": -0.0002999744084066336,
+        "Bike_Sharing_Demand": -9.554328113090538e-05
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.009143807148794703,
+        "electricity": -0.0005853430110044355,
+        "bank-marketing": -0.006302521008403339,
+        "compas-two-years": -0.004474272930648837,
+        "eye_movements": -0.013157894736842035,
+        "cpu_act": -4.929420317045796e-06,
+        "house_sales": -0.0011296046012811978,
+        "Bike_Sharing_Demand": -0.0014748342593995378
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.0,
+        "electricity": 0.007024116132053448,
+        "bank-marketing": 0.0021008403361344463,
+        "compas-two-years": 0.020134228187919434,
+        "eye_movements": 0.0014619883040934978,
+        "cpu_act": 2.4502913512081115e-05,
+        "house_sales": 0.0003254664527024831,
+        "Bike_Sharing_Demand": 0.000909947366133701
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 0,
+        "electricity": 4,
+        "bank-marketing": 2,
+        "compas-two-years": 3,
+        "eye_movements": 2,
+        "cpu_act": 1,
+        "house_sales": 2,
+        "Bike_Sharing_Demand": 2
+      },
+      "dAUBC_cs": {
+        "ort": 0.0843883731695911,
+        "std": 0.10316061881982307,
+        "n": 5,
+        "pozitif": 4,
+        "t_p": 0.14136396398873155
+      },
+      "dGw_valargmax@50": {
+        "ort": 0.03630915419646783,
+        "std": 0.1200457641385589,
+        "n": 5,
+        "pozitif": 3,
+        "t_p": 0.5359246106330228
+      },
+      "dG@n": {
+        "1": 0.12906999845006908,
+        "2": 0.07968800364914444,
+        "5": 0.08314687211182559,
+        "10": 0.07364145432202633,
+        "20": 0.08300574819052997,
+        "50": 0.057778162293956825
+      }
+    },
+    "ornekleyici_ES (h04-tpe-es - rs-g-es)": {
+      "G_ort": 0.13972844521892724,
+      "G_std_seed": 0.07378222444955015,
+      "G_seed": [
+        0.057163976507295135,
+        0.1316347146286418,
+        0.08235745427558454,
+        0.1957831485512633,
+        0.23170293213185145
+      ],
+      "G_med": 0.05838560179642757,
+      "GA95": [
+        0.0557492439820923,
+        0.22764555044868376
+      ],
+      "wilcoxon_n": 40,
+      "wilcoxon_sifirdisi": 38,
+      "wilcoxon_p": 0.08307962233764697,
+      "pozitif": 24,
+      "negatif": 14,
+      "d_clf": -0.0001767892959109174,
+      "d_reg": 0.00113267561169846,
+      "d_clf_seed_std": 0.003796010214252099,
+      "Gj": {
+        "MagicTelescope": 0.3845013018115509,
+        "electricity": 0.7210597091311411,
+        "bank-marketing": -0.09966035750163407,
+        "compas-two-years": -0.09340862068160213,
+        "eye_movements": -0.08148908712961365,
+        "cpu_act": -0.04636898046443031,
+        "house_sales": 0.16314018405728545,
+        "Bike_Sharing_Demand": 0.17005341252872064
+      },
+      "Dj": {
+        "MagicTelescope": 0.0034912718204488822,
+        "electricity": 0.004073987356590947,
+        "bank-marketing": -0.0021008403361344463,
+        "compas-two-years": -0.0031319910514541194,
+        "eye_movements": -0.0032163742690058507,
+        "cpu_act": -0.00032829238168816664,
+        "house_sales": 0.0024373143498158446,
+        "Bike_Sharing_Demand": 0.0012890048669677023
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.0016625103906899863,
+        "electricity": 0.0015218918286116212,
+        "bank-marketing": -0.006302521008403339,
+        "compas-two-years": -0.01342281879194629,
+        "eye_movements": -0.01900584795321636,
+        "cpu_act": -0.00229716635608046,
+        "house_sales": 0.0007752895535825255,
+        "Bike_Sharing_Demand": -0.0006517739453801852
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.010806317539484689,
+        "electricity": 0.00597049871224542,
+        "bank-marketing": 0.0,
+        "compas-two-years": 0.006711409395973145,
+        "eye_movements": 0.01754385964912275,
+        "cpu_act": 0.0003805128372524891,
+        "house_sales": 0.006433917709186998,
+        "Bike_Sharing_Demand": 0.005842642234430873
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 4,
+        "electricity": 5,
+        "bank-marketing": 0,
+        "compas-two-years": 2,
+        "eye_movements": 2,
+        "cpu_act": 3,
+        "house_sales": 5,
+        "Bike_Sharing_Demand": 3
+      },
+      "dAUBC_cs": {
+        "ort": 0.045753132795783816,
+        "std": 0.020994940372824598,
+        "n": 5,
+        "pozitif": 5,
+        "t_p": 0.00820225852429619
+      },
+      "dGw_valargmax@50": {
+        "ort": 0.2791703029835787,
+        "std": 0.12667794558073847,
+        "n": 5,
+        "pozitif": 5,
+        "t_p": 0.007885234285381945
+      },
+      "dG@n": {
+        "1": 0.0,
+        "2": 0.0,
+        "5": 0.0,
+        "10": 0.0,
+        "20": 0.13479035155576186,
+        "50": 0.13972844521892397
+      }
+    },
+    "ornekleyici_ESsiz (tpe-cs - rs-g-cs)": {
+      "G_ort": 0.34437406161406137,
+      "G_std_seed": 0.06066755850359423,
+      "G_seed": [
+        0.37656674959854536,
+        0.2478782472807118,
+        0.34826375212557215,
+        0.33898318152028073,
+        0.41017837754519654
+      ],
+      "G_med": 0.16162479679972425,
+      "GA95": [
+        0.24767870317894514,
+        0.4425593440458269
+      ],
+      "wilcoxon_n": 40,
+      "wilcoxon_sifirdisi": 35,
+      "wilcoxon_p": 0.000657006543957491,
+      "pozitif": 27,
+      "negatif": 8,
+      "d_clf": 0.004679836057293536,
+      "d_reg": 0.0011386082606920757,
+      "d_clf_seed_std": 0.0038186238356348197,
+      "Gj": {
+        "MagicTelescope": 0.4577396450137481,
+        "electricity": 1.761209059659403,
+        "bank-marketing": 0.009966035750163407,
+        "compas-two-years": 0.026688177337601177,
+        "eye_movements": 0.20742676723901723,
+        "cpu_act": -0.031286785686890736,
+        "house_sales": 0.1612912099532057,
+        "Bike_Sharing_Demand": 0.16195838364624277
+      },
+      "Dj": {
+        "MagicTelescope": 0.004156275976724832,
+        "electricity": 0.009950831187075626,
+        "bank-marketing": 0.00021008403361344463,
+        "compas-two-years": 0.0008948545861297674,
+        "eye_movements": 0.00818713450292401,
+        "cpu_act": -0.00022151044266318642,
+        "house_sales": 0.002409690676700893,
+        "Bike_Sharing_Demand": 0.0012276445480385201
+      },
+      "Dj_min": {
+        "MagicTelescope": 0.0,
+        "electricity": 0.007609459143057773,
+        "bank-marketing": -0.006302521008403339,
+        "compas-two-years": -0.004474272930648837,
+        "eye_movements": -0.01900584795321636,
+        "cpu_act": -0.0022984954682572223,
+        "house_sales": 0.0007675955488802844,
+        "Bike_Sharing_Demand": -0.0005291312605597565
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.009975062344139696,
+        "electricity": 0.013579957855303193,
+        "bank-marketing": 0.0031512605042016695,
+        "compas-two-years": 0.011185682326621982,
+        "eye_movements": 0.032163742690058506,
+        "cpu_act": 0.0006500934254394242,
+        "house_sales": 0.007147172296502191,
+        "Bike_Sharing_Demand": 0.004909552246330384
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 3,
+        "electricity": 5,
+        "bank-marketing": 3,
+        "compas-two-years": 1,
+        "eye_movements": 4,
+        "cpu_act": 3,
+        "house_sales": 5,
+        "Bike_Sharing_Demand": 3
+      },
+      "dAUBC_cs": {
+        "ort": 0.11222653539933844,
+        "std": 0.019056675081156126,
+        "n": 5,
+        "pozitif": 5,
+        "t_p": 0.00019208914143577742
+      },
+      "dGw_valargmax@50": {
+        "ort": 0.3926076119856816,
+        "std": 0.08862782317975086,
+        "n": 5,
+        "pozitif": 5,
+        "t_p": 0.0005830553824487567
+      },
+      "dG@n": {
+        "1": 0.0,
+        "2": 0.0,
+        "5": 0.0,
+        "10": 0.0,
+        "20": 0.32898515078198043,
+        "50": 0.3443740616140616
+      }
+    },
+    "ES_ana_etki": {
+      "G_ort": -0.04454464590360703,
+      "G_std_seed": 0.10314693453217509,
+      "G_seed": [
+        -0.061899704748072215,
+        0.07725375833820139,
+        -0.03743290721671669,
+        -0.203152791003672,
+        0.0025084151122243825
+      ],
+      "G_med": -0.013855630668281532,
+      "GA95": [
+        -0.09310961714715467,
+        0.010824466085831928
+      ],
+      "wilcoxon_n": 40,
+      "wilcoxon_sifirdisi": 39,
+      "wilcoxon_p": 0.12477160295031961,
+      "pozitif": 14,
+      "negatif": 25,
+      "d_clf": -0.0018898315575208492,
+      "d_reg": -0.0001335892622747692,
+      "d_clf_seed_std": 0.0038503861122269768,
+      "Gj": {
+        "MagicTelescope": -0.29295337280879835,
+        "electricity": 0.19269699123332606,
+        "bank-marketing": -0.07474526812622555,
+        "compas-two-years": 0.08673657634720217,
+        "eye_movements": -0.23335511314389418,
+        "cpu_act": -0.0070257193939033185,
+        "house_sales": -0.019154121275044032,
+        "Bike_Sharing_Demand": -0.00855714006151903
+      },
+      "Dj": {
+        "MagicTelescope": -0.002660016625103889,
+        "electricity": 0.0010887380004682922,
+        "bank-marketing": -0.0015756302521008347,
+        "compas-two-years": 0.0029082774049216885,
+        "eye_movements": -0.009210526315789502,
+        "cpu_act": -4.97420933088355e-05,
+        "house_sales": -0.00028616257184915783,
+        "Bike_Sharing_Demand": -6.486312166631425e-05
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.004156275976724799,
+        "electricity": -0.001638960430812464,
+        "bank-marketing": -0.006302521008403339,
+        "compas-two-years": -0.006711409395973145,
+        "eye_movements": -0.021929824561403577,
+        "cpu_act": -0.00025580472821362665,
+        "house_sales": -0.0006007792945733614,
+        "Bike_Sharing_Demand": -0.0010082892653492936
+      },
+      "Dj_max": {
+        "MagicTelescope": -0.0008312551953449376,
+        "electricity": 0.003804729571528942,
+        "bank-marketing": 0.0010504201680672232,
+        "compas-two-years": 0.01342281879194629,
+        "eye_movements": 0.0014619883040934978,
+        "cpu_act": 1.2042191561756344e-05,
+        "house_sales": -9.763778861521244e-05,
+        "Bike_Sharing_Demand": 0.0006027305343101474
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 0,
+        "electricity": 4,
+        "bank-marketing": 1,
+        "compas-two-years": 3,
+        "eye_movements": 1,
+        "cpu_act": 2,
+        "house_sales": 0,
+        "Bike_Sharing_Demand": 3
+      }
+    },
+    "etkilesim (dG_TPE - dG_RS)": {
+      "G_ort": -0.20464561639513407,
+      "G_std_seed": 0.08543629510810619,
+      "G_seed": [
+        -0.3194027730912502,
+        -0.11624353265206999,
+        -0.26590629784998765,
+        -0.14320003296901745,
+        -0.17847544541334512
+      ],
+      "G_med": -0.09143236822699732,
+      "GA95": [
+        -0.3226952431071751,
+        -0.0802704254996301
+      ],
+      "wilcoxon_n": 40,
+      "wilcoxon_sifirdisi": 37,
+      "wilcoxon_p": 0.008474483673323019,
+      "pozitif": 13,
+      "negatif": 24,
+      "d_clf": -0.004856625353204453,
+      "d_reg": -5.932648993615487e-06,
+      "d_clf_seed_std": 0.004730234828824602,
+      "Gj": {
+        "MagicTelescope": -0.07323834320219716,
+        "electricity": -1.0401493505282617,
+        "bank-marketing": -0.10962639325179747,
+        "compas-two-years": -0.12009679801920332,
+        "eye_movements": -0.2889158543686309,
+        "cpu_act": -0.01508219477753958,
+        "house_sales": 0.001848974104079753,
+        "Bike_Sharing_Demand": 0.00809502888247787
+      },
+      "Dj": {
+        "MagicTelescope": -0.0006650041562759502,
+        "electricity": -0.005876843830484679,
+        "bank-marketing": -0.002310924369747891,
+        "compas-two-years": -0.004026845637583887,
+        "eye_movements": -0.01140350877192986,
+        "cpu_act": -0.00010678193902498023,
+        "house_sales": 2.762367311495151e-05,
+        "Bike_Sharing_Demand": 6.136031892918225e-05
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.006650041562759834,
+        "electricity": -0.01123858581128545,
+        "bank-marketing": -0.005252100840336116,
+        "compas-two-years": -0.017897091722595126,
+        "eye_movements": -0.04678362573099415,
+        "cpu_act": -0.0005116094564272533,
+        "house_sales": -0.0009335697091168438,
+        "Bike_Sharing_Demand": -0.0007162741778297121
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.010806317539484689,
+        "electricity": -0.001638960430812464,
+        "bank-marketing": 0.0,
+        "compas-two-years": 0.006711409395973256,
+        "eye_movements": 0.004385964912280604,
+        "cpu_act": 1.3291121767622371e-06,
+        "house_sales": 0.0010576506134156727,
+        "Bike_Sharing_Demand": 0.0009330899881004884
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 2,
+        "electricity": 0,
+        "bank-marketing": 0,
+        "compas-two-years": 2,
+        "eye_movements": 1,
+        "cpu_act": 3,
+        "house_sales": 2,
+        "Bike_Sharing_Demand": 3
+      }
+    },
+    "M3_rs_kolu": {
+      "rs-g-cs": 80.84604936533421,
+      "rs-g-es": 80.90382752762817
+    },
+    "hp_ozet": {
+      "tpe-cs": {
+        "lr<1e-3_pay_10_49": 0.105,
+        "es_tavan_payi": null
+      },
+      "h04-tpe-es": {
+        "lr<1e-3_pay_10_49": 0.091875,
+        "es_tavan_payi": 0.4215
+      },
+      "rs-g-es": {
+        "lr<1e-3_pay_10_49": 0.465,
+        "es_tavan_payi": 0.675
+      }
+    },
+    "maliyet": {
+      "R_ham": {
+        "ort": 0.7135985715624833,
+        "std": 0.1372141932488894,
+        "n": 5,
+        "pozitif": 5,
+        "t_p": 0.0003125211197189371
+      },
+      "R_duz_c_refit": {
+        "ort": 1.011320494797112,
+        "std": 0.19260783925243247,
+        "n": 5,
+        "pozitif": 5,
+        "t_p": 0.0003010473964224963
+      },
+      "c_refit": [
+        1.4492857142857143,
+        1.4551467505241091,
+        1.4096886227544911,
+        1.4423350785340314,
+        1.3382435597189697
+      ],
+      "R_s0_ayni_kosul_par2": 0.7577276688514208,
+      "R_rs_ham": {
+        "ort": 0.9206689639690626,
+        "std": 0.10092442953144938,
+        "n": 5,
+        "pozitif": 5,
+        "t_p": 3.410797271661135e-05
+      },
+      "rs_s0_ayni_kosul_par2": 1.2746465820540391,
+      "cv_orani_par1": {
+        "ort": 1.0298287726471398,
+        "std": 0.19309047669073945,
+        "n": 5,
+        "pozitif": 5,
+        "t_p": 0.0002832089167421693
+      },
+      "c_tablo": [
+        {
+          "is": "rs-g-es:sure@n50",
+          "paralel2_tur2": 913.27,
+          "paralel1_tur2v2": 596.272,
+          "c": 1.5316332143719644
+        },
+        {
+          "is": "rs-g-es:cv_sn_aday_set",
+          "paralel2_tur2": 5.968012030124664,
+          "paralel1_tur2v2": 4.2551426553726195,
+          "c": 1.402540998852141
+        },
+        {
+          "is": "tpe-cs:cv_sn_aday_set",
+          "paralel2_tur2": 7.748498100042343,
+          "paralel1_tur2v2": 5.577753880620003,
+          "c": 1.3891789178731293
+        },
+        {
+          "is": "tpe-cs:refit_sn",
+          "paralel2_tur2": 24.94,
+          "paralel1_tur2v2": 16.38,
+          "c": 1.5225885225885227
+        },
+        {
+          "is": "rs-g-cs:cv_sn_aday_set",
+          "paralel2_tur2": 4.10066043138504,
+          "paralel1_tur2v2": 2.628177839517593,
+          "c": 1.5602674863652772
+        },
+        {
+          "is": "rs-g-cs:refit_sn",
+          "paralel2_tur2": 30.33,
+          "paralel1_tur2v2": 17.87,
+          "c": 1.6972579742585336
+        },
+        {
+          "is": "rs-g-es:refit_sn",
+          "paralel2_tur2": 26.23,
+          "paralel1_tur2v2": 16.9,
+          "c": 1.5520710059171599
+        },
+        {
+          "is": "h04-tpe-es:sum fit_sn (rc=96 teşhis kopyası vs geçerli)",
+          "paralel2_tur2": 811.224,
+          "paralel1_tur2v2": 515.7948,
+          "c": 1.5727649832840502
+        }
+      ]
+    },
+    "sure_esitlenmis": [
+      {
+        "zaman_duzeltme": "ham",
+        "butce=tpe-cs_n": 5,
+        "h04_ulasilan_n_ort": 4.775,
+        "dG_ort": 0.1282531308020941,
+        "dG_std_seed": 0.16388644765713872,
+        "pozitif_seed": 4,
+        "wilcoxon40_p": 0.2481875395461085
+      },
+      {
+        "zaman_duzeltme": "ham",
+        "butce=tpe-cs_n": 10,
+        "h04_ulasilan_n_ort": 11.175,
+        "dG_ort": 0.025307371189803342,
+        "dG_std_seed": 0.304480544485636,
+        "pozitif_seed": 3,
+        "wilcoxon40_p": 0.5767020494191728
+      },
+      {
+        "zaman_duzeltme": "ham",
+        "butce=tpe-cs_n": 20,
+        "h04_ulasilan_n_ort": 25.4,
+        "dG_ort": -0.09193081123253644,
+        "dG_std_seed": 0.12602899011574992,
+        "pozitif_seed": 1,
+        "wilcoxon40_p": 0.11077997381449389
+      },
+      {
+        "zaman_duzeltme": "ham",
+        "butce=tpe-cs_n": 50,
+        "h04_ulasilan_n_ort": 48.375,
+        "dG_ort": -0.1533495405773933,
+        "dG_std_seed": 0.10457705151068836,
+        "pozitif_seed": 0,
+        "wilcoxon40_p": 0.005503973278081181
+      },
+      {
+        "zaman_duzeltme": "c_refit",
+        "butce=tpe-cs_n": 5,
+        "h04_ulasilan_n_ort": 3.9,
+        "dG_ort": 0.09126314754626777,
+        "dG_std_seed": 0.16882336022894487,
+        "pozitif_seed": 3,
+        "wilcoxon40_p": 0.46897241355002417
+      },
+      {
+        "zaman_duzeltme": "c_refit",
+        "butce=tpe-cs_n": 10,
+        "h04_ulasilan_n_ort": 8.175,
+        "dG_ort": -0.08164293856636586,
+        "dG_std_seed": 0.29143895893110455,
+        "pozitif_seed": 3,
+        "wilcoxon40_p": 0.41030050550159525
+      },
+      {
+        "zaman_duzeltme": "c_refit",
+        "butce=tpe-cs_n": 20,
+        "h04_ulasilan_n_ort": 18.275,
+        "dG_ort": -0.1529214230065209,
+        "dG_std_seed": 0.09064596861317924,
+        "pozitif_seed": 0,
+        "wilcoxon40_p": 0.014491387396455837
+      },
+      {
+        "zaman_duzeltme": "c_refit",
+        "butce=tpe-cs_n": 50,
+        "h04_ulasilan_n_ort": 43.725,
+        "dG_ort": -0.17731387538686708,
+        "dG_std_seed": 0.10696314209359752,
+        "pozitif_seed": 0,
+        "wilcoxon40_p": 0.00676845545848667
+      }
+    ],
+    "gorulmemis_asilan": [],
+    "elec_ozet": {
+      "rs-g-cs": {
+        "Gj_G": 0.49728255802147914,
+        "ham_D_vs_C": 0.002809646452821357
+      },
+      "tpe-cs": {
+        "Gj_G": 2.2584916176808822,
+        "ham_D_vs_C": 0.012760477639896984
+      },
+      "rs-g-es": {
+        "Gj_G": 1.210054224518936,
+        "ham_D_vs_C": 0.006836806368531989
+      },
+      "h04-tpe-es": {
+        "Gj_G": 1.9311139336500773,
+        "ham_D_vs_C": 0.010910793725122936
+      },
+      "h06-tpe-cs-top5": {
+        "Gj_G": 2.2211954258292743,
+        "ham_D_vs_C": 0.0125497541559354
+      }
+    },
+    "compas_max": {
+      "rs-g-cs": 0.6890380313199105,
+      "tpe-cs": 0.6890380313199105,
+      "rs-g-es": 0.6957494407158836,
+      "h04-tpe-es": 0.6957494407158836,
+      "h06-tpe-cs-top5": 0.697986577181208,
+      "h05-probst": 0.6510067114093959
+    },
+    "mekanizma_ayni_konfig_RS": [
+      {
+        "set": "MagicTelescope",
+        "kesilen_n": 84,
+        "kesilen_pay": 0.34285714285714286,
+        "d_ort_kesilen": 0.0018109488184301162,
+        "d_negatif_pay_kesilen": 0.32142857142857145,
+        "d_ort_kesilen_lr>=.03": 0.0024170343372338365,
+        "d_ort_kesilen_lr>=.03_/g_j": 0.26619320894645776,
+        "n_lr>=.03": 65,
+        "en_iyi5_essiz_ort_val": 0.8540980881130507,
+        "en_iyi5_es_ort_val": 0.8539318370739817
+      },
+      {
+        "set": "electricity",
+        "kesilen_n": 69,
+        "kesilen_pay": 0.2816326530612245,
+        "d_ort_kesilen": -0.004971173977516058,
+        "d_negatif_pay_kesilen": 0.855072463768116,
+        "d_ort_kesilen_lr>=.03": -0.005613535433403337,
+        "d_ort_kesilen_lr>=.03_/g_j": -0.9935460944076703,
+        "n_lr>=.03": 61,
+        "en_iyi5_essiz_ort_val": 0.8609599625380474,
+        "en_iyi5_es_ort_val": 0.8538890189651136
+      },
+      {
+        "set": "bank-marketing",
+        "kesilen_n": 91,
+        "kesilen_pay": 0.37142857142857144,
+        "d_ort_kesilen": 0.008772739865176836,
+        "d_negatif_pay_kesilen": 0.16483516483516483,
+        "d_ort_kesilen_lr>=.03": 0.01235884978991596,
+        "d_ort_kesilen_lr>=.03_/g_j": 0.5862831968650835,
+        "n_lr>=.03": 64,
+        "en_iyi5_essiz_ort_val": 0.8134873949579831,
+        "en_iyi5_es_ort_val": 0.8158403361344538
+      },
+      {
+        "set": "compas-two-years",
+        "kesilen_n": 106,
+        "kesilen_pay": 0.4326530612244898,
+        "d_ort_kesilen": 0.010995736777679286,
+        "d_negatif_pay_kesilen": 0.20754716981132076,
+        "d_ort_kesilen_lr>=.03": 0.016394537380213025,
+        "d_ort_kesilen_lr>=.03_/g_j": 0.4889513086851484,
+        "n_lr>=.03": 67,
+        "en_iyi5_essiz_ort_val": 0.6847427293064877,
+        "en_iyi5_es_ort_val": 0.6855480984340044
+      },
+      {
+        "set": "eye_movements",
+        "kesilen_n": 108,
+        "kesilen_pay": 0.44081632653061226,
+        "d_ort_kesilen": -0.007079813731860522,
+        "d_negatif_pay_kesilen": 0.6666666666666666,
+        "d_ort_kesilen_lr>=.03": -0.009317447848476917,
+        "d_ort_kesilen_lr>=.03_/g_j": -0.2360640448055971,
+        "n_lr>=.03": 67,
+        "en_iyi5_essiz_ort_val": 0.6571929824561404,
+        "en_iyi5_es_ort_val": 0.6484795321637428
+      },
+      {
+        "set": "cpu_act",
+        "kesilen_n": 89,
+        "kesilen_pay": 0.363265306122449,
+        "d_ort_kesilen": 0.004508771849304364,
+        "d_negatif_pay_kesilen": 0.5280898876404494,
+        "d_ort_kesilen_lr>=.03": 0.006204497773634627,
+        "d_ort_kesilen_lr>=.03_/g_j": 0.8763414934512184,
+        "n_lr>=.03": 65,
+        "en_iyi5_essiz_ort_val": 0.9862930460594083,
+        "en_iyi5_es_ort_val": 0.986026405756871
+      },
+      {
+        "set": "house_sales",
+        "kesilen_n": 84,
+        "kesilen_pay": 0.34285714285714286,
+        "d_ort_kesilen": 0.001835832677184326,
+        "d_negatif_pay_kesilen": 0.5476190476190477,
+        "d_ort_kesilen_lr>=.03": 0.002585375694567607,
+        "d_ort_kesilen_lr>=.03_/g_j": 0.17305058196570328,
+        "n_lr>=.03": 63,
+        "en_iyi5_essiz_ort_val": 0.8875028904631899,
+        "en_iyi5_es_ort_val": 0.8873509286108268
+      },
+      {
+        "set": "Bike_Sharing_Demand",
+        "kesilen_n": 80,
+        "kesilen_pay": 0.32653061224489793,
+        "d_ort_kesilen": -0.0020592078584801554,
+        "d_negatif_pay_kesilen": 0.6375,
+        "d_ort_kesilen_lr>=.03": -0.002322396205584324,
+        "d_ort_kesilen_lr>=.03_/g_j": -0.3063847236918633,
+        "n_lr>=.03": 65,
+        "en_iyi5_essiz_ort_val": 0.9402093019101472,
+        "en_iyi5_es_ort_val": 0.9398445845089916
+      }
+    ],
+    "secilen_kapasite": [
+      {
+        "set": "MagicTelescope",
+        "lrXagac_med_tpe-cs": 30.0,
+        "lrXagac_med_h04": 15.954611363802597,
+        "h04_kucuk_seed_n": 4
+      },
+      {
+        "set": "electricity",
+        "lrXagac_med_tpe-cs": 77.1820669792448,
+        "lrXagac_med_h04": 47.077456524752776,
+        "h04_kucuk_seed_n": 5
+      },
+      {
+        "set": "bank-marketing",
+        "lrXagac_med_tpe-cs": 13.705025076099203,
+        "lrXagac_med_h04": 6.398292246132211,
+        "h04_kucuk_seed_n": 5
+      },
+      {
+        "set": "compas-two-years",
+        "lrXagac_med_tpe-cs": 29.231726244515116,
+        "lrXagac_med_h04": 6.697220119521715,
+        "h04_kucuk_seed_n": 4
+      },
+      {
+        "set": "eye_movements",
+        "lrXagac_med_tpe-cs": 13.141613538504062,
+        "lrXagac_med_h04": 8.54558738495995,
+        "h04_kucuk_seed_n": 3
+      },
+      {
+        "set": "cpu_act",
+        "lrXagac_med_tpe-cs": 17.716574691544707,
+        "lrXagac_med_h04": 17.420639410588862,
+        "h04_kucuk_seed_n": 4
+      },
+      {
+        "set": "house_sales",
+        "lrXagac_med_tpe-cs": 15.791477372985806,
+        "lrXagac_med_h04": 15.542950459547102,
+        "h04_kucuk_seed_n": 3
+      },
+      {
+        "set": "Bike_Sharing_Demand",
+        "lrXagac_med_tpe-cs": 21.768926538285708,
+        "lrXagac_med_h04": 14.135886847250221,
+        "h04_kucuk_seed_n": 4
+      }
+    ]
+  },
+  "H05": {
+    "vs_C": {
+      "G_ort": 0.35186013512727377,
+      "G_std_seed": 0.19194004645050525,
+      "G_seed": [
+        0.44894486599892414,
+        0.5881074679086861,
+        0.3538506867917121,
+        0.0703983704322636,
+        0.2979992845047829
+      ],
+      "G_med": 0.4963426216076458,
+      "GA95": [
+        0.2052745191433176,
+        0.509452089037258
+      ],
+      "wilcoxon_n": 35,
+      "wilcoxon_sifirdisi": 34,
+      "wilcoxon_p": 0.017890949420639193,
+      "pozitif": 23,
+      "negatif": 11,
+      "d_clf": -0.0004032426842231603,
+      "d_reg": 0.008759821127944177,
+      "d_clf_seed_std": 0.004064997895035516,
+      "Gj": {
+        "MagicTelescope": 0.09154792900275255,
+        "electricity": 1.342662906657999,
+        "bank-marketing": -0.12955846475212535,
+        "compas-two-years": -0.8139894087968227,
+        "eye_movements": 0.4963426216076458,
+        "cpu_act": 0.5765937983401225,
+        "house_sales": 0.8994215638313446
+      },
+      "Dj": {
+        "MagicTelescope": 0.0008312551953449931,
+        "electricity": 0.007586045422617693,
+        "bank-marketing": -0.0027310924369748023,
+        "compas-two-years": -0.027293064876957464,
+        "eye_movements": 0.01959064327485378,
+        "cpu_act": 0.004082284092248067,
+        "house_sales": 0.013437358163640289
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.010806317539484578,
+        "electricity": 0.004916881292437392,
+        "bank-marketing": -0.00945378151260512,
+        "compas-two-years": -0.03803131991051445,
+        "eye_movements": -0.0029239766081872176,
+        "cpu_act": 0.0009187066372130515,
+        "house_sales": 0.011407478829070783
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.00831255195344971,
+        "electricity": 0.00971669398267383,
+        "bank-marketing": 0.008403361344537785,
+        "compas-two-years": -0.020134228187919434,
+        "eye_movements": 0.05847953216374269,
+        "cpu_act": 0.013517567879627768,
+        "house_sales": 0.014581769543379752
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 3,
+        "electricity": 5,
+        "bank-marketing": 1,
+        "compas-two-years": 0,
+        "eye_movements": 4,
+        "cpu_act": 5,
+        "house_sales": 5
+      }
+    },
+    "seed_G": [
+      0.44894486599892414,
+      0.5881074679086861,
+      0.3538506867917121,
+      0.0703983704322636,
+      0.2979992845047829
+    ],
+    "Gw7_kontrol": [
+      0.4489448659989108,
+      0.5881074679086851,
+      0.3538506867917022,
+      0.07039837043222974,
+      0.2979992845047832
+    ],
+    "altgrup_OpenML100": {
+      "G_ort": 0.4348841236362087,
+      "G_std_seed": 0.36195669825978777,
+      "G_seed": [
+        0.7868681165033996,
+        0.728121732190543,
+        0.3426461200453825,
+        -0.11798269252364418,
+        0.4347673419653626
+      ],
+      "G_med": 0.09154792900275255,
+      "GA95": [
+        0.17225465202519907,
+        0.6745230547298338
+      ],
+      "wilcoxon_n": 15,
+      "wilcoxon_sifirdisi": 14,
+      "wilcoxon_p": 0.07359392381144039,
+      "pozitif": 9,
+      "negatif": 5,
+      "d_clf": 0.0018954027269959615,
+      "d_reg": null,
+      "d_clf_seed_std": 0.0045228037875119495,
+      "Gj": {
+        "MagicTelescope": 0.09154792900275255,
+        "electricity": 1.342662906657999,
+        "bank-marketing": -0.12955846475212535
+      },
+      "Dj": {
+        "MagicTelescope": 0.0008312551953449931,
+        "electricity": 0.007586045422617693,
+        "bank-marketing": -0.0027310924369748023
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.010806317539484578,
+        "electricity": 0.004916881292437392,
+        "bank-marketing": -0.00945378151260512
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.00831255195344971,
+        "electricity": 0.00971669398267383,
+        "bank-marketing": 0.008403361344537785
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 3,
+        "electricity": 5,
+        "bank-marketing": 1
+      }
+    },
+    "altgrup_diger4": {
+      "G_ort": 0.28959214374557257,
+      "G_std_seed": 0.12895164923991265,
+      "G_seed": [
+        0.19550242812056745,
+        0.4830967696972935,
+        0.3622541118514594,
+        0.21168416764919443,
+        0.19542324140934816
+      ],
+      "G_med": 0.5364682099738841,
+      "GA95": [
+        0.11261866850361563,
+        0.49488901885549236
+      ],
+      "wilcoxon_n": 20,
+      "wilcoxon_sifirdisi": 20,
+      "wilcoxon_p": 0.1230926513671875,
+      "pozitif": 14,
+      "negatif": 6,
+      "d_clf": -0.003851210801051842,
+      "d_reg": 0.008759821127944177,
+      "d_clf_seed_std": 0.009178809970762696,
+      "Gj": {
+        "compas-two-years": -0.8139894087968227,
+        "eye_movements": 0.4963426216076458,
+        "cpu_act": 0.5765937983401225,
+        "house_sales": 0.8994215638313446
+      },
+      "Dj": {
+        "compas-two-years": -0.027293064876957464,
+        "eye_movements": 0.01959064327485378,
+        "cpu_act": 0.004082284092248067,
+        "house_sales": 0.013437358163640289
+      },
+      "Dj_min": {
+        "compas-two-years": -0.03803131991051445,
+        "eye_movements": -0.0029239766081872176,
+        "cpu_act": 0.0009187066372130515,
+        "house_sales": 0.011407478829070783
+      },
+      "Dj_max": {
+        "compas-two-years": -0.020134228187919434,
+        "eye_movements": 0.05847953216374269,
+        "cpu_act": 0.013517567879627768,
+        "house_sales": 0.014581769543379752
+      },
+      "Dj_pozitif": {
+        "compas-two-years": 0,
+        "eye_movements": 4,
+        "cpu_act": 5,
+        "house_sales": 5
+      }
+    },
+    "elec_haric": {
+      "G_ort": 0.18672633987215292,
+      "G_std_seed": 0.2464065714088307,
+      "G_seed": [
+        0.23714086925025424,
+        0.5410846331372019,
+        0.21253143760945611,
+        -0.1319763358660537,
+        0.07485109522990607
+      ],
+      "G_med": 0.2939452753051992,
+      "GA95": [
+        0.01115720186319331,
+        0.3697988790408046
+      ],
+      "wilcoxon_n": 30,
+      "wilcoxon_sifirdisi": 29,
+      "wilcoxon_p": 0.19080423740150576,
+      "pozitif": 18,
+      "negatif": 11,
+      "d_clf": -0.002400564710933373,
+      "d_reg": 0.008759821127944177,
+      "d_clf_seed_std": 0.005017072191210015,
+      "Gj": {
+        "MagicTelescope": 0.09154792900275255,
+        "bank-marketing": -0.12955846475212535,
+        "compas-two-years": -0.8139894087968227,
+        "eye_movements": 0.4963426216076458,
+        "cpu_act": 0.5765937983401225,
+        "house_sales": 0.8994215638313446
+      },
+      "Dj": {
+        "MagicTelescope": 0.0008312551953449931,
+        "bank-marketing": -0.0027310924369748023,
+        "compas-two-years": -0.027293064876957464,
+        "eye_movements": 0.01959064327485378,
+        "cpu_act": 0.004082284092248067,
+        "house_sales": 0.013437358163640289
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.010806317539484578,
+        "bank-marketing": -0.00945378151260512,
+        "compas-two-years": -0.03803131991051445,
+        "eye_movements": -0.0029239766081872176,
+        "cpu_act": 0.0009187066372130515,
+        "house_sales": 0.011407478829070783
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.00831255195344971,
+        "bank-marketing": 0.008403361344537785,
+        "compas-two-years": -0.020134228187919434,
+        "eye_movements": 0.05847953216374269,
+        "cpu_act": 0.013517567879627768,
+        "house_sales": 0.014581769543379752
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 3,
+        "bank-marketing": 1,
+        "compas-two-years": 0,
+        "eye_movements": 4,
+        "cpu_act": 5,
+        "house_sales": 5
+      }
+    },
+    "clf5": {
+      "G_ort": 0.19740111674388988,
+      "G_std_seed": 0.23197444672947565,
+      "G_seed": [
+        0.43792948598583836,
+        0.27527186629759176,
+        0.27506211785621826,
+        -0.1834783147034253,
+        0.18222042828322613
+      ],
+      "G_med": 0.09154792900275255,
+      "GA95": [
+        0.01619011536522826,
+        0.3809893304156618
+      ],
+      "wilcoxon_n": 25,
+      "wilcoxon_sifirdisi": 24,
+      "wilcoxon_p": 0.31731050786291415,
+      "pozitif": 13,
+      "negatif": 11,
+      "d_clf": -0.0004032426842231603,
+      "d_reg": null,
+      "d_clf_seed_std": 0.004064997895035516,
+      "Gj": {
+        "MagicTelescope": 0.09154792900275255,
+        "electricity": 1.342662906657999,
+        "bank-marketing": -0.12955846475212535,
+        "compas-two-years": -0.8139894087968227,
+        "eye_movements": 0.4963426216076458
+      },
+      "Dj": {
+        "MagicTelescope": 0.0008312551953449931,
+        "electricity": 0.007586045422617693,
+        "bank-marketing": -0.0027310924369748023,
+        "compas-two-years": -0.027293064876957464,
+        "eye_movements": 0.01959064327485378
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.010806317539484578,
+        "electricity": 0.004916881292437392,
+        "bank-marketing": -0.00945378151260512,
+        "compas-two-years": -0.03803131991051445,
+        "eye_movements": -0.0029239766081872176
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.00831255195344971,
+        "electricity": 0.00971669398267383,
+        "bank-marketing": 0.008403361344537785,
+        "compas-two-years": -0.020134228187919434,
+        "eye_movements": 0.05847953216374269
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 3,
+        "electricity": 5,
+        "bank-marketing": 1,
+        "compas-two-years": 0,
+        "eye_movements": 4
+      }
+    },
+    "reg2": {
+      "G_ort": 0.7380076810857336,
+      "G_std_seed": 0.36292160283067226,
+      "G_seed": [
+        0.47648331603163846,
+        1.370196471936422,
+        0.5508221091304468,
+        0.7050900832714859,
+        0.5874464250586748
+      ],
+      "G_med": 0.7380076810857336,
+      "GA95": [
+        0.5270880140005874,
+        1.0860961704581646
+      ],
+      "wilcoxon_n": 10,
+      "wilcoxon_sifirdisi": 10,
+      "wilcoxon_p": 0.001953125,
+      "pozitif": 10,
+      "negatif": 0,
+      "d_clf": null,
+      "d_reg": 0.008759821127944177,
+      "d_clf_seed_std": null,
+      "Gj": {
+        "cpu_act": 0.5765937983401225,
+        "house_sales": 0.8994215638313446
+      },
+      "Dj": {
+        "cpu_act": 0.004082284092248067,
+        "house_sales": 0.013437358163640289
+      },
+      "Dj_min": {
+        "cpu_act": 0.0009187066372130515,
+        "house_sales": 0.011407478829070783
+      },
+      "Dj_max": {
+        "cpu_act": 0.013517567879627768,
+        "house_sales": 0.014581769543379752
+      },
+      "Dj_pozitif": {
+        "cpu_act": 5,
+        "house_sales": 5
+      }
+    },
+    "vs_H01": {
+      "G_ort": -0.15411402587327036,
+      "G_std_seed": 0.15414043786659204,
+      "G_seed": [
+        -0.2936334888452632,
+        0.03074085811839227,
+        -0.05435323168592374,
+        -0.12438452652231356,
+        -0.32893974043124347
+      ],
+      "G_med": 0.15970898151236027,
+      "GA95": [
+        -0.2817093978865246,
+        -0.011279507921785852
+      ],
+      "wilcoxon_n": 35,
+      "wilcoxon_sifirdisi": 35,
+      "wilcoxon_p": 0.37201345894501137,
+      "pozitif": 18,
+      "negatif": 17,
+      "d_clf": -0.010597367285280154,
+      "d_reg": 0.002004311135155046,
+      "d_clf_seed_std": 0.004480501389696914,
+      "Gj": {
+        "MagicTelescope": -0.03661917160109613,
+        "electricity": 0.5925950483089342,
+        "bank-marketing": -0.8670451102642195,
+        "compas-two-years": -1.3344088668800378,
+        "eye_movements": 0.1777943719191569,
+        "cpu_act": 0.22917656589200977,
+        "house_sales": 0.15970898151236027
+      },
+      "Dj": {
+        "MagicTelescope": -0.00033250207813795285,
+        "electricity": 0.003348162022945478,
+        "bank-marketing": -0.01827731092436975,
+        "compas-two-years": -0.044742729306487664,
+        "eye_movements": 0.007017543859649122,
+        "cpu_act": 0.0016225700865154292,
+        "house_sales": 0.0023860521837946623
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.004987531172069848,
+        "electricity": 0.00023413720440179642,
+        "bank-marketing": -0.03256302521008403,
+        "compas-two-years": -0.055928411633109576,
+        "eye_movements": -0.011695906432748537,
+        "cpu_act": -0.0014853951655485753,
+        "house_sales": 0.00026120291923747985
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.0033250207813799726,
+        "electricity": 0.005268087099040142,
+        "bank-marketing": -0.0021008403361344463,
+        "compas-two-years": -0.03803131991051445,
+        "eye_movements": 0.039473684210526216,
+        "cpu_act": 0.010521026961075042,
+        "house_sales": 0.006129425238684427
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 3,
+        "electricity": 5,
+        "bank-marketing": 0,
+        "compas-two-years": 0,
+        "eye_movements": 3,
+        "cpu_act": 2,
+        "house_sales": 5
+      }
+    },
+    "H01_vs_C_7set": {
+      "G_ort": 0.5059741610005442,
+      "G_std_seed": 0.2119282011587014,
+      "G_seed": [
+        0.7425783548441872,
+        0.5573666097902938,
+        0.4082039184776359,
+        0.19478289695457715,
+        0.6269390249360264
+      ],
+      "G_med": 0.5204194580832151,
+      "GA95": [
+        0.3856134765248531,
+        0.6201414869999363
+      ],
+      "wilcoxon_n": 35,
+      "wilcoxon_sifirdisi": 35,
+      "wilcoxon_p": 3.338209353387356e-07,
+      "pozitif": 33,
+      "negatif": 2,
+      "d_clf": 0.010194124601056993,
+      "d_reg": 0.006755509992789133,
+      "d_clf_seed_std": 0.005702970062105681,
+      "Gj": {
+        "MagicTelescope": 0.12816710060384867,
+        "electricity": 0.7500678583490646,
+        "bank-marketing": 0.7374866455120942,
+        "compas-two-years": 0.5204194580832151,
+        "eye_movements": 0.31854824968848894,
+        "cpu_act": 0.34741723244811273,
+        "house_sales": 0.7397125823189844
+      },
+      "Dj": {
+        "MagicTelescope": 0.001163757273482946,
+        "electricity": 0.004237883399672215,
+        "bank-marketing": 0.015546218487394948,
+        "compas-two-years": 0.0174496644295302,
+        "eye_movements": 0.012573099415204658,
+        "cpu_act": 0.0024597140057326383,
+        "house_sales": 0.011051305979845627
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.009143807148794703,
+        "electricity": 0.001638960430812464,
+        "bank-marketing": 0.00945378151260512,
+        "compas-two-years": 0.0022371364653244186,
+        "eye_movements": -0.007309941520467933,
+        "cpu_act": 0.0013025839036816533,
+        "house_sales": 0.008452344304695325
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.004987531172069848,
+        "electricity": 0.006672910325450698,
+        "bank-marketing": 0.02941176470588236,
+        "compas-two-years": 0.029082774049216997,
+        "eye_movements": 0.03654970760233922,
+        "cpu_act": 0.002996540918552726,
+        "house_sales": 0.014258734984071375
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 4,
+        "electricity": 5,
+        "bank-marketing": 5,
+        "compas-two-years": 5,
+        "eye_movements": 4,
+        "cpu_act": 5,
+        "house_sales": 5
+      }
+    },
+    "gorulmemis_asilan": [],
+    "fit_sn_set_ort": {
+      "MagicTelescope": 13.8764,
+      "electricity": 9.9106,
+      "bank-marketing": 7.0832,
+      "compas-two-years": 4.458,
+      "eye_movements": 9.6764,
+      "cpu_act": 10.352,
+      "house_sales": 13.143799999999999
+    },
+    "fit_orani_vs_C": {
+      "MagicTelescope": 37.97591680350301,
+      "electricity": 46.13873370577281,
+      "bank-marketing": 64.51001821493624,
+      "compas-two-years": 42.37642585551331,
+      "eye_movements": 39.82057613168723,
+      "cpu_act": 39.54163483575249,
+      "house_sales": 40.9719451371571
+    },
+    "egitim_sure_sn": {
+      "ort": 78.674,
+      "std": 14.033874375951925,
+      "n": 5,
+      "pozitif": 5,
+      "t_p": 0.00023301955777074918
+    },
+    "birini_cikar": [
+      {
+        "cikarilan_set": "MagicTelescope",
+        "G_ort": 0.39524550281469395,
+        "GA_lo": 0.2541923715570945,
+        "GA_hi": 0.5470550790687636,
+        "wilcoxon30_p": 0.016877583744026235,
+        "TUT_kurali_saglanir": 1
+      },
+      {
+        "cikarilan_set": "electricity",
+        "G_ort": 0.18672633987215292,
+        "GA_lo": 0.024365573737637775,
+        "GA_hi": 0.3762808357753126,
+        "wilcoxon30_p": 0.19080423740150576,
+        "TUT_kurali_saglanir": 0
+      },
+      {
+        "cikarilan_set": "bank-marketing",
+        "G_ort": 0.4320965684405069,
+        "GA_lo": 0.261344376729289,
+        "GA_hi": 0.6183182624678568,
+        "wilcoxon30_p": 0.008705463260412216,
+        "TUT_kurali_saglanir": 1
+      },
+      {
+        "cikarilan_set": "compas-two-years",
+        "G_ort": 0.5461683924479565,
+        "GA_lo": 0.373490894351898,
+        "GA_hi": 0.7272985496702039,
+        "wilcoxon30_p": 0.0005194443313058342,
+        "TUT_kurali_saglanir": 1
+      },
+      {
+        "cikarilan_set": "eye_movements",
+        "G_ort": 0.3277797207138784,
+        "GA_lo": 0.172023573650025,
+        "GA_hi": 0.4891288384652937,
+        "wilcoxon30_p": 0.04320018979244316,
+        "TUT_kurali_saglanir": 1
+      },
+      {
+        "cikarilan_set": "cpu_act",
+        "G_ort": 0.314404524591799,
+        "GA_lo": 0.1554927631367168,
+        "GA_hi": 0.4627884344410916,
+        "wilcoxon30_p": 0.05035926117792571,
+        "TUT_kurali_saglanir": 0
+      },
+      {
+        "cikarilan_set": "house_sales",
+        "G_ort": 0.26059989700992864,
+        "GA_lo": 0.08210222201326513,
+        "GA_hi": 0.4458527699827204,
+        "wilcoxon30_p": 0.12739991220019461,
+        "TUT_kurali_saglanir": 0
+      },
+      {
+        "cikarilan_set": "VARSAYIMSAL Bike dahil (kart öngörüsü Δ −.002…+.006 → G_j −.26…+.79)",
+        "G_ort": "0.275…0.407"
+      }
+    ]
+  },
+  "H06": {
+    "vs_tpecs": {
+      "G_ort": 0.01824882227546744,
+      "G_std_seed": 0.04496881419401921,
+      "G_seed": [
+        -0.005124280123606828,
+        0.0895007381247384,
+        -0.021193107250610493,
+        -0.006878747623943466,
+        0.03493950825075959
+      ],
+      "G_med": 0.04171832813203688,
+      "GA95": [
+        -0.03690305021597313,
+        0.07940146232066789
+      ],
+      "wilcoxon_n": 40,
+      "wilcoxon_sifirdisi": 37,
+      "wilcoxon_p": 0.531244382734874,
+      "pozitif": 21,
+      "negatif": 16,
+      "d_clf": 0.0007942051933435713,
+      "d_reg": 0.0006242873298165567,
+      "d_clf_seed_std": 0.0028313906612622156,
+      "Gj": {
+        "MagicTelescope": -0.20140544380604827,
+        "electricity": -0.03729619185160769,
+        "bank-marketing": -0.02989810725049022,
+        "compas-two-years": 0.0934086206816028,
+        "eye_movements": 0.08889718595957817,
+        "cpu_act": 0.14884785820663096,
+        "house_sales": 0.02534908951970702,
+        "Bike_Sharing_Demand": 0.05808756674436675
+      },
+      "Dj": {
+        "MagicTelescope": -0.0018287614297589183,
+        "electricity": -0.00021072348396158346,
+        "bank-marketing": -0.0006302521008403339,
+        "compas-two-years": 0.0031319910514541415,
+        "eye_movements": 0.00350877192982455,
+        "cpu_act": 0.0010538428361029472,
+        "house_sales": 0.00037871539742442286,
+        "Bike_Sharing_Demand": 0.0004403037559223
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.004156275976724855,
+        "electricity": -0.001638960430812464,
+        "bank-marketing": -0.004201680672268893,
+        "compas-two-years": -0.011185682326621982,
+        "eye_movements": -0.004385964912280715,
+        "cpu_act": -0.00011727195181832073,
+        "house_sales": -0.0006760529062391774,
+        "Bike_Sharing_Demand": -2.5793447892885624e-05
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.0008312551953449931,
+        "electricity": 0.0010536174198080284,
+        "bank-marketing": 0.0021008403361344463,
+        "compas-two-years": 0.01118568232662187,
+        "eye_movements": 0.01754385964912275,
+        "cpu_act": 0.004996320719467429,
+        "house_sales": 0.0012071108400525388,
+        "Bike_Sharing_Demand": 0.0011116226405400997
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 1,
+        "electricity": 2,
+        "bank-marketing": 2,
+        "compas-two-years": 3,
+        "eye_movements": 2,
+        "cpu_act": 3,
+        "house_sales": 4,
+        "Bike_Sharing_Demand": 4
+      }
+    },
+    "bitbit_ayni_hucre": 3,
+    "kucuk3_eye_compas_bank": {
+      "G_ort": 0.05080256646356358,
+      "G_std_seed": 0.15210379547891353,
+      "G_seed": [
+        0.1648512926400995,
+        -0.026060522763946325,
+        0.02252035279091345,
+        -0.14442085807388183,
+        0.2371225677246331
+      ],
+      "G_med": 0.08889718595957817,
+      "GA95": [
+        -0.04814958767783119,
+        0.14533687970142165
+      ],
+      "wilcoxon_n": 15,
+      "wilcoxon_sifirdisi": 12,
+      "wilcoxon_p": 0.4322359253418586,
+      "pozitif": 7,
+      "negatif": 5,
+      "d_clf": 0.002003503626812786,
+      "d_reg": null,
+      "d_clf_seed_std": 0.005315137522807989,
+      "Gj": {
+        "eye_movements": 0.08889718595957817,
+        "compas-two-years": 0.0934086206816028,
+        "bank-marketing": -0.02989810725049022
+      },
+      "Dj": {
+        "eye_movements": 0.00350877192982455,
+        "compas-two-years": 0.0031319910514541415,
+        "bank-marketing": -0.0006302521008403339
+      },
+      "Dj_min": {
+        "eye_movements": -0.004385964912280715,
+        "compas-two-years": -0.011185682326621982,
+        "bank-marketing": -0.004201680672268893
+      },
+      "Dj_max": {
+        "eye_movements": 0.01754385964912275,
+        "compas-two-years": 0.01118568232662187,
+        "bank-marketing": 0.0021008403361344463
+      },
+      "Dj_pozitif": {
+        "eye_movements": 2,
+        "compas-two-years": 3,
+        "bank-marketing": 2
+      }
+    },
+    "diger5": {
+      "G_ort": -0.0012834242373902446,
+      "G_std_seed": 0.11415404416240406,
+      "G_seed": [
+        -0.10710962378183062,
+        0.15883749465794922,
+        -0.04742118327552486,
+        0.07564651864601955,
+        -0.08637032743356451
+      ],
+      "G_med": 0.02534908951970702,
+      "GA95": [
+        -0.06495326934292942,
+        0.06973686652220443
+      ],
+      "wilcoxon_n": 25,
+      "wilcoxon_sifirdisi": 25,
+      "wilcoxon_p": 0.6915188431739807,
+      "pozitif": 14,
+      "negatif": 11,
+      "d_clf": -0.001019742456860251,
+      "d_reg": 0.0006242873298165567,
+      "d_clf_seed_std": 0.0013308719929074914,
+      "Gj": {
+        "MagicTelescope": -0.20140544380604827,
+        "electricity": -0.03729619185160769,
+        "cpu_act": 0.14884785820663096,
+        "house_sales": 0.02534908951970702,
+        "Bike_Sharing_Demand": 0.05808756674436675
+      },
+      "Dj": {
+        "MagicTelescope": -0.0018287614297589183,
+        "electricity": -0.00021072348396158346,
+        "cpu_act": 0.0010538428361029472,
+        "house_sales": 0.00037871539742442286,
+        "Bike_Sharing_Demand": 0.0004403037559223
+      },
+      "Dj_min": {
+        "MagicTelescope": -0.004156275976724855,
+        "electricity": -0.001638960430812464,
+        "cpu_act": -0.00011727195181832073,
+        "house_sales": -0.0006760529062391774,
+        "Bike_Sharing_Demand": -2.5793447892885624e-05
+      },
+      "Dj_max": {
+        "MagicTelescope": 0.0008312551953449931,
+        "electricity": 0.0010536174198080284,
+        "cpu_act": 0.004996320719467429,
+        "house_sales": 0.0012071108400525388,
+        "Bike_Sharing_Demand": 0.0011116226405400997
+      },
+      "Dj_pozitif": {
+        "MagicTelescope": 1,
+        "electricity": 2,
+        "cpu_act": 3,
+        "house_sales": 4,
+        "Bike_Sharing_Demand": 4
+      }
+    },
+    "uyusmazlik": {
+      "MagicTelescope": 0.0258354114713217,
+      "electricity": 0.024242566143760243,
+      "bank-marketing": 0.021260504201680668,
+      "compas-two-years": 0.03749440715883669,
+      "eye_movements": 0.08637426900584795,
+      "cpu_act": 0.0012670752995373347,
+      "house_sales": 0.0019371648723565337,
+      "Bike_Sharing_Demand": 0.001444659539241022
+    },
+    "egitim_sure_sn": {
+      "ort": 90.354,
+      "std": 10.910555897844983,
+      "n": 5,
+      "pozitif": 5,
+      "t_p": 5.005097810083537e-05
+    },
+    "gorulmemis_asilan": []
+  },
+  "kalibrasyon": [
+    {
+      "kol": "baseline",
+      "set": "MagicTelescope",
+      "n_seed": 5,
+      "ECE15_ort": 0.044726050897022016,
+      "Brier_ort": 0.1096117614474658
+    },
+    {
+      "kol": "baseline",
+      "set": "electricity",
+      "n_seed": 5,
+      "ECE15_ort": 0.012008632302869835,
+      "Brier_ort": 0.09642374479041999
+    },
+    {
+      "kol": "baseline",
+      "set": "bank-marketing",
+      "n_seed": 5,
+      "ECE15_ort": 0.05495749321609398,
+      "Brier_ort": 0.14386517862575815
+    },
+    {
+      "kol": "baseline",
+      "set": "compas-two-years",
+      "n_seed": 5,
+      "ECE15_ort": 0.08901937902682114,
+      "Brier_ort": 0.2252003283398954
+    },
+    {
+      "kol": "baseline",
+      "set": "eye_movements",
+      "n_seed": 5,
+      "ECE15_ort": 0.07927293188731072,
+      "Brier_ort": 0.22176262517453935
+    },
+    {
+      "kol": "h05-probst",
+      "set": "MagicTelescope",
+      "n_seed": 5,
+      "ECE15_ort": 0.08991219751822913,
+      "Brier_ort": 0.11872723313537478
+    },
+    {
+      "kol": "h05-probst",
+      "set": "electricity",
+      "n_seed": 5,
+      "ECE15_ort": 0.0575748735297404,
+      "Brier_ort": 0.09743100447022271
+    },
+    {
+      "kol": "h05-probst",
+      "set": "bank-marketing",
+      "n_seed": 5,
+      "ECE15_ort": 0.1243052554690586,
+      "Brier_ort": 0.1639796838458391
+    },
+    {
+      "kol": "h05-probst",
+      "set": "compas-two-years",
+      "n_seed": 5,
+      "ECE15_ort": 0.18676224165305746,
+      "Brier_ort": 0.2675081849798465
+    },
+    {
+      "kol": "h05-probst",
+      "set": "eye_movements",
+      "n_seed": 5,
+      "ECE15_ort": 0.15070762003078872,
+      "Brier_ort": 0.23531937877164863
+    },
+    {
+      "kol": "tpe-cs",
+      "set": "MagicTelescope",
+      "n_seed": 5,
+      "ECE15_ort": 0.04007940397342424,
+      "Brier_ort": 0.1061078879530565
+    },
+    {
+      "kol": "tpe-cs",
+      "set": "electricity",
+      "n_seed": 5,
+      "ECE15_ort": 0.04488818113804249,
+      "Brier_ort": 0.09203645439080559
+    },
+    {
+      "kol": "tpe-cs",
+      "set": "bank-marketing",
+      "n_seed": 5,
+      "ECE15_ort": 0.038310816282154034,
+      "Brier_ort": 0.1343856987450486
+    },
+    {
+      "kol": "tpe-cs",
+      "set": "compas-two-years",
+      "n_seed": 5,
+      "ECE15_ort": 0.07422676616467086,
+      "Brier_ort": 0.21525895312756113
+    },
+    {
+      "kol": "tpe-cs",
+      "set": "eye_movements",
+      "n_seed": 5,
+      "ECE15_ort": 0.04633404247228558,
+      "Brier_ort": 0.20870277884649707
+    },
+    {
+      "kol": "h06-tpe-cs-top5",
+      "set": "MagicTelescope",
+      "n_seed": 5,
+      "ECE15_ort": 0.03842895669146138,
+      "Brier_ort": 0.10471987452711917
+    },
+    {
+      "kol": "h06-tpe-cs-top5",
+      "set": "electricity",
+      "n_seed": 5,
+      "ECE15_ort": 0.038950364975925335,
+      "Brier_ort": 0.09066970788170056
+    },
+    {
+      "kol": "h06-tpe-cs-top5",
+      "set": "bank-marketing",
+      "n_seed": 5,
+      "ECE15_ort": 0.036613660990730115,
+      "Brier_ort": 0.13430303920650824
+    },
+    {
+      "kol": "h06-tpe-cs-top5",
+      "set": "compas-two-years",
+      "n_seed": 5,
+      "ECE15_ort": 0.08207581880641998,
+      "Brier_ort": 0.21521492975621603
+    },
+    {
+      "kol": "h06-tpe-cs-top5",
+      "set": "eye_movements",
+      "n_seed": 5,
+      "ECE15_ort": 0.0458112795812715,
+      "Brier_ort": 0.20872533353317432
+    },
+    {
+      "kol": "h04-tpe-es",
+      "set": "MagicTelescope",
+      "n_seed": 5,
+      "ECE15_ort": 0.029967700656780595,
+      "Brier_ort": 0.1048066602635177
+    },
+    {
+      "kol": "h04-tpe-es",
+      "set": "electricity",
+      "n_seed": 5,
+      "ECE15_ort": 0.01622234480600753,
+      "Brier_ort": 0.09039986922299062
+    },
+    {
+      "kol": "h04-tpe-es",
+      "set": "bank-marketing",
+      "n_seed": 5,
+      "ECE15_ort": 0.038524740448558095,
+      "Brier_ort": 0.1339838908602409
+    },
+    {
+      "kol": "h04-tpe-es",
+      "set": "compas-two-years",
+      "n_seed": 5,
+      "ECE15_ort": 0.06332442889144223,
+      "Brier_ort": 0.20967516819094292
+    },
+    {
+      "kol": "h04-tpe-es",
+      "set": "eye_movements",
+      "n_seed": 5,
+      "ECE15_ort": 0.059161355942269844,
+      "Brier_ort": 0.21282621534680074
+    }
+  ],
+  "durma": {
+    "G_tpe-cs_vs_C": 1.0525374609266236,
+    "G_h04_vs_C": 0.9056700068254429,
+    "G_h06_vs_C": 1.0707862832020907,
+    "G_tur1_h02tpe@50_valargmax": 1.2141042336436016
+  },
+  "butce": {
+    "kol": [
+      {
+        "kol": "baseline",
+        "egitim_sure_sn_ort": 2.286,
+        "done_sure_sn_ort": 4.4,
+        "done_sure_sn_toplam_5seed": 22.0,
+        "kuyruklar": "tur2-v2,tur2-v3"
+      },
+      {
+        "kol": "rs-g-cs",
+        "egitim_sure_sn_ort": 159.596,
+        "done_sure_sn_ort": 160.57999999999998,
+        "done_sure_sn_toplam_5seed": 802.9,
+        "kuyruklar": "tur2-v2,tur2-v3"
+      },
+      {
+        "kol": "tpe-cs",
+        "egitim_sure_sn_ort": 983.3,
+        "done_sure_sn_ort": 984.3199999999999,
+        "done_sure_sn_toplam_5seed": 4921.599999999999,
+        "kuyruklar": "tur2-v2,tur2-v3"
+      },
+      {
+        "kol": "rs-g-es",
+        "egitim_sure_sn_ort": 1838.7559999999999,
+        "done_sure_sn_ort": 1839.7599999999998,
+        "done_sure_sn_toplam_5seed": 9198.8,
+        "kuyruklar": "tur2-v2,tur2-v3"
+      },
+      {
+        "kol": "h04-tpe-es",
+        "egitim_sure_sn_ort": 1798.616,
+        "done_sure_sn_ort": 1799.6799999999998,
+        "done_sure_sn_toplam_5seed": 8998.4,
+        "kuyruklar": "tur2-v2,tur2-v3"
+      },
+      {
+        "kol": "h05-probst",
+        "egitim_sure_sn_ort": 78.674,
+        "done_sure_sn_ort": 79.96000000000001,
+        "done_sure_sn_toplam_5seed": 399.8,
+        "kuyruklar": "tur2-v2,tur2-v3"
+      },
+      {
+        "kol": "h06-tpe-cs-top5",
+        "egitim_sure_sn_ort": 90.354,
+        "done_sure_sn_ort": 91.46,
+        "done_sure_sn_toplam_5seed": 457.29999999999995,
+        "kuyruklar": "tur2-v2,tur2-v3"
+      }
+    ],
+    "birim": {
+      "h04-tpe-es_s/set-deneme_par1": 1.9581275000000002,
+      "rs-g-es_s/set-deneme_par1": 1.8288360000000001,
+      "tpe(ESsiz)_s/set-deneme_tur1par2": 2.7361615,
+      "tpe(ESsiz)_s/set-deneme_par1_tahmini(/c_refit)": 1.9261672237178022,
+      "rs-g(ESsiz)_s/set-deneme_tur1par2": 1.9701764999999998,
+      "cv_sn_aday_set_tpecs_par1": 6.019281034767627,
+      "cv_sn_aday_set_rsgcs_par1": 3.590421327352524,
+      "cv_sn_aday_set_h04_par1": 6.164719943106175,
+      "cv_sn_aday_set_rsges_par1": 5.409409728050232
+    }
+  },
+  "leaderboard_tutarlilik": {
+    "run_ayni": "35/35",
+    "deger_esit": "35/35",
+    "lb_md_satirlari": {
+      "h06-tpe-cs-top5": {
+        "n": "5",
+        "ort": "0.7803 ± 0.00436",
+        "fark_vs_baseline": "+0.01979",
+        "p": "p=0.0014 (n=5)"
+      },
+      "tpe-cs": {
+        "n": "5",
+        "ort": "0.7795 ± 0.00621",
+        "fark_vs_baseline": "+0.01899",
+        "p": "p=0.00249 (n=5)"
+      },
+      "rs-g-es": {
+        "n": "5",
+        "ort": "0.7754 ± 0.00393",
+        "fark_vs_baseline": "+0.01485",
+        "p": "p=0.00476 (n=5)"
+      },
+      "h04-tpe-es": {
+        "n": "5",
+        "ort": "0.7752 ± 0.00674",
+        "fark_vs_baseline": "+0.01467",
+        "p": "p=0.0104 (n=5)"
+      },
+      "rs-g-cs": {
+        "n": "5",
+        "ort": "0.7748 ± 0.00471",
+        "fark_vs_baseline": "+0.01431",
+        "p": "p=0.00643 (n=5)"
+      },
+      "h05-probst": {
+        "n": "5",
+        "ort": "0.7619 ± 0.00338",
+        "fark_vs_baseline": "+0.0014",
+        "p": "p=0.835 (n=5)"
+      },
+      "baseline": {
+        "n": "10",
+        "ort": "0.7605 ± 0.00442",
+        "fark_vs_baseline": "+0",
+        "p": "p=— (n=10)"
+      }
+    }
+  }
+}
